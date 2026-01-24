@@ -36,4 +36,5 @@ let topTenEconomicalBowlers=Object.entries(bowlerStats).map(([bowler,stats])=>{
     }
 }).sort((a,b)=>a.economy-b.economy).slice(0,10);
 
-console.log(topTenEconomicalBowlers);
+const filePath=path.join(__dirname,"../public/output/topTenEconomicalBowlers.json");
+fs.writeFileSync(filePath,JSON.stringify(topTenEconomicalBowlers,null,2));
