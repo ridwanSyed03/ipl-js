@@ -9,6 +9,7 @@
   "author": "Ridwan",
   "license": "ISC",
   "dependencies": {
-    "fs": "^0.0.1-security"
+    "fs": "^0.0.1-security",
+    "papaparse": "^5.5.3"
   }
 }
