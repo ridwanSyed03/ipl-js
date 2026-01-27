@@ -2,20 +2,29 @@ const fs = require('fs');
 const path = require('path');
 const {matches, deliveries}=require('../utils/csvConvertor');
 
-const matchIds=matches.filter((match)=>match.season==2016).map((match)=>match.id);
+let matchIds=[];
 
-const extraRunsConcededPerTeam=deliveries.reduce((acc,curr)=>{
-    let matchId=curr.match_id;
-    let extraRuns=curr.extra_runs;
-    let bowlingTeam=curr.bowling_team;
+for(let index=0;index<matches.length;index++){
+    if(matches[index].season==2016){
+        matchIds.push(matches[index].id);
+    }
+}
+
+let extraRunsConcededPerTeam={};
+
+for(let index=0;index<deliveries.length;index++){
+    let matchId=deliveries[index].match_id;
+    let extraRuns=deliveries[index].extra_runs;
+    let bowlingTeam=deliveries[index].bowling_team;
 
     if(matchIds.includes(matchId)&&extraRuns>0){
-        if(!acc[bowlingTeam]) acc[bowlingTeam]=0;
-        acc[bowlingTeam]+=parseInt(extraRuns);
-    }
+        if(!extraRunsConcededPerTeam[bowlingTeam]){
+            extraRunsConcededPerTeam[bowlingTeam]=0;
+        }
 
-    return acc;
-},{});
+        extraRunsConcededPerTeam[bowlingTeam]+=parseInt(extraRuns);
+    }
+}
 
 const filePath = path.join(__dirname, '../public/output/extraRunsConcededPerTeam.json');
 fs.writeFileSync(filePath, JSON.stringify(extraRunsConcededPerTeam, null, 2));
