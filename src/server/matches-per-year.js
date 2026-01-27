@@ -2,14 +2,17 @@ const fs = require('fs');
 const path = require('path');
 const {matches}=require('../utils/csvConvertor');
 
-let matchesPerYear=matches.reduce((acc,curr)=>{
-    let season=curr.season;
-    
-    if(!acc[season]) acc[season]=0;
-    acc[season]++;
+let matchesPerYear={};
 
-    return acc;
-},{});
+for(let index=0;index<matches.length;index++){
+    let season=matches[index].season;
+
+    if(!matchesPerYear[season]){
+        matchesPerYear[season]=0;
+    }
+
+    matchesPerYear[season]++;
+}
 
 const filePath = path.join(__dirname, '../public/output/matchesPerYear.json');
 fs.writeFileSync(filePath, JSON.stringify(matchesPerYear, null, 2));
