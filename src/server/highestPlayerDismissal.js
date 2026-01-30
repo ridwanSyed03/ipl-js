@@ -5,25 +5,26 @@ const {deliveries}=require('../utils/csvConvertor');
 let maxDismissalPair="";
 let maxDismissal=0;
 
-let highestPlayerDismissal=deliveries.reduce((acc,curr)=>{
+let highestPlayerDismissal={};
+
+for(let index=0;index<deliveries.length;index++){
+    let curr=deliveries[index];
     let playerDismissed=curr.player_dismissed;
-    let dismissalKind=curr.dismissal_kind
+    let dismissalKind=curr.dismissal_kind;
     let bowler=curr.bowler;
 
     if(dismissalKind!=="runout"&&playerDismissed){
         let pair=bowler+"->"+playerDismissed;
-        if(!acc[pair]) acc[pair]=0;
+        if(!highestPlayerDismissal[pair]) highestPlayerDismissal[pair]=0;
 
-        acc[pair]++;
+        highestPlayerDismissal[pair]++;
 
-        if(acc[pair]>maxDismissal){
+        if(highestPlayerDismissal[pair]>maxDismissal){
             maxDismissalPair=pair;
-            maxDismissal=acc[pair];
+            maxDismissal=highestPlayerDismissal[pair];
         }
     }
-
-    return acc;
-},{});
+}
 
 let result=maxDismissalPair+"->"+maxDismissal;
 
