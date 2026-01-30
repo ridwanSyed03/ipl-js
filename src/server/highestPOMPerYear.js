@@ -2,35 +2,34 @@ const fs = require('fs');
 const path = require('path');
 const {matches}=require('../utils/csvConvertor');
 
-let pomPerYear=matches.reduce((acc,curr)=>{
-    let season=curr.season;
-    let playerOfMatch=curr.player_of_match;
+let pomPerYear={};
 
-    if(!acc[season]) acc[season]={};
-    if(!acc[season][playerOfMatch]) acc[season][playerOfMatch]=0;
+for(let index=0;index<matches.length;index++){
+    let season=matches[index].season;
+    let playerOfMatch=matches[index].player_of_match;
 
-    acc[season][playerOfMatch]++;
+    if(!pomPerYear[season]) pomPerYear[season]={};
+    if(!pomPerYear[season][playerOfMatch]) pomPerYear[season][playerOfMatch]=0;
 
-    return acc;
-},{});
+    pomPerYear[season][playerOfMatch]++;
+}
 
-let highestPOMPerYear=Object.entries(pomPerYear).map(([season,pom])=>{
+let highestPOMPerYear=[];
+
+for(let season in pomPerYear){
     let topPlayer="";
     let maxAwards=0;
 
-    Object.entries(pom).forEach(([player,awards])=>{
-        if(maxAwards<awards){
-            maxAwards=awards;
+    for(let player in pomPerYear[season]){
+        let awards=pomPerYear[season][player];
+
+        if(awards>maxAwards){
             topPlayer=player;
+            maxAwards=awards;
         }
-    });
-
-    return {
-       season: season,
-        topPlayer:topPlayer
-    };
-
-});
+    }
+    highestPOMPerYear.push({season:season,topPlayer:topPlayer,maxAwards:maxAwards});
+}
 
 const filePath = path.join(__dirname, '../public/output/highestPOMPerYear.json');
 fs.writeFileSync(filePath, JSON.stringify(highestPOMPerYear, null, 2));

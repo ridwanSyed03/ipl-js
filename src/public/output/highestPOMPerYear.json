@@ -1,42 +1,52 @@
 [
   {
     "season": "2008",
-    "topPlayer": "SE Marsh"
+    "topPlayer": "SE Marsh",
+    "maxAwards": 5
   },
   {
     "season": "2009",
-    "topPlayer": "YK Pathan"
+    "topPlayer": "YK Pathan",
+    "maxAwards": 3
   },
   {
     "season": "2010",
-    "topPlayer": "SR Tendulkar"
+    "topPlayer": "SR Tendulkar",
+    "maxAwards": 4
   },
   {
     "season": "2011",
-    "topPlayer": "CH Gayle"
+    "topPlayer": "CH Gayle",
+    "maxAwards": 6
   },
   {
     "season": "2012",
-    "topPlayer": "CH Gayle"
+    "topPlayer": "CH Gayle",
+    "maxAwards": 5
   },
   {
     "season": "2013",
-    "topPlayer": "MEK Hussey"
+    "topPlayer": "MEK Hussey",
+    "maxAwards": 5
   },
   {
     "season": "2014",
-    "topPlayer": "GJ Maxwell"
+    "topPlayer": "GJ Maxwell",
+    "maxAwards": 4
   },
   {
     "season": "2015",
-    "topPlayer": "DA Warner"
+    "topPlayer": "DA Warner",
+    "maxAwards": 4
   },
   {
     "season": "2016",
-    "topPlayer": "V Kohli"
+    "topPlayer": "V Kohli",
+    "maxAwards": 5
   },
   {
     "season": "2017",
-    "topPlayer": "BA Stokes"
+    "topPlayer": "BA Stokes",
+    "maxAwards": 3
   }
 ]
