@@ -2,13 +2,13 @@
   "2008": {
     "SC Ganguly": {
       "runs": 349,
-      "balls": 324,
-      "strikeRate": 107.71604938271604
+      "balls": 305,
+      "strikeRate": 114.42622950819671
     },
     "BB McCullum": {
       "runs": 188,
-      "balls": 96,
-      "strikeRate": 195.83333333333331
+      "balls": 91,
+      "strikeRate": 206.59340659340663
     },
     "RT Ponting": {
       "runs": 39,
@@ -17,78 +17,78 @@
     },
     "DJ Hussey": {
       "runs": 319,
-      "balls": 267,
-      "strikeRate": 119.47565543071161
+      "balls": 258,
+      "strikeRate": 123.64341085271317
     },
     "Mohammad Hafeez": {
       "runs": 64,
-      "balls": 84,
-      "strikeRate": 76.19047619047619
+      "balls": 83,
+      "strikeRate": 77.10843373493977
     },
     "R Dravid": {
       "runs": 371,
-      "balls": 299,
-      "strikeRate": 124.08026755852843
+      "balls": 297,
+      "strikeRate": 124.91582491582491
     },
     "W Jaffer": {
       "runs": 115,
-      "balls": 110,
-      "strikeRate": 104.54545454545455
+      "balls": 104,
+      "strikeRate": 110.57692307692308
     },
     "V Kohli": {
       "runs": 165,
-      "balls": 168,
-      "strikeRate": 98.21428571428571
+      "balls": 157,
+      "strikeRate": 105.09554140127389
     },
     "JH Kallis": {
       "runs": 199,
-      "balls": 188,
-      "strikeRate": 105.85106382978724
+      "balls": 183,
+      "strikeRate": 108.74316939890711
     },
     "CL White": {
       "runs": 114,
-      "balls": 105,
-      "strikeRate": 108.57142857142857
+      "balls": 100,
+      "strikeRate": 113.99999999999999
     },
     "MV Boucher": {
       "runs": 225,
-      "balls": 181,
-      "strikeRate": 124.30939226519338
+      "balls": 177,
+      "strikeRate": 127.11864406779661
     },
     "B Akhil": {
       "runs": 46,
-      "balls": 32,
-      "strikeRate": 143.75
+      "balls": 31,
+      "strikeRate": 148.38709677419354
     },
     "AA Noffke": {
       "runs": 9,
-      "balls": 12,
-      "strikeRate": 75
+      "balls": 10,
+      "strikeRate": 90
     },
     "P Kumar": {
       "runs": 112,
-      "balls": 100,
-      "strikeRate": 112.00000000000001
+      "balls": 98,
+      "strikeRate": 114.28571428571428
     },
     "Z Khan": {
       "runs": 34,
-      "balls": 43,
-      "strikeRate": 79.06976744186046
+      "balls": 42,
+      "strikeRate": 80.95238095238095
     },
     "SB Joshi": {
       "runs": 6,
-      "balls": 16,
-      "strikeRate": 37.5
+      "balls": 14,
+      "strikeRate": 42.857142857142854
     },
     "PA Patel": {
       "runs": 302,
-      "balls": 315,
-      "strikeRate": 95.87301587301587
+      "balls": 295,
+      "strikeRate": 102.37288135593221
     },
     "ML Hayden": {
       "runs": 189,
-      "balls": 135,
-      "strikeRate": 140
+      "balls": 127,
+      "strikeRate": 148.8188976377953
     },
     "MEK Hussey": {
       "runs": 168,
@@ -97,83 +97,83 @@
     },
     "MS Dhoni": {
       "runs": 414,
-      "balls": 319,
-      "strikeRate": 129.7805642633229
+      "balls": 310,
+      "strikeRate": 133.54838709677418
     },
     "SK Raina": {
       "runs": 421,
-      "balls": 304,
-      "strikeRate": 138.48684210526315
+      "balls": 294,
+      "strikeRate": 143.1972789115646
     },
     "JDP Oram": {
       "runs": 18,
-      "balls": 13,
-      "strikeRate": 138.46153846153845
+      "balls": 12,
+      "strikeRate": 150
     },
     "S Badrinath": {
       "runs": 192,
-      "balls": 138,
-      "strikeRate": 139.1304347826087
+      "balls": 130,
+      "strikeRate": 147.6923076923077
     },
     "K Goel": {
       "runs": 76,
-      "balls": 79,
-      "strikeRate": 96.20253164556962
+      "balls": 78,
+      "strikeRate": 97.43589743589743
     },
     "JR Hopes": {
       "runs": 221,
-      "balls": 152,
-      "strikeRate": 145.39473684210526
+      "balls": 148,
+      "strikeRate": 149.32432432432432
     },
     "KC Sangakkara": {
       "runs": 320,
-      "balls": 207,
-      "strikeRate": 154.58937198067633
+      "balls": 197,
+      "strikeRate": 162.43654822335026
     },
     "Yuvraj Singh": {
       "runs": 299,
-      "balls": 191,
-      "strikeRate": 156.54450261780104
+      "balls": 184,
+      "strikeRate": 162.5
     },
     "SM Katich": {
       "runs": 96,
-      "balls": 72,
-      "strikeRate": 133.33333333333331
+      "balls": 68,
+      "strikeRate": 141.1764705882353
     },
     "IK Pathan": {
       "runs": 131,
-      "balls": 120,
-      "strikeRate": 109.16666666666666
+      "balls": 115,
+      "strikeRate": 113.91304347826087
     },
     "T Kohli": {
       "runs": 10,
-      "balls": 16,
-      "strikeRate": 62.5
+      "balls": 15,
+      "strikeRate": 66.66666666666666
     },
     "YK Pathan": {
       "runs": 435,
-      "balls": 253,
-      "strikeRate": 171.93675889328063
+      "balls": 239,
+      "strikeRate": 182.0083682008368
     },
     "SR Watson": {
       "runs": 472,
-      "balls": 322,
-      "strikeRate": 146.58385093167703
+      "balls": 307,
+      "strikeRate": 153.7459283387622
     },
     "M Kaif": {
       "runs": 176,
-      "balls": 176,
-      "strikeRate": 100
+      "balls": 170,
+      "strikeRate": 103.5294117647059
     },
     "DS Lehmann": {
       "runs": 18,
-      "balls": 19,
-      "strikeRate": 94.73684210526315
+      "balls": 18,
+      "strikeRate": 100
     },
     "RA Jadeja": {
       "runs": 135,
-      "balls": 108,
-      "strikeRate": 125
+      "balls": 100,
+      "strikeRate": 135
     },
     "M Rawat": {
       "runs": 34,
@@ -187,8 +187,8 @@
     },
     "SK Warne": {
       "runs": 70,
-      "balls": 60,
-      "strikeRate": 116.66666666666667
+      "balls": 58,
+      "strikeRate": 120.6896551724138
     },
     "SK Trivedi": {
       "runs": 5,
@@ -197,53 +197,53 @@
     },
     "G Gambhir": {
       "runs": 534,
-      "balls": 394,
-      "strikeRate": 135.53299492385787
+      "balls": 378,
+      "strikeRate": 141.26984126984127
     },
     "V Sehwag": {
       "runs": 406,
-      "balls": 229,
-      "strikeRate": 177.29257641921396
+      "balls": 216,
+      "strikeRate": 187.96296296296296
     },
     "S Dhawan": {
       "runs": 340,
-      "balls": 308,
-      "strikeRate": 110.3896103896104
+      "balls": 295,
+      "strikeRate": 115.2542372881356
     },
     "L Ronchi": {
+      "runs": 34,
+      "balls": 32,
+      "strikeRate": 106.25
+    },
+    "ST Jayasuriya": {
+      "runs": 514,
+      "balls": 308,
+      "strikeRate": 166.88311688311688
+    },
+    "DJ Thornely": {
+      "runs": 39,
+      "balls": 53,
+      "strikeRate": 73.58490566037736
+    },
+    "RV Uthappa": {
+      "runs": 320,
+      "balls": 274,
+      "strikeRate": 116.7883211678832
+    },
+    "PR Shah": {
       "runs": 34,
       "balls": 34,
       "strikeRate": 100
     },
-    "ST Jayasuriya": {
-      "runs": 514,
-      "balls": 333,
-      "strikeRate": 154.35435435435437
-    },
-    "DJ Thornely": {
-      "runs": 39,
-      "balls": 54,
-      "strikeRate": 72.22222222222221
-    },
-    "RV Uthappa": {
-      "runs": 320,
-      "balls": 291,
-      "strikeRate": 109.96563573883162
-    },
-    "PR Shah": {
-      "runs": 34,
-      "balls": 38,
-      "strikeRate": 89.47368421052632
-    },
     "AM Nayar": {
       "runs": 206,
-      "balls": 142,
-      "strikeRate": 145.07042253521126
+      "balls": 137,
+      "strikeRate": 150.36496350364962
     },
     "SM Pollock": {
       "runs": 147,
-      "balls": 116,
-      "strikeRate": 126.72413793103448
+      "balls": 111,
+      "strikeRate": 132.43243243243242
     },
     "Harbhajan Singh": {
       "runs": 30,
@@ -252,48 +252,48 @@
     },
     "S Chanderpaul": {
       "runs": 25,
-      "balls": 33,
-      "strikeRate": 75.75757575757575
+      "balls": 31,
+      "strikeRate": 80.64516129032258
     },
     "LRPL Taylor": {
       "runs": 149,
-      "balls": 85,
-      "strikeRate": 175.2941176470588
+      "balls": 81,
+      "strikeRate": 183.9506172839506
     },
     "AC Gilchrist": {
       "runs": 436,
-      "balls": 328,
-      "strikeRate": 132.9268292682927
+      "balls": 314,
+      "strikeRate": 138.85350318471336
     },
     "Y Venugopal Rao": {
       "runs": 288,
-      "balls": 217,
-      "strikeRate": 132.7188940092166
+      "balls": 207,
+      "strikeRate": 139.1304347826087
     },
     "VVS Laxman": {
       "runs": 155,
-      "balls": 134,
-      "strikeRate": 115.67164179104476
+      "balls": 132,
+      "strikeRate": 117.42424242424244
     },
     "A Symonds": {
       "runs": 161,
-      "balls": 111,
-      "strikeRate": 145.04504504504504
+      "balls": 104,
+      "strikeRate": 154.80769230769232
     },
     "RG Sharma": {
       "runs": 404,
-      "balls": 276,
-      "strikeRate": 146.3768115942029
+      "balls": 270,
+      "strikeRate": 149.62962962962962
     },
     "SB Styris": {
       "runs": 112,
-      "balls": 124,
-      "strikeRate": 90.32258064516128
+      "balls": 122,
+      "strikeRate": 91.80327868852459
     },
     "AS Yadav": {
       "runs": 49,
-      "balls": 40,
-      "strikeRate": 122.50000000000001
+      "balls": 39,
+      "strikeRate": 125.64102564102564
     },
     "SB Bangar": {
       "runs": 47,
@@ -302,13 +302,13 @@
     },
     "WPUJC Vaas": {
       "runs": 21,
-      "balls": 18,
-      "strikeRate": 116.66666666666667
+      "balls": 17,
+      "strikeRate": 123.52941176470588
     },
     "RP Singh": {
       "runs": 27,
-      "balls": 25,
-      "strikeRate": 108
+      "balls": 24,
+      "strikeRate": 112.5
     },
     "WP Saha": {
       "runs": 159,
@@ -317,13 +317,13 @@
     },
     "LR Shukla": {
       "runs": 163,
-      "balls": 127,
-      "strikeRate": 128.3464566929134
+      "balls": 122,
+      "strikeRate": 133.60655737704917
     },
     "DPMD Jayawardene": {
       "runs": 179,
-      "balls": 138,
-      "strikeRate": 129.71014492753622
+      "balls": 131,
+      "strikeRate": 136.64122137404578
     },
     "S Sohal": {
       "runs": 4,
@@ -332,23 +332,23 @@
     },
     "B Lee": {
       "runs": 17,
-      "balls": 14,
-      "strikeRate": 121.42857142857142
+      "balls": 12,
+      "strikeRate": 141.66666666666669
     },
     "PP Chawla": {
       "runs": 90,
-      "balls": 61,
-      "strikeRate": 147.54098360655738
+      "balls": 58,
+      "strikeRate": 155.17241379310346
     },
     "WA Mota": {
       "runs": 26,
-      "balls": 28,
-      "strikeRate": 92.85714285714286
+      "balls": 27,
+      "strikeRate": 96.29629629629629
     },
     "Kamran Akmal": {
       "runs": 128,
-      "balls": 78,
-      "strikeRate": 164.1025641025641
+      "balls": 77,
+      "strikeRate": 166.23376623376623
     },
     "Shahid Afridi": {
       "runs": 81,
@@ -357,8 +357,8 @@
     },
     "DJ Bravo": {
       "runs": 178,
-      "balls": 137,
-      "strikeRate": 129.92700729927006
+      "balls": 131,
+      "strikeRate": 135.87786259541986
     },
     "MA Khote": {
       "runs": 24,
@@ -367,13 +367,13 @@
     },
     "A Nehra": {
       "runs": 3,
-      "balls": 13,
-      "strikeRate": 23.076923076923077
+      "balls": 12,
+      "strikeRate": 25
     },
     "GC Smith": {
       "runs": 441,
-      "balls": 375,
-      "strikeRate": 117.6
+      "balls": 361,
+      "strikeRate": 122.16066481994461
     },
     "Pankaj Singh": {
       "runs": 5,
@@ -382,8 +382,8 @@
     },
     "RR Sarwan": {
       "runs": 73,
-      "balls": 78,
-      "strikeRate": 93.58974358974359
+      "balls": 75,
+      "strikeRate": 97.33333333333334
     },
     "S Sreesanth": {
       "runs": 0,
@@ -402,23 +402,23 @@
     },
     "DS Kulkarni": {
       "runs": 2,
-      "balls": 17,
-      "strikeRate": 11.76470588235294
+      "balls": 16,
+      "strikeRate": 12.5
     },
     "R Vinay Kumar": {
       "runs": 25,
-      "balls": 28,
-      "strikeRate": 89.28571428571429
+      "balls": 22,
+      "strikeRate": 113.63636363636364
     },
     "AB Agarkar": {
       "runs": 54,
-      "balls": 49,
-      "strikeRate": 110.20408163265304
+      "balls": 45,
+      "strikeRate": 120
     },
     "M Kartik": {
       "runs": 30,
-      "balls": 28,
-      "strikeRate": 107.14285714285714
+      "balls": 27,
+      "strikeRate": 111.11111111111111
     },
     "I Sharma": {
       "runs": 11,
@@ -427,23 +427,23 @@
     },
     "AM Rahane": {
       "runs": 4,
-      "balls": 19,
-      "strikeRate": 21.052631578947366
+      "balls": 17,
+      "strikeRate": 23.52941176470588
     },
     "Shoaib Malik": {
       "runs": 52,
-      "balls": 49,
-      "strikeRate": 106.12244897959184
+      "balls": 46,
+      "strikeRate": 113.04347826086956
     },
     "MK Tiwary": {
       "runs": 104,
-      "balls": 87,
-      "strikeRate": 119.54022988505749
+      "balls": 85,
+      "strikeRate": 122.3529411764706
     },
     "KD Karthik": {
       "runs": 145,
-      "balls": 108,
-      "strikeRate": 134.25925925925927
+      "balls": 107,
+      "strikeRate": 135.5140186915888
     },
     "R Bhatia": {
       "runs": 34,
@@ -457,8 +457,8 @@
     },
     "VY Mahesh": {
       "runs": 15,
-      "balls": 28,
-      "strikeRate": 53.57142857142857
+      "balls": 27,
+      "strikeRate": 55.55555555555556
     },
     "TM Srivastava": {
       "runs": 8,
@@ -467,8 +467,8 @@
     },
     "B Chipli": {
       "runs": 20,
-      "balls": 30,
-      "strikeRate": 66.66666666666666
+      "balls": 28,
+      "strikeRate": 71.42857142857143
     },
     "DW Steyn": {
       "runs": 2,
@@ -477,18 +477,18 @@
     },
     "DB Das": {
       "runs": 103,
-      "balls": 95,
-      "strikeRate": 108.42105263157895
+      "balls": 94,
+      "strikeRate": 109.57446808510637
     },
     "MK Pandey": {
       "runs": 3,
-      "balls": 10,
-      "strikeRate": 30
+      "balls": 9,
+      "strikeRate": 33.33333333333333
     },
     "HH Gibbs": {
       "runs": 167,
-      "balls": 159,
-      "strikeRate": 105.0314465408805
+      "balls": 153,
+      "strikeRate": 109.15032679738562
     },
     "DNT Zoysa": {
       "runs": 11,
@@ -502,28 +502,28 @@
     },
     "SE Marsh": {
       "runs": 616,
-      "balls": 452,
-      "strikeRate": 136.28318584070794
+      "balls": 440,
+      "strikeRate": 140
     },
     "SA Asnodkar": {
       "runs": 311,
-      "balls": 241,
-      "strikeRate": 129.04564315352698
+      "balls": 231,
+      "strikeRate": 134.63203463203465
     },
     "Sohail Tanvir": {
       "runs": 36,
-      "balls": 31,
-      "strikeRate": 116.12903225806453
+      "balls": 28,
+      "strikeRate": 128.57142857142858
     },
     "Salman Butt": {
       "runs": 193,
-      "balls": 172,
-      "strikeRate": 112.20930232558139
+      "balls": 160,
+      "strikeRate": 120.625
     },
     "BJ Hodge": {
       "runs": 12,
-      "balls": 18,
-      "strikeRate": 66.66666666666666
+      "balls": 17,
+      "strikeRate": 70.58823529411765
     },
     "Umar Gul": {
       "runs": 39,
@@ -537,43 +537,43 @@
     },
     "SP Fleming": {
       "runs": 196,
-      "balls": 171,
-      "strikeRate": 114.61988304093566
+      "balls": 162,
+      "strikeRate": 120.98765432098766
     },
     "S Vidyut": {
       "runs": 145,
-      "balls": 115,
-      "strikeRate": 126.08695652173914
+      "balls": 109,
+      "strikeRate": 133.0275229357798
     },
     "JA Morkel": {
       "runs": 241,
-      "balls": 168,
-      "strikeRate": 143.45238095238096
+      "balls": 162,
+      "strikeRate": 148.76543209876542
     },
     "AB de Villiers": {
       "runs": 95,
-      "balls": 100,
-      "strikeRate": 95
+      "balls": 98,
+      "strikeRate": 96.93877551020408
     },
     "LPC Silva": {
       "runs": 40,
-      "balls": 27,
-      "strikeRate": 148.14814814814815
+      "balls": 26,
+      "strikeRate": 153.84615384615387
     },
     "DB Ravi Teja": {
       "runs": 109,
-      "balls": 85,
-      "strikeRate": 128.23529411764707
+      "balls": 81,
+      "strikeRate": 134.5679012345679
     },
     "Misbah-ul-Haq": {
       "runs": 117,
-      "balls": 82,
-      "strikeRate": 142.6829268292683
+      "balls": 81,
+      "strikeRate": 144.44444444444443
     },
     "YV Takawale": {
       "runs": 70,
-      "balls": 69,
-      "strikeRate": 101.44927536231884
+      "balls": 64,
+      "strikeRate": 109.375
     },
     "RR Raje": {
       "runs": 8,
@@ -602,8 +602,8 @@
     },
     "MS Gony": {
       "runs": 35,
-      "balls": 25,
-      "strikeRate": 140
+      "balls": 22,
+      "strikeRate": 159.0909090909091
     },
     "M Muralitharan": {
       "runs": 0,
@@ -612,8 +612,8 @@
     },
     "M Ntini": {
       "runs": 11,
-      "balls": 19,
-      "strikeRate": 57.89473684210527
+      "balls": 18,
+      "strikeRate": 61.111111111111114
     },
     "DT Patil": {
       "runs": 13,
@@ -627,8 +627,8 @@
     },
     "S Anirudha": {
       "runs": 1,
-      "balls": 8,
-      "strikeRate": 12.5
+      "balls": 7,
+      "strikeRate": 14.285714285714285
     },
     "MM Patel": {
       "runs": 0,
@@ -637,13 +637,13 @@
     },
     "CK Kapugedera": {
       "runs": 16,
-      "balls": 24,
-      "strikeRate": 66.66666666666666
+      "balls": 22,
+      "strikeRate": 72.72727272727273
     },
     "A Chopra": {
       "runs": 42,
-      "balls": 55,
-      "strikeRate": 76.36363636363637
+      "balls": 52,
+      "strikeRate": 80.76923076923077
     },
     "T Taibu": {
       "runs": 31,
@@ -652,8 +652,8 @@
     },
     "J Arunkumar": {
       "runs": 23,
-      "balls": 24,
-      "strikeRate": 95.83333333333334
+      "balls": 23,
+      "strikeRate": 100
     },
     "PP Ojha": {
       "runs": 2,
@@ -662,13 +662,13 @@
     },
     "SP Goswami": {
       "runs": 82,
-      "balls": 86,
-      "strikeRate": 95.34883720930233
+      "balls": 85,
+      "strikeRate": 96.47058823529412
     },
     "SR Tendulkar": {
       "runs": 188,
-      "balls": 189,
-      "strikeRate": 99.47089947089947
+      "balls": 177,
+      "strikeRate": 106.21468926553672
     },
     "U Kaul": {
       "runs": 0,
@@ -677,8 +677,8 @@
     },
     "TM Dilshan": {
       "runs": 104,
-      "balls": 79,
-      "strikeRate": 131.64556962025316
+      "balls": 78,
+      "strikeRate": 133.33333333333331
     },
     "A Mishra": {
       "runs": 37,
@@ -692,13 +692,13 @@
     },
     "Niraj Patel": {
       "runs": 103,
-      "balls": 83,
-      "strikeRate": 124.09638554216869
+      "balls": 81,
+      "strikeRate": 127.16049382716051
     },
     "LA Pomersbach": {
       "runs": 152,
-      "balls": 101,
-      "strikeRate": 150.4950495049505
+      "balls": 99,
+      "strikeRate": 153.53535353535352
     },
     "Iqbal Abdulla": {
       "runs": 1,
@@ -722,8 +722,8 @@
     },
     "Shoaib Akhtar": {
       "runs": 2,
-      "balls": 8,
-      "strikeRate": 25
+      "balls": 7,
+      "strikeRate": 28.57142857142857
     },
     "Abdur Razzak": {
       "runs": 0,
@@ -737,13 +737,13 @@
     },
     "DR Smith": {
       "runs": 45,
-      "balls": 41,
-      "strikeRate": 109.75609756097562
+      "balls": 40,
+      "strikeRate": 112.5
     },
     "SD Chitnis": {
       "runs": 18,
-      "balls": 10,
-      "strikeRate": 180
+      "balls": 9,
+      "strikeRate": 200
     },
     "CRD Fernando": {
       "runs": 2,
@@ -757,7 +757,7 @@
     },
     "L Balaji": {
       "runs": 0,
-      "balls": 5,
+      "balls": 4,
       "strikeRate": 0
     },
     "A Mukund": {
@@ -774,38 +774,38 @@
   "2009": {
     "ST Jayasuriya": {
       "runs": 221,
-      "balls": 205,
-      "strikeRate": 107.8048780487805
+      "balls": 190,
+      "strikeRate": 116.31578947368422
     },
     "SR Tendulkar": {
       "runs": 364,
-      "balls": 315,
-      "strikeRate": 115.55555555555554
+      "balls": 299,
+      "strikeRate": 121.73913043478262
     },
     "S Dhawan": {
       "runs": 40,
-      "balls": 46,
-      "strikeRate": 86.95652173913044
+      "balls": 45,
+      "strikeRate": 88.88888888888889
     },
     "JP Duminy": {
       "runs": 372,
-      "balls": 334,
-      "strikeRate": 111.37724550898203
+      "balls": 325,
+      "strikeRate": 114.46153846153845
     },
     "DJ Bravo": {
       "runs": 218,
-      "balls": 211,
-      "strikeRate": 103.3175355450237
+      "balls": 201,
+      "strikeRate": 108.45771144278606
     },
     "AM Nayar": {
       "runs": 193,
-      "balls": 155,
-      "strikeRate": 124.51612903225806
+      "balls": 151,
+      "strikeRate": 127.81456953642385
     },
     "Harbhajan Singh": {
       "runs": 84,
-      "balls": 57,
-      "strikeRate": 147.36842105263156
+      "balls": 53,
+      "strikeRate": 158.49056603773585
     },
     "Z Khan": {
       "runs": 8,
@@ -814,38 +814,38 @@
     },
     "PA Patel": {
       "runs": 142,
-      "balls": 131,
-      "strikeRate": 108.3969465648855
+      "balls": 126,
+      "strikeRate": 112.6984126984127
     },
     "SK Raina": {
       "runs": 434,
-      "balls": 318,
-      "strikeRate": 136.47798742138363
+      "balls": 306,
+      "strikeRate": 141.83006535947712
     },
     "ML Hayden": {
       "runs": 572,
-      "balls": 409,
-      "strikeRate": 139.85330073349633
+      "balls": 393,
+      "strikeRate": 145.5470737913486
     },
     "A Flintoff": {
       "runs": 62,
-      "balls": 57,
-      "strikeRate": 108.77192982456141
+      "balls": 53,
+      "strikeRate": 116.98113207547169
     },
     "MS Dhoni": {
       "runs": 332,
-      "balls": 270,
-      "strikeRate": 122.96296296296296
+      "balls": 261,
+      "strikeRate": 127.20306513409963
     },
     "JDP Oram": {
       "runs": 88,
-      "balls": 94,
-      "strikeRate": 93.61702127659575
+      "balls": 92,
+      "strikeRate": 95.65217391304348
     },
     "S Badrinath": {
       "runs": 177,
-      "balls": 166,
-      "strikeRate": 106.62650602409639
+      "balls": 164,
+      "strikeRate": 107.92682926829269
     },
     "Joginder Sharma": {
       "runs": 20,
@@ -854,43 +854,43 @@
     },
     "T Thushara": {
       "runs": 2,
-      "balls": 8,
-      "strikeRate": 25
+      "balls": 7,
+      "strikeRate": 28.57142857142857
     },
     "JD Ryder": {
       "runs": 56,
-      "balls": 49,
-      "strikeRate": 114.28571428571428
+      "balls": 48,
+      "strikeRate": 116.66666666666667
     },
     "LRPL Taylor": {
       "runs": 280,
-      "balls": 211,
-      "strikeRate": 132.70142180094786
+      "balls": 206,
+      "strikeRate": 135.92233009708738
     },
     "KP Pietersen": {
       "runs": 93,
-      "balls": 89,
-      "strikeRate": 104.49438202247192
+      "balls": 84,
+      "strikeRate": 110.71428571428572
     },
     "RV Uthappa": {
       "runs": 175,
-      "balls": 177,
-      "strikeRate": 98.87005649717514
+      "balls": 170,
+      "strikeRate": 102.94117647058823
     },
     "R Dravid": {
       "runs": 271,
-      "balls": 239,
-      "strikeRate": 113.38912133891212
+      "balls": 234,
+      "strikeRate": 115.81196581196582
     },
     "V Kohli": {
       "runs": 246,
-      "balls": 225,
-      "strikeRate": 109.33333333333333
+      "balls": 219,
+      "strikeRate": 112.32876712328768
     },
     "B Akhil": {
       "runs": 17,
-      "balls": 16,
-      "strikeRate": 106.25
+      "balls": 15,
+      "strikeRate": 113.33333333333333
     },
     "P Kumar": {
       "runs": 65,
@@ -904,28 +904,28 @@
     },
     "GC Smith": {
       "runs": 212,
-      "balls": 222,
-      "strikeRate": 95.4954954954955
+      "balls": 213,
+      "strikeRate": 99.53051643192488
     },
     "SA Asnodkar": {
       "runs": 98,
-      "balls": 98,
-      "strikeRate": 100
+      "balls": 93,
+      "strikeRate": 105.3763440860215
     },
     "Niraj Patel": {
       "runs": 18,
-      "balls": 41,
-      "strikeRate": 43.90243902439025
+      "balls": 38,
+      "strikeRate": 47.368421052631575
     },
     "T Henderson": {
       "runs": 11,
-      "balls": 16,
-      "strikeRate": 68.75
+      "balls": 15,
+      "strikeRate": 73.33333333333333
     },
     "YK Pathan": {
       "runs": 261,
-      "balls": 192,
-      "strikeRate": 135.9375
+      "balls": 187,
+      "strikeRate": 139.57219251336898
     },
     "AD Mascarenhas": {
       "runs": 39,
@@ -934,18 +934,18 @@
     },
     "RA Jadeja": {
       "runs": 295,
-      "balls": 276,
-      "strikeRate": 106.8840579710145
+      "balls": 265,
+      "strikeRate": 111.32075471698113
     },
     "SK Warne": {
       "runs": 108,
-      "balls": 118,
-      "strikeRate": 91.52542372881356
+      "balls": 116,
+      "strikeRate": 93.10344827586206
     },
     "M Rawat": {
       "runs": 16,
-      "balls": 20,
-      "strikeRate": 80
+      "balls": 19,
+      "strikeRate": 84.21052631578947
     },
     "MM Patel": {
       "runs": 33,
@@ -959,73 +959,73 @@
     },
     "RS Bopara": {
       "runs": 138,
-      "balls": 124,
-      "strikeRate": 111.29032258064515
+      "balls": 119,
+      "strikeRate": 115.96638655462186
     },
     "K Goel": {
       "runs": 124,
-      "balls": 140,
-      "strikeRate": 88.57142857142857
+      "balls": 133,
+      "strikeRate": 93.23308270676691
     },
     "KC Sangakkara": {
       "runs": 332,
-      "balls": 332,
-      "strikeRate": 100
+      "balls": 322,
+      "strikeRate": 103.1055900621118
     },
     "Yuvraj Singh": {
       "runs": 340,
-      "balls": 317,
-      "strikeRate": 107.25552050473186
+      "balls": 294,
+      "strikeRate": 115.64625850340136
     },
     "DPMD Jayawardene": {
       "runs": 219,
-      "balls": 172,
-      "strikeRate": 127.32558139534885
+      "balls": 165,
+      "strikeRate": 132.72727272727275
     },
     "IK Pathan": {
       "runs": 196,
-      "balls": 164,
-      "strikeRate": 119.51219512195121
+      "balls": 158,
+      "strikeRate": 124.0506329113924
     },
     "G Gambhir": {
       "runs": 286,
-      "balls": 283,
-      "strikeRate": 101.0600706713781
+      "balls": 276,
+      "strikeRate": 103.6231884057971
     },
     "V Sehwag": {
       "runs": 198,
-      "balls": 146,
-      "strikeRate": 135.6164383561644
+      "balls": 134,
+      "strikeRate": 147.76119402985074
     },
     "BB McCullum": {
       "runs": 286,
-      "balls": 248,
-      "strikeRate": 115.3225806451613
+      "balls": 236,
+      "strikeRate": 121.18644067796612
     },
     "CH Gayle": {
       "runs": 184,
-      "balls": 159,
-      "strikeRate": 115.72327044025157
+      "balls": 148,
+      "strikeRate": 124.32432432432432
     },
     "SC Ganguly": {
       "runs": 189,
-      "balls": 213,
-      "strikeRate": 88.73239436619718
+      "balls": 205,
+      "strikeRate": 92.19512195121952
     },
     "BJ Hodge": {
       "runs": 365,
-      "balls": 317,
-      "strikeRate": 115.14195583596214
+      "balls": 309,
+      "strikeRate": 118.12297734627832
     },
     "A Chopra": {
       "runs": 11,
-      "balls": 20,
-      "strikeRate": 55.00000000000001
+      "balls": 19,
+      "strikeRate": 57.89473684210527
     },
     "LR Shukla": {
       "runs": 83,
-      "balls": 86,
-      "strikeRate": 96.51162790697676
+      "balls": 85,
+      "strikeRate": 97.6470588235294
     },
     "MC Henriques": {
       "runs": 38,
@@ -1034,8 +1034,8 @@
     },
     "AB Agarkar": {
       "runs": 66,
-      "balls": 58,
-      "strikeRate": 113.79310344827587
+      "balls": 57,
+      "strikeRate": 115.78947368421053
     },
     "M Kartik": {
       "runs": 21,
@@ -1054,13 +1054,13 @@
     },
     "AC Gilchrist": {
       "runs": 495,
-      "balls": 337,
-      "strikeRate": 146.88427299703264
+      "balls": 322,
+      "strikeRate": 153.72670807453417
     },
     "HH Gibbs": {
       "runs": 371,
-      "balls": 344,
-      "strikeRate": 107.84883720930232
+      "balls": 330,
+      "strikeRate": 112.42424242424242
     },
     "VVS Laxman": {
       "runs": 19,
@@ -1069,18 +1069,18 @@
     },
     "RG Sharma": {
       "runs": 362,
-      "balls": 323,
-      "strikeRate": 112.07430340557276
+      "balls": 313,
+      "strikeRate": 115.6549520766773
     },
     "JA Morkel": {
       "runs": 97,
-      "balls": 73,
-      "strikeRate": 132.87671232876713
+      "balls": 70,
+      "strikeRate": 138.57142857142856
     },
     "JH Kallis": {
       "runs": 361,
-      "balls": 349,
-      "strikeRate": 103.43839541547277
+      "balls": 331,
+      "strikeRate": 109.06344410876132
     },
     "R Bishnoi": {
       "runs": 19,
@@ -1094,8 +1094,8 @@
     },
     "A Kumble": {
       "runs": 16,
-      "balls": 20,
-      "strikeRate": 80
+      "balls": 19,
+      "strikeRate": 84.21052631578947
     },
     "T Kohli": {
       "runs": 1,
@@ -1104,8 +1104,8 @@
     },
     "PP Chawla": {
       "runs": 31,
-      "balls": 39,
-      "strikeRate": 79.48717948717949
+      "balls": 36,
+      "strikeRate": 86.11111111111111
     },
     "SB Styris": {
       "runs": 14,
@@ -1114,13 +1114,13 @@
     },
     "Y Venugopal Rao": {
       "runs": 124,
-      "balls": 118,
-      "strikeRate": 105.08474576271188
+      "balls": 114,
+      "strikeRate": 108.77192982456141
     },
     "DB Ravi Teja": {
       "runs": 65,
-      "balls": 71,
-      "strikeRate": 91.54929577464789
+      "balls": 70,
+      "strikeRate": 92.85714285714286
     },
     "FH Edwards": {
       "runs": 4,
@@ -1134,18 +1134,18 @@
     },
     "AB de Villiers": {
       "runs": 465,
-      "balls": 359,
-      "strikeRate": 129.52646239554318
+      "balls": 354,
+      "strikeRate": 131.35593220338984
     },
     "TM Dilshan": {
       "runs": 418,
-      "balls": 357,
-      "strikeRate": 117.08683473389357
+      "balls": 339,
+      "strikeRate": 123.3038348082596
     },
     "KD Karthik": {
       "runs": 288,
-      "balls": 224,
-      "strikeRate": 128.57142857142858
+      "balls": 217,
+      "strikeRate": 132.7188940092166
     },
     "MK Tiwary": {
       "runs": 9,
@@ -1169,13 +1169,13 @@
     },
     "RJ Quiney": {
       "runs": 103,
-      "balls": 105,
-      "strikeRate": 98.09523809523809
+      "balls": 102,
+      "strikeRate": 100.98039215686273
     },
     "AS Raut": {
       "runs": 78,
-      "balls": 65,
-      "strikeRate": 120
+      "balls": 61,
+      "strikeRate": 127.86885245901641
     },
     "SB Bangar": {
       "runs": 2,
@@ -1184,8 +1184,8 @@
     },
     "Yashpal Singh": {
       "runs": 47,
-      "balls": 67,
-      "strikeRate": 70.1492537313433
+      "balls": 65,
+      "strikeRate": 72.3076923076923
     },
     "Pankaj Singh": {
       "runs": 1,
@@ -1194,8 +1194,8 @@
     },
     "DR Smith": {
       "runs": 215,
-      "balls": 134,
-      "strikeRate": 160.44776119402985
+      "balls": 131,
+      "strikeRate": 164.12213740458014
     },
     "RP Singh": {
       "runs": 8,
@@ -1209,18 +1209,18 @@
     },
     "PR Shah": {
       "runs": 53,
-      "balls": 54,
-      "strikeRate": 98.14814814814815
+      "balls": 51,
+      "strikeRate": 103.921568627451
     },
     "MV Boucher": {
       "runs": 150,
-      "balls": 121,
-      "strikeRate": 123.96694214876034
+      "balls": 114,
+      "strikeRate": 131.57894736842107
     },
     "M Manhas": {
       "runs": 75,
-      "balls": 65,
-      "strikeRate": 115.38461538461537
+      "balls": 62,
+      "strikeRate": 120.96774193548387
     },
     "WA Mota": {
       "runs": 30,
@@ -1229,8 +1229,8 @@
     },
     "AA Bilakhia": {
       "runs": 67,
-      "balls": 84,
-      "strikeRate": 79.76190476190477
+      "balls": 80,
+      "strikeRate": 83.75
     },
     "SS Tiwary": {
       "runs": 13,
@@ -1249,8 +1249,8 @@
     },
     "DL Vettori": {
       "runs": 34,
-      "balls": 32,
-      "strikeRate": 106.25
+      "balls": 31,
+      "strikeRate": 109.6774193548387
     },
     "A Mishra": {
       "runs": 26,
@@ -1264,8 +1264,8 @@
     },
     "MN van Wyk": {
       "runs": 167,
-      "balls": 135,
-      "strikeRate": 123.7037037037037
+      "balls": 131,
+      "strikeRate": 127.48091603053436
     },
     "WP Saha": {
       "runs": 72,
@@ -1274,18 +1274,18 @@
     },
     "SP Goswami": {
       "runs": 53,
-      "balls": 64,
-      "strikeRate": 82.8125
+      "balls": 60,
+      "strikeRate": 88.33333333333333
     },
     "RE van der Merwe": {
       "runs": 122,
-      "balls": 101,
-      "strikeRate": 120.79207920792079
+      "balls": 98,
+      "strikeRate": 124.48979591836735
     },
     "MK Pandey": {
       "runs": 168,
-      "balls": 120,
-      "strikeRate": 140
+      "balls": 117,
+      "strikeRate": 143.5897435897436
     },
     "RR Powar": {
       "runs": 23,
@@ -1294,8 +1294,8 @@
     },
     "TL Suman": {
       "runs": 237,
-      "balls": 193,
-      "strikeRate": 122.79792746113989
+      "balls": 190,
+      "strikeRate": 124.73684210526316
     },
     "Shoaib Ahmed": {
       "runs": 1,
@@ -1304,8 +1304,8 @@
     },
     "SK Trivedi": {
       "runs": 9,
-      "balls": 19,
-      "strikeRate": 47.368421052631575
+      "balls": 17,
+      "strikeRate": 52.94117647058824
     },
     "GR Napier": {
       "runs": 15,
@@ -1314,8 +1314,8 @@
     },
     "AM Rahane": {
       "runs": 144,
-      "balls": 128,
-      "strikeRate": 112.5
+      "balls": 121,
+      "strikeRate": 119.00826446280992
     },
     "KP Appanna": {
       "runs": 0,
@@ -1324,8 +1324,8 @@
     },
     "SM Katich": {
       "runs": 145,
-      "balls": 119,
-      "strikeRate": 121.84873949579831
+      "balls": 117,
+      "strikeRate": 123.93162393162393
     },
     "TM Srivastava": {
       "runs": 0,
@@ -1334,28 +1334,28 @@
     },
     "LA Carseldine": {
       "runs": 81,
-      "balls": 71,
-      "strikeRate": 114.08450704225352
+      "balls": 66,
+      "strikeRate": 122.72727272727273
     },
     "NV Ojha": {
       "runs": 168,
-      "balls": 145,
-      "strikeRate": 115.86206896551725
+      "balls": 144,
+      "strikeRate": 116.66666666666667
     },
     "SM Harwood": {
       "runs": 9,
-      "balls": 14,
-      "strikeRate": 64.28571428571429
+      "balls": 13,
+      "strikeRate": 69.23076923076923
     },
     "M Vijay": {
       "runs": 60,
-      "balls": 69,
-      "strikeRate": 86.95652173913044
+      "balls": 67,
+      "strikeRate": 89.55223880597015
     },
     "SB Jakati": {
       "runs": 20,
-      "balls": 16,
-      "strikeRate": 125
+      "balls": 15,
+      "strikeRate": 133.33333333333331
     },
     "L Balaji": {
       "runs": 4,
@@ -1364,8 +1364,8 @@
     },
     "DA Warner": {
       "runs": 163,
-      "balls": 137,
-      "strikeRate": 118.97810218978103
+      "balls": 132,
+      "strikeRate": 123.48484848484848
     },
     "R Bhatia": {
       "runs": 8,
@@ -1374,13 +1374,13 @@
     },
     "S Sohal": {
       "runs": 115,
-      "balls": 102,
-      "strikeRate": 112.74509803921569
+      "balls": 91,
+      "strikeRate": 126.37362637362637
     },
     "W Jaffer": {
       "runs": 15,
-      "balls": 19,
-      "strikeRate": 78.94736842105263
+      "balls": 17,
+      "strikeRate": 88.23529411764706
     },
     "RJ Harris": {
       "runs": 21,
@@ -1389,8 +1389,8 @@
     },
     "S Sreesanth": {
       "runs": 5,
-      "balls": 19,
-      "strikeRate": 26.31578947368421
+      "balls": 18,
+      "strikeRate": 27.77777777777778
     },
     "RR Raje": {
       "runs": 12,
@@ -1399,8 +1399,8 @@
     },
     "DS Kulkarni": {
       "runs": 9,
-      "balls": 18,
-      "strikeRate": 50
+      "balls": 17,
+      "strikeRate": 52.94117647058824
     },
     "D du Preez": {
       "runs": 10,
@@ -1409,18 +1409,18 @@
     },
     "L Ronchi": {
       "runs": 0,
-      "balls": 3,
+      "balls": 2,
       "strikeRate": 0
     },
     "A Symonds": {
       "runs": 249,
-      "balls": 171,
-      "strikeRate": 145.61403508771932
+      "balls": 163,
+      "strikeRate": 152.76073619631902
     },
     "B Lee": {
       "runs": 28,
-      "balls": 35,
-      "strikeRate": 80
+      "balls": 34,
+      "strikeRate": 82.35294117647058
     },
     "WPUJC Vaas": {
       "runs": 30,
@@ -1429,33 +1429,33 @@
     },
     "M Morkel": {
       "runs": 8,
-      "balls": 9,
-      "strikeRate": 88.88888888888889
+      "balls": 8,
+      "strikeRate": 100
     },
     "DJ Hussey": {
       "runs": 98,
-      "balls": 61,
-      "strikeRate": 160.65573770491804
+      "balls": 57,
+      "strikeRate": 171.9298245614035
     },
     "AD Mathews": {
       "runs": 16,
-      "balls": 14,
-      "strikeRate": 114.28571428571428
+      "balls": 13,
+      "strikeRate": 123.07692307692308
     },
     "LA Pomersbach": {
       "runs": 41,
-      "balls": 49,
-      "strikeRate": 83.6734693877551
+      "balls": 46,
+      "strikeRate": 89.13043478260869
     },
     "SD Chitnis": {
       "runs": 6,
-      "balls": 9,
-      "strikeRate": 66.66666666666666
+      "balls": 8,
+      "strikeRate": 75
     },
     "J Botha": {
       "runs": 47,
-      "balls": 42,
-      "strikeRate": 111.90476190476191
+      "balls": 39,
+      "strikeRate": 120.51282051282051
     },
     "YV Takawale": {
       "runs": 18,
@@ -1494,8 +1494,8 @@
     },
     "GJ Bailey": {
       "runs": 45,
-      "balls": 40,
-      "strikeRate": 112.5
+      "balls": 39,
+      "strikeRate": 115.38461538461537
     },
     "AB McDonald": {
       "runs": 3,
@@ -1504,8 +1504,8 @@
     },
     "Y Nagar": {
       "runs": 20,
-      "balls": 22,
-      "strikeRate": 90.9090909090909
+      "balls": 20,
+      "strikeRate": 100
     },
     "SS Shaikh": {
       "runs": 6,
@@ -1519,75 +1519,75 @@
     },
     "Mohammad Ashraful": {
       "runs": 2,
-      "balls": 12,
-      "strikeRate": 16.666666666666664
+      "balls": 10,
+      "strikeRate": 20
     }
   },
   "2010": {
     "MK Tiwary": {
       "runs": 237,
-      "balls": 192,
-      "strikeRate": 123.4375
+      "balls": 185,
+      "strikeRate": 128.1081081081081
     },
     "SC Ganguly": {
       "runs": 493,
-      "balls": 440,
-      "strikeRate": 112.04545454545453
+      "balls": 418,
+      "strikeRate": 117.94258373205741
     },
     "CA Pujara": {
       "runs": 122,
-      "balls": 119,
-      "strikeRate": 102.52100840336134
+      "balls": 115,
+      "strikeRate": 106.08695652173914
     },
     "BJ Hodge": {
       "runs": 99,
-      "balls": 95,
-      "strikeRate": 104.21052631578947
+      "balls": 90,
+      "strikeRate": 110.00000000000001
     },
     "OA Shah": {
       "runs": 115,
-      "balls": 96,
-      "strikeRate": 119.79166666666667
+      "balls": 95,
+      "strikeRate": 121.05263157894737
     },
     "AD Mathews": {
       "runs": 233,
-      "balls": 197,
-      "strikeRate": 118.27411167512692
+      "balls": 183,
+      "strikeRate": 127.32240437158471
     },
     "AC Gilchrist": {
       "runs": 289,
-      "balls": 200,
-      "strikeRate": 144.5
+      "balls": 185,
+      "strikeRate": 156.21621621621622
     },
     "VVS Laxman": {
       "runs": 64,
-      "balls": 62,
-      "strikeRate": 103.2258064516129
+      "balls": 60,
+      "strikeRate": 106.66666666666667
     },
     "HH Gibbs": {
       "runs": 267,
-      "balls": 243,
-      "strikeRate": 109.87654320987654
+      "balls": 234,
+      "strikeRate": 114.1025641025641
     },
     "A Symonds": {
       "runs": 429,
-      "balls": 356,
-      "strikeRate": 120.50561797752808
+      "balls": 340,
+      "strikeRate": 126.17647058823529
     },
     "RG Sharma": {
       "runs": 404,
-      "balls": 310,
-      "strikeRate": 130.32258064516128
+      "balls": 300,
+      "strikeRate": 134.66666666666666
     },
     "Anirudh Singh": {
       "runs": 63,
-      "balls": 69,
-      "strikeRate": 91.30434782608695
+      "balls": 66,
+      "strikeRate": 95.45454545454545
     },
     "TL Suman": {
       "runs": 307,
-      "balls": 264,
-      "strikeRate": 116.28787878787878
+      "balls": 255,
+      "strikeRate": 120.3921568627451
     },
     "WPUJC Vaas": {
       "runs": 30,
@@ -1601,73 +1601,73 @@
     },
     "ST Jayasuriya": {
       "runs": 33,
-      "balls": 35,
-      "strikeRate": 94.28571428571428
+      "balls": 31,
+      "strikeRate": 106.4516129032258
     },
     "SR Tendulkar": {
       "runs": 618,
-      "balls": 489,
-      "strikeRate": 126.38036809815951
+      "balls": 463,
+      "strikeRate": 133.47732181425488
     },
     "AP Tare": {
       "runs": 50,
-      "balls": 41,
-      "strikeRate": 121.95121951219512
+      "balls": 36,
+      "strikeRate": 138.88888888888889
     },
     "SS Tiwary": {
       "runs": 419,
-      "balls": 319,
-      "strikeRate": 131.34796238244516
+      "balls": 307,
+      "strikeRate": 136.48208469055373
     },
     "AT Rayudu": {
       "runs": 356,
-      "balls": 258,
-      "strikeRate": 137.984496124031
+      "balls": 244,
+      "strikeRate": 145.9016393442623
     },
     "R Sathish": {
       "runs": 112,
-      "balls": 98,
-      "strikeRate": 114.28571428571428
+      "balls": 96,
+      "strikeRate": 116.66666666666667
     },
     "Harbhajan Singh": {
       "runs": 105,
-      "balls": 64,
-      "strikeRate": 164.0625
+      "balls": 60,
+      "strikeRate": 175
     },
     "R McLaren": {
       "runs": 66,
-      "balls": 71,
-      "strikeRate": 92.95774647887323
+      "balls": 69,
+      "strikeRate": 95.65217391304348
     },
     "GC Smith": {
       "runs": 44,
-      "balls": 40,
-      "strikeRate": 110.00000000000001
+      "balls": 39,
+      "strikeRate": 112.82051282051282
     },
     "NV Ojha": {
       "runs": 377,
-      "balls": 294,
-      "strikeRate": 128.2312925170068
+      "balls": 283,
+      "strikeRate": 133.2155477031802
     },
     "AA Jhunjhunwala": {
       "runs": 183,
-      "balls": 172,
-      "strikeRate": 106.3953488372093
+      "balls": 166,
+      "strikeRate": 110.24096385542168
     },
     "YK Pathan": {
       "runs": 333,
-      "balls": 210,
-      "strikeRate": 158.57142857142856
+      "balls": 200,
+      "strikeRate": 166.5
     },
     "P Dogra": {
       "runs": 107,
-      "balls": 108,
-      "strikeRate": 99.07407407407408
+      "balls": 106,
+      "strikeRate": 100.9433962264151
     },
     "AD Mascarenhas": {
       "runs": 12,
-      "balls": 11,
-      "strikeRate": 109.09090909090908
+      "balls": 10,
+      "strikeRate": 120
     },
     "A Uniyal": {
       "runs": 4,
@@ -1676,48 +1676,48 @@
     },
     "SK Warne": {
       "runs": 10,
-      "balls": 21,
-      "strikeRate": 47.61904761904761
+      "balls": 19,
+      "strikeRate": 52.63157894736842
     },
     "RS Bopara": {
       "runs": 248,
-      "balls": 223,
-      "strikeRate": 111.21076233183858
+      "balls": 214,
+      "strikeRate": 115.88785046728971
     },
     "MS Bisla": {
       "runs": 218,
-      "balls": 189,
-      "strikeRate": 115.34391534391534
+      "balls": 177,
+      "strikeRate": 123.1638418079096
     },
     "KC Sangakkara": {
       "runs": 357,
-      "balls": 260,
-      "strikeRate": 137.30769230769232
+      "balls": 256,
+      "strikeRate": 139.453125
     },
     "Yuvraj Singh": {
       "runs": 259,
-      "balls": 206,
-      "strikeRate": 125.72815533980584
+      "balls": 200,
+      "strikeRate": 129.5
     },
     "DPMD Jayawardene": {
       "runs": 445,
-      "balls": 312,
-      "strikeRate": 142.62820512820514
+      "balls": 299,
+      "strikeRate": 148.82943143812707
     },
     "IK Pathan": {
       "runs": 276,
-      "balls": 188,
-      "strikeRate": 146.80851063829786
+      "balls": 186,
+      "strikeRate": 148.38709677419354
     },
     "M Kaif": {
       "runs": 28,
-      "balls": 31,
-      "strikeRate": 90.32258064516128
+      "balls": 30,
+      "strikeRate": 93.33333333333333
     },
     "PP Chawla": {
       "runs": 62,
-      "balls": 63,
-      "strikeRate": 98.4126984126984
+      "balls": 59,
+      "strikeRate": 105.08474576271188
     },
     "RR Powar": {
       "runs": 5,
@@ -1726,8 +1726,8 @@
     },
     "S Sreesanth": {
       "runs": 27,
-      "balls": 22,
-      "strikeRate": 122.72727272727273
+      "balls": 21,
+      "strikeRate": 128.57142857142858
     },
     "YA Abdulla": {
       "runs": 0,
@@ -1736,43 +1736,43 @@
     },
     "G Gambhir": {
       "runs": 277,
-      "balls": 223,
-      "strikeRate": 124.2152466367713
+      "balls": 217,
+      "strikeRate": 127.64976958525345
     },
     "V Sehwag": {
       "runs": 356,
-      "balls": 227,
-      "strikeRate": 156.8281938325991
+      "balls": 217,
+      "strikeRate": 164.0552995391705
     },
     "TM Dilshan": {
       "runs": 44,
-      "balls": 55,
-      "strikeRate": 80
+      "balls": 53,
+      "strikeRate": 83.01886792452831
     },
     "AB de Villiers": {
       "runs": 111,
-      "balls": 123,
-      "strikeRate": 90.2439024390244
+      "balls": 119,
+      "strikeRate": 93.27731092436974
     },
     "KD Karthik": {
       "runs": 278,
-      "balls": 242,
-      "strikeRate": 114.87603305785123
+      "balls": 236,
+      "strikeRate": 117.79661016949152
     },
     "M Manhas": {
       "runs": 157,
-      "balls": 151,
-      "strikeRate": 103.97350993377484
+      "balls": 149,
+      "strikeRate": 105.36912751677852
     },
     "MF Maharoof": {
       "runs": 31,
-      "balls": 24,
-      "strikeRate": 129.16666666666669
+      "balls": 23,
+      "strikeRate": 134.7826086956522
     },
     "JH Kallis": {
       "runs": 572,
-      "balls": 517,
-      "strikeRate": 110.63829787234043
+      "balls": 489,
+      "strikeRate": 116.97341513292434
     },
     "SP Goswami": {
       "runs": 8,
@@ -1781,28 +1781,28 @@
     },
     "MK Pandey": {
       "runs": 249,
-      "balls": 233,
-      "strikeRate": 106.86695278969958
+      "balls": 225,
+      "strikeRate": 110.66666666666667
     },
     "V Kohli": {
       "runs": 307,
-      "balls": 216,
-      "strikeRate": 142.12962962962962
+      "balls": 211,
+      "strikeRate": 145.49763033175356
     },
     "EJG Morgan": {
       "runs": 35,
-      "balls": 31,
-      "strikeRate": 112.90322580645163
+      "balls": 30,
+      "strikeRate": 116.66666666666667
     },
     "R Dravid": {
       "runs": 256,
-      "balls": 203,
-      "strikeRate": 126.10837438423646
+      "balls": 199,
+      "strikeRate": 128.643216080402
     },
     "RV Uthappa": {
       "runs": 374,
-      "balls": 224,
-      "strikeRate": 166.96428571428572
+      "balls": 218,
+      "strikeRate": 171.55963302752292
     },
     "RE van der Merwe": {
       "runs": 1,
@@ -1816,38 +1816,38 @@
     },
     "M Vijay": {
       "runs": 458,
-      "balls": 305,
-      "strikeRate": 150.1639344262295
+      "balls": 292,
+      "strikeRate": 156.84931506849315
     },
     "ML Hayden": {
       "runs": 346,
-      "balls": 295,
-      "strikeRate": 117.28813559322033
+      "balls": 279,
+      "strikeRate": 124.01433691756272
     },
     "SK Raina": {
       "runs": 528,
-      "balls": 387,
-      "strikeRate": 136.43410852713177
+      "balls": 364,
+      "strikeRate": 145.05494505494505
     },
     "S Badrinath": {
       "runs": 356,
-      "balls": 310,
-      "strikeRate": 114.83870967741936
+      "balls": 301,
+      "strikeRate": 118.27242524916943
     },
     "JM Kemp": {
       "runs": 26,
-      "balls": 25,
-      "strikeRate": 104
+      "balls": 24,
+      "strikeRate": 108.33333333333333
     },
     "MS Dhoni": {
       "runs": 287,
-      "balls": 215,
-      "strikeRate": 133.48837209302326
+      "balls": 210,
+      "strikeRate": 136.66666666666666
     },
     "JA Morkel": {
       "runs": 199,
-      "balls": 135,
-      "strikeRate": 147.40740740740742
+      "balls": 131,
+      "strikeRate": 151.9083969465649
     },
     "R Ashwin": {
       "runs": 30,
@@ -1881,8 +1881,8 @@
     },
     "LR Shukla": {
       "runs": 36,
-      "balls": 27,
-      "strikeRate": 133.33333333333331
+      "balls": 26,
+      "strikeRate": 138.46153846153845
     },
     "RS Gavaskar": {
       "runs": 2,
@@ -1906,8 +1906,8 @@
     },
     "KA Pollard": {
       "runs": 273,
-      "balls": 152,
-      "strikeRate": 179.60526315789474
+      "balls": 146,
+      "strikeRate": 186.986301369863
     },
     "DJ Bravo": {
       "runs": 61,
@@ -1916,17 +1916,17 @@
     },
     "A Mishra": {
       "runs": 39,
-      "balls": 54,
-      "strikeRate": 72.22222222222221
+      "balls": 50,
+      "strikeRate": 78
     },
     "PJ Sangwan": {
       "runs": 10,
-      "balls": 15,
-      "strikeRate": 66.66666666666666
+      "balls": 14,
+      "strikeRate": 71.42857142857143
     },
     "S Ladda": {
       "runs": 0,
-      "balls": 10,
+      "balls": 9,
       "strikeRate": 0
     },
     "DP Nannes": {
@@ -1936,18 +1936,18 @@
     },
     "MJ Lumb": {
       "runs": 278,
-      "balls": 196,
-      "strikeRate": 141.83673469387753
+      "balls": 189,
+      "strikeRate": 147.0899470899471
     },
     "DR Martyn": {
       "runs": 19,
-      "balls": 26,
-      "strikeRate": 73.07692307692307
+      "balls": 24,
+      "strikeRate": 79.16666666666666
     },
     "S Narwal": {
       "runs": 14,
-      "balls": 13,
-      "strikeRate": 107.6923076923077
+      "balls": 12,
+      "strikeRate": 116.66666666666667
     },
     "M Morkel": {
       "runs": 9,
@@ -1961,13 +1961,13 @@
     },
     "SK Trivedi": {
       "runs": 20,
-      "balls": 15,
-      "strikeRate": 133.33333333333331
+      "balls": 14,
+      "strikeRate": 142.85714285714286
     },
     "DA Warner": {
       "runs": 282,
-      "balls": 195,
-      "strikeRate": 144.6153846153846
+      "balls": 189,
+      "strikeRate": 149.20634920634922
     },
     "R Bhatia": {
       "runs": 24,
@@ -1976,18 +1976,18 @@
     },
     "PA Patel": {
       "runs": 72,
-      "balls": 83,
-      "strikeRate": 86.74698795180723
+      "balls": 79,
+      "strikeRate": 91.13924050632912
     },
     "RP Singh": {
       "runs": 9,
-      "balls": 20,
-      "strikeRate": 45
+      "balls": 19,
+      "strikeRate": 47.368421052631575
     },
     "AB Barath": {
       "runs": 42,
-      "balls": 43,
-      "strikeRate": 97.67441860465115
+      "balls": 42,
+      "strikeRate": 100
     },
     "Bipul Sharma": {
       "runs": 9,
@@ -1996,8 +1996,8 @@
     },
     "FY Fazal": {
       "runs": 164,
-      "balls": 160,
-      "strikeRate": 102.49999999999999
+      "balls": 153,
+      "strikeRate": 107.18954248366013
     },
     "AC Voges": {
       "runs": 181,
@@ -2011,13 +2011,13 @@
     },
     "MD Mishra": {
       "runs": 166,
-      "balls": 149,
-      "strikeRate": 111.40939597315436
+      "balls": 142,
+      "strikeRate": 116.90140845070422
     },
     "Y Venugopal Rao": {
       "runs": 34,
-      "balls": 44,
-      "strikeRate": 77.27272727272727
+      "balls": 43,
+      "strikeRate": 79.06976744186046
     },
     "MC Henriques": {
       "runs": 11,
@@ -2026,8 +2026,8 @@
     },
     "Y Nagar": {
       "runs": 1,
-      "balls": 7,
-      "strikeRate": 14.285714285714285
+      "balls": 6,
+      "strikeRate": 16.666666666666664
     },
     "UT Yadav": {
       "runs": 3,
@@ -2036,23 +2036,23 @@
     },
     "J Theron": {
       "runs": 2,
-      "balls": 6,
-      "strikeRate": 33.33333333333333
+      "balls": 5,
+      "strikeRate": 40
     },
     "MS Gony": {
       "runs": 2,
-      "balls": 7,
-      "strikeRate": 28.57142857142857
+      "balls": 6,
+      "strikeRate": 33.33333333333333
     },
     "CH Gayle": {
       "runs": 292,
-      "balls": 197,
-      "strikeRate": 148.2233502538071
+      "balls": 183,
+      "strikeRate": 159.56284153005464
     },
     "S Dhawan": {
       "runs": 191,
-      "balls": 180,
-      "strikeRate": 106.11111111111111
+      "balls": 169,
+      "strikeRate": 113.01775147928994
     },
     "MV Boucher": {
       "runs": 13,
@@ -2081,8 +2081,8 @@
     },
     "DJ Hussey": {
       "runs": 94,
-      "balls": 89,
-      "strikeRate": 105.61797752808988
+      "balls": 85,
+      "strikeRate": 110.58823529411765
     },
     "K Goel": {
       "runs": 18,
@@ -2091,23 +2091,23 @@
     },
     "B Lee": {
       "runs": 11,
-      "balls": 11,
-      "strikeRate": 100
+      "balls": 9,
+      "strikeRate": 122.22222222222223
     },
     "KM Jadhav": {
       "runs": 76,
-      "balls": 60,
-      "strikeRate": 126.66666666666666
+      "balls": 56,
+      "strikeRate": 135.71428571428572
     },
     "AB McDonald": {
       "runs": 65,
-      "balls": 54,
-      "strikeRate": 120.37037037037037
+      "balls": 52,
+      "strikeRate": 125
     },
     "R Vinay Kumar": {
       "runs": 27,
-      "balls": 35,
-      "strikeRate": 77.14285714285715
+      "balls": 32,
+      "strikeRate": 84.375
     },
     "DW Steyn": {
       "runs": 13,
@@ -2116,8 +2116,8 @@
     },
     "A Kumble": {
       "runs": 6,
-      "balls": 12,
-      "strikeRate": 50
+      "balls": 11,
+      "strikeRate": 54.54545454545454
     },
     "SW Tait": {
       "runs": 12,
@@ -2141,13 +2141,13 @@
     },
     "PD Collingwood": {
       "runs": 203,
-      "balls": 159,
-      "strikeRate": 127.67295597484276
+      "balls": 156,
+      "strikeRate": 130.12820512820514
     },
     "AB Agarkar": {
       "runs": 40,
-      "balls": 30,
-      "strikeRate": 133.33333333333331
+      "balls": 28,
+      "strikeRate": 142.85714285714286
     },
     "CK Langeveldt": {
       "runs": 0,
@@ -2156,8 +2156,8 @@
     },
     "SE Marsh": {
       "runs": 147,
-      "balls": 117,
-      "strikeRate": 125.64102564102564
+      "balls": 114,
+      "strikeRate": 128.94736842105263
     },
     "VS Malik": {
       "runs": 6,
@@ -2166,8 +2166,8 @@
     },
     "KP Pietersen": {
       "runs": 236,
-      "balls": 159,
-      "strikeRate": 148.42767295597483
+      "balls": 157,
+      "strikeRate": 150.31847133757964
     },
     "CL White": {
       "runs": 48,
@@ -2176,8 +2176,8 @@
     },
     "SR Watson": {
       "runs": 185,
-      "balls": 117,
-      "strikeRate": 158.1196581196581
+      "balls": 113,
+      "strikeRate": 163.71681415929206
     },
     "AS Raut": {
       "runs": 56,
@@ -2196,13 +2196,13 @@
     },
     "DL Vettori": {
       "runs": 33,
-      "balls": 28,
-      "strikeRate": 117.85714285714286
+      "balls": 27,
+      "strikeRate": 122.22222222222223
     },
     "LRPL Taylor": {
       "runs": 88,
-      "balls": 77,
-      "strikeRate": 114.28571428571428
+      "balls": 75,
+      "strikeRate": 117.33333333333333
     },
     "A Mithun": {
       "runs": 5,
@@ -2216,8 +2216,8 @@
     },
     "AP Dole": {
       "runs": 34,
-      "balls": 23,
-      "strikeRate": 147.82608695652172
+      "balls": 22,
+      "strikeRate": 154.54545454545453
     },
     "DR Smith": {
       "runs": 22,
@@ -2236,18 +2236,18 @@
     },
     "AN Ahmed": {
       "runs": 4,
-      "balls": 8,
-      "strikeRate": 50
+      "balls": 7,
+      "strikeRate": 57.14285714285714
     },
     "BB McCullum": {
       "runs": 114,
-      "balls": 117,
-      "strikeRate": 97.43589743589743
+      "balls": 109,
+      "strikeRate": 104.58715596330275
     },
     "JP Duminy": {
       "runs": 157,
-      "balls": 134,
-      "strikeRate": 117.16417910447761
+      "balls": 131,
+      "strikeRate": 119.84732824427482
     },
     "RS Sodhi": {
       "runs": 4,
@@ -2256,8 +2256,8 @@
     },
     "DE Bollinger": {
       "runs": 18,
-      "balls": 17,
-      "strikeRate": 105.88235294117648
+      "balls": 16,
+      "strikeRate": 112.5
     },
     "AB Dinda": {
       "runs": 0,
@@ -2271,23 +2271,23 @@
     },
     "S Sriram": {
       "runs": 27,
-      "balls": 31,
-      "strikeRate": 87.09677419354838
+      "balls": 29,
+      "strikeRate": 93.10344827586206
     },
     "A Nehra": {
       "runs": 23,
-      "balls": 20,
-      "strikeRate": 114.99999999999999
+      "balls": 19,
+      "strikeRate": 121.05263157894737
     },
     "B Sumanth": {
       "runs": 35,
-      "balls": 38,
-      "strikeRate": 92.10526315789474
+      "balls": 37,
+      "strikeRate": 94.5945945945946
     },
     "C Madan": {
       "runs": 15,
-      "balls": 21,
-      "strikeRate": 71.42857142857143
+      "balls": 18,
+      "strikeRate": 83.33333333333334
     },
     "Iqbal Abdulla": {
       "runs": 0,
@@ -2301,8 +2301,8 @@
     },
     "MR Marsh": {
       "runs": 28,
-      "balls": 31,
-      "strikeRate": 90.32258064516128
+      "balls": 30,
+      "strikeRate": 93.33333333333333
     },
     "AM Nayar": {
       "runs": 58,
@@ -2326,8 +2326,8 @@
     },
     "S Anirudha": {
       "runs": 30,
-      "balls": 19,
-      "strikeRate": 157.89473684210526
+      "balls": 18,
+      "strikeRate": 166.66666666666669
     },
     "Harmeet Singh": {
       "runs": 0,
@@ -2348,28 +2348,28 @@
   "2011": {
     "S Anirudha": {
       "runs": 83,
-      "balls": 78,
-      "strikeRate": 106.41025641025641
+      "balls": 74,
+      "strikeRate": 112.16216216216218
     },
     "M Vijay": {
       "runs": 434,
-      "balls": 349,
-      "strikeRate": 124.35530085959886
+      "balls": 339,
+      "strikeRate": 128.023598820059
     },
     "SK Raina": {
       "runs": 438,
-      "balls": 335,
-      "strikeRate": 130.7462686567164
+      "balls": 323,
+      "strikeRate": 135.60371517027863
     },
     "MS Dhoni": {
       "runs": 392,
-      "balls": 247,
-      "strikeRate": 158.70445344129556
+      "balls": 245,
+      "strikeRate": 160
     },
     "JA Morkel": {
       "runs": 138,
-      "balls": 108,
-      "strikeRate": 127.77777777777777
+      "balls": 100,
+      "strikeRate": 138
     },
     "SB Styris": {
       "runs": 5,
@@ -2378,33 +2378,33 @@
     },
     "MS Bisla": {
       "runs": 72,
-      "balls": 90,
-      "strikeRate": 80
+      "balls": 89,
+      "strikeRate": 80.89887640449437
     },
     "JH Kallis": {
       "runs": 424,
-      "balls": 386,
-      "strikeRate": 109.84455958549222
+      "balls": 378,
+      "strikeRate": 112.16931216931216
     },
     "YK Pathan": {
       "runs": 283,
-      "balls": 205,
-      "strikeRate": 138.04878048780486
+      "balls": 200,
+      "strikeRate": 141.5
     },
     "MK Tiwary": {
       "runs": 359,
-      "balls": 336,
-      "strikeRate": 106.84523809523809
+      "balls": 322,
+      "strikeRate": 111.49068322981365
     },
     "EJG Morgan": {
       "runs": 137,
-      "balls": 123,
-      "strikeRate": 111.3821138211382
+      "balls": 117,
+      "strikeRate": 117.0940170940171
     },
     "G Gambhir": {
       "runs": 378,
-      "balls": 332,
-      "strikeRate": 113.85542168674698
+      "balls": 314,
+      "strikeRate": 120.38216560509554
     },
     "LR Shukla": {
       "runs": 14,
@@ -2418,53 +2418,53 @@
     },
     "R Bhatia": {
       "runs": 25,
-      "balls": 23,
-      "strikeRate": 108.69565217391303
+      "balls": 22,
+      "strikeRate": 113.63636363636364
     },
     "S Dhawan": {
       "runs": 400,
-      "balls": 315,
-      "strikeRate": 126.98412698412697
+      "balls": 309,
+      "strikeRate": 129.44983818770226
     },
     "IR Jaggi": {
       "runs": 28,
-      "balls": 38,
-      "strikeRate": 73.68421052631578
+      "balls": 37,
+      "strikeRate": 75.67567567567568
     },
     "KC Sangakkara": {
       "runs": 358,
-      "balls": 298,
-      "strikeRate": 120.13422818791946
+      "balls": 291,
+      "strikeRate": 123.02405498281787
     },
     "B Chipli": {
       "runs": 207,
-      "balls": 172,
-      "strikeRate": 120.34883720930232
+      "balls": 170,
+      "strikeRate": 121.76470588235293
     },
     "JP Duminy": {
       "runs": 205,
-      "balls": 176,
-      "strikeRate": 116.47727272727273
+      "balls": 173,
+      "strikeRate": 118.4971098265896
     },
     "DT Christian": {
       "runs": 190,
-      "balls": 161,
-      "strikeRate": 118.01242236024845
+      "balls": 157,
+      "strikeRate": 121.01910828025477
     },
     "DB Ravi Teja": {
       "runs": 183,
-      "balls": 147,
-      "strikeRate": 124.48979591836735
+      "balls": 143,
+      "strikeRate": 127.97202797202797
     },
     "DW Steyn": {
       "runs": 36,
-      "balls": 37,
-      "strikeRate": 97.2972972972973
+      "balls": 35,
+      "strikeRate": 102.85714285714285
     },
     "A Mishra": {
       "runs": 68,
-      "balls": 52,
-      "strikeRate": 130.76923076923077
+      "balls": 49,
+      "strikeRate": 138.77551020408163
     },
     "I Sharma": {
       "runs": 4,
@@ -2473,98 +2473,98 @@
     },
     "AG Paunikar": {
       "runs": 49,
-      "balls": 60,
-      "strikeRate": 81.66666666666667
+      "balls": 54,
+      "strikeRate": 90.74074074074075
     },
     "R Dravid": {
       "runs": 343,
-      "balls": 320,
-      "strikeRate": 107.18749999999999
+      "balls": 312,
+      "strikeRate": 109.93589743589745
     },
     "J Botha": {
       "runs": 230,
-      "balls": 200,
-      "strikeRate": 114.99999999999999
+      "balls": 198,
+      "strikeRate": 116.16161616161615
     },
     "LRPL Taylor": {
       "runs": 181,
-      "balls": 158,
-      "strikeRate": 114.55696202531647
+      "balls": 150,
+      "strikeRate": 120.66666666666667
     },
     "BB McCullum": {
       "runs": 357,
-      "balls": 292,
-      "strikeRate": 122.26027397260273
+      "balls": 272,
+      "strikeRate": 131.25
     },
     "VVS Laxman": {
       "runs": 44,
-      "balls": 42,
-      "strikeRate": 104.76190476190477
+      "balls": 41,
+      "strikeRate": 107.31707317073172
     },
     "DPMD Jayawardene": {
       "runs": 299,
-      "balls": 272,
-      "strikeRate": 109.9264705882353
+      "balls": 257,
+      "strikeRate": 116.34241245136188
     },
     "BJ Hodge": {
       "runs": 285,
-      "balls": 245,
-      "strikeRate": 116.3265306122449
+      "balls": 234,
+      "strikeRate": 121.79487179487178
     },
     "RA Jadeja": {
       "runs": 283,
-      "balls": 234,
-      "strikeRate": 120.94017094017093
+      "balls": 227,
+      "strikeRate": 124.66960352422906
     },
     "RV Gomez": {
       "runs": 46,
-      "balls": 52,
-      "strikeRate": 88.46153846153845
+      "balls": 50,
+      "strikeRate": 92
     },
     "PA Patel": {
       "runs": 202,
-      "balls": 189,
-      "strikeRate": 106.87830687830689
+      "balls": 182,
+      "strikeRate": 110.98901098901099
     },
     "MA Agarwal": {
       "runs": 141,
-      "balls": 129,
-      "strikeRate": 109.30232558139534
+      "balls": 117,
+      "strikeRate": 120.51282051282051
     },
     "TM Dilshan": {
       "runs": 226,
-      "balls": 185,
-      "strikeRate": 122.16216216216216
+      "balls": 180,
+      "strikeRate": 125.55555555555556
     },
     "V Kohli": {
       "runs": 557,
-      "balls": 473,
-      "strikeRate": 117.75898520084567
+      "balls": 459,
+      "strikeRate": 121.35076252723312
     },
     "AB de Villiers": {
       "runs": 312,
-      "balls": 248,
-      "strikeRate": 125.80645161290323
+      "balls": 242,
+      "strikeRate": 128.92561983471074
     },
     "SS Tiwary": {
       "runs": 187,
-      "balls": 196,
-      "strikeRate": 95.40816326530613
+      "balls": 186,
+      "strikeRate": 100.53763440860214
     },
     "AUK Pathan": {
       "runs": 33,
-      "balls": 18,
-      "strikeRate": 183.33333333333331
+      "balls": 16,
+      "strikeRate": 206.25
     },
     "DA Warner": {
       "runs": 324,
-      "balls": 281,
-      "strikeRate": 115.30249110320285
+      "balls": 275,
+      "strikeRate": 117.81818181818183
     },
     "V Sehwag": {
       "runs": 424,
-      "balls": 247,
-      "strikeRate": 171.65991902834008
+      "balls": 239,
+      "strikeRate": 177.40585774058576
     },
     "UBT Chand": {
       "runs": 2,
@@ -2573,23 +2573,23 @@
     },
     "AJ Finch": {
       "runs": 47,
-      "balls": 51,
-      "strikeRate": 92.15686274509804
+      "balls": 46,
+      "strikeRate": 102.17391304347827
     },
     "NV Ojha": {
       "runs": 160,
-      "balls": 169,
-      "strikeRate": 94.67455621301775
+      "balls": 161,
+      "strikeRate": 99.37888198757764
     },
     "Y Venugopal Rao": {
       "runs": 336,
-      "balls": 292,
-      "strikeRate": 115.06849315068493
+      "balls": 279,
+      "strikeRate": 120.43010752688173
     },
     "IK Pathan": {
       "runs": 150,
-      "balls": 146,
-      "strikeRate": 102.73972602739727
+      "balls": 137,
+      "strikeRate": 109.48905109489051
     },
     "RE van der Merwe": {
       "runs": 14,
@@ -2598,13 +2598,13 @@
     },
     "M Morkel": {
       "runs": 40,
-      "balls": 25,
-      "strikeRate": 160
+      "balls": 24,
+      "strikeRate": 166.66666666666669
     },
     "UT Yadav": {
       "runs": 1,
-      "balls": 6,
-      "strikeRate": 16.666666666666664
+      "balls": 5,
+      "strikeRate": 20
     },
     "AB Dinda": {
       "runs": 0,
@@ -2613,48 +2613,48 @@
     },
     "DJ Jacobs": {
       "runs": 92,
-      "balls": 91,
-      "strikeRate": 101.0989010989011
+      "balls": 88,
+      "strikeRate": 104.54545454545455
     },
     "SR Tendulkar": {
       "runs": 553,
-      "balls": 511,
-      "strikeRate": 108.21917808219179
+      "balls": 488,
+      "strikeRate": 113.31967213114753
     },
     "AT Rayudu": {
       "runs": 395,
-      "balls": 355,
-      "strikeRate": 111.26760563380283
+      "balls": 349,
+      "strikeRate": 113.18051575931231
     },
     "RG Sharma": {
       "runs": 372,
-      "balls": 304,
-      "strikeRate": 122.36842105263158
+      "balls": 297,
+      "strikeRate": 125.25252525252526
     },
     "AC Gilchrist": {
       "runs": 383,
-      "balls": 309,
-      "strikeRate": 123.94822006472492
+      "balls": 291,
+      "strikeRate": 131.6151202749141
     },
     "SE Marsh": {
       "runs": 504,
-      "balls": 349,
-      "strikeRate": 144.41260744985672
+      "balls": 343,
+      "strikeRate": 146.9387755102041
     },
     "PC Valthaty": {
       "runs": 463,
-      "balls": 351,
-      "strikeRate": 131.90883190883193
+      "balls": 334,
+      "strikeRate": 138.622754491018
     },
     "KD Karthik": {
       "runs": 282,
-      "balls": 225,
-      "strikeRate": 125.33333333333334
+      "balls": 220,
+      "strikeRate": 128.1818181818182
     },
     "AM Nayar": {
       "runs": 61,
-      "balls": 67,
-      "strikeRate": 91.04477611940298
+      "balls": 66,
+      "strikeRate": 92.42424242424242
     },
     "Sunny Singh": {
       "runs": 43,
@@ -2663,8 +2663,8 @@
     },
     "R McLaren": {
       "runs": 90,
-      "balls": 101,
-      "strikeRate": 89.10891089108911
+      "balls": 96,
+      "strikeRate": 93.75
     },
     "PP Chawla": {
       "runs": 48,
@@ -2673,8 +2673,8 @@
     },
     "P Kumar": {
       "runs": 27,
-      "balls": 33,
-      "strikeRate": 81.81818181818183
+      "balls": 31,
+      "strikeRate": 87.09677419354838
     },
     "NJ Rimmington": {
       "runs": 1,
@@ -2683,48 +2683,48 @@
     },
     "GC Smith": {
       "runs": 42,
-      "balls": 54,
-      "strikeRate": 77.77777777777779
+      "balls": 51,
+      "strikeRate": 82.35294117647058
     },
     "M Manhas": {
       "runs": 114,
-      "balls": 128,
-      "strikeRate": 89.0625
+      "balls": 123,
+      "strikeRate": 92.6829268292683
     },
     "JD Ryder": {
       "runs": 292,
-      "balls": 201,
-      "strikeRate": 145.273631840796
+      "balls": 196,
+      "strikeRate": 148.9795918367347
     },
     "RV Uthappa": {
       "runs": 264,
-      "balls": 215,
-      "strikeRate": 122.79069767441861
+      "balls": 205,
+      "strikeRate": 128.78048780487805
     },
     "Yuvraj Singh": {
       "runs": 343,
-      "balls": 269,
-      "strikeRate": 127.5092936802974
+      "balls": 261,
+      "strikeRate": 131.4176245210728
     },
     "AL Menaria": {
       "runs": 180,
-      "balls": 158,
-      "strikeRate": 113.9240506329114
+      "balls": 152,
+      "strikeRate": 118.42105263157893
     },
     "AM Rahane": {
       "runs": 120,
-      "balls": 99,
-      "strikeRate": 121.21212121212122
+      "balls": 98,
+      "strikeRate": 122.44897959183673
     },
     "S Badrinath": {
       "runs": 396,
-      "balls": 320,
-      "strikeRate": 123.75
+      "balls": 312,
+      "strikeRate": 126.92307692307692
     },
     "R Vinay Kumar": {
       "runs": 50,
-      "balls": 48,
-      "strikeRate": 104.16666666666667
+      "balls": 47,
+      "strikeRate": 106.38297872340425
     },
     "S Sreesanth": {
       "runs": 1,
@@ -2743,18 +2743,18 @@
     },
     "WD Parnell": {
       "runs": 37,
-      "balls": 42,
-      "strikeRate": 88.09523809523809
+      "balls": 39,
+      "strikeRate": 94.87179487179486
     },
     "R Sharma": {
       "runs": 24,
-      "balls": 23,
-      "strikeRate": 104.34782608695652
+      "balls": 21,
+      "strikeRate": 114.28571428571428
     },
     "S Sohal": {
       "runs": 249,
-      "balls": 201,
-      "strikeRate": 123.88059701492537
+      "balls": 190,
+      "strikeRate": 131.05263157894737
     },
     "Z Khan": {
       "runs": 21,
@@ -2763,38 +2763,38 @@
     },
     "CA Pujara": {
       "runs": 34,
-      "balls": 32,
-      "strikeRate": 106.25
+      "balls": 31,
+      "strikeRate": 109.6774193548387
     },
     "JJ van der Wath": {
       "runs": 18,
-      "balls": 17,
-      "strikeRate": 105.88235294117648
+      "balls": 16,
+      "strikeRate": 112.5
     },
     "R Ninan": {
       "runs": 3,
-      "balls": 6,
-      "strikeRate": 50
+      "balls": 5,
+      "strikeRate": 60
     },
     "DL Vettori": {
       "runs": 23,
-      "balls": 30,
-      "strikeRate": 76.66666666666667
+      "balls": 28,
+      "strikeRate": 82.14285714285714
     },
     "S Aravind": {
       "runs": 13,
-      "balls": 10,
-      "strikeRate": 130
+      "balls": 8,
+      "strikeRate": 162.5
     },
     "SR Watson": {
       "runs": 330,
-      "balls": 256,
-      "strikeRate": 128.90625
+      "balls": 252,
+      "strikeRate": 130.95238095238096
     },
     "MEK Hussey": {
       "runs": 492,
-      "balls": 423,
-      "strikeRate": 116.31205673758865
+      "balls": 413,
+      "strikeRate": 119.12832929782083
     },
     "MS Gony": {
       "runs": 0,
@@ -2808,8 +2808,8 @@
     },
     "JR Hopes": {
       "runs": 196,
-      "balls": 162,
-      "strikeRate": 120.98765432098766
+      "balls": 157,
+      "strikeRate": 124.84076433121018
     },
     "FY Fazal": {
       "runs": 19,
@@ -2818,8 +2818,8 @@
     },
     "AS Raut": {
       "runs": 60,
-      "balls": 59,
-      "strikeRate": 101.69491525423729
+      "balls": 58,
+      "strikeRate": 103.44827586206897
     },
     "SK Warne": {
       "runs": 10,
@@ -2848,18 +2848,18 @@
     },
     "Y Nagar": {
       "runs": 111,
-      "balls": 108,
-      "strikeRate": 102.77777777777777
+      "balls": 100,
+      "strikeRate": 111.00000000000001
     },
     "TD Paine": {
       "runs": 10,
-      "balls": 29,
-      "strikeRate": 34.48275862068966
+      "balls": 26,
+      "strikeRate": 38.46153846153847
     },
     "M Kartik": {
       "runs": 12,
-      "balls": 15,
-      "strikeRate": 80
+      "balls": 14,
+      "strikeRate": 85.71428571428571
     },
     "SB Wagh": {
       "runs": 2,
@@ -2873,13 +2873,13 @@
     },
     "JEC Franklin": {
       "runs": 107,
-      "balls": 80,
-      "strikeRate": 133.75
+      "balls": 78,
+      "strikeRate": 137.17948717948718
     },
     "A Symonds": {
       "runs": 135,
-      "balls": 143,
-      "strikeRate": 94.4055944055944
+      "balls": 138,
+      "strikeRate": 97.82608695652173
     },
     "KM Jadhav": {
       "runs": 18,
@@ -2893,8 +2893,8 @@
     },
     "Shakib Al Hasan": {
       "runs": 29,
-      "balls": 23,
-      "strikeRate": 126.08695652173914
+      "balls": 22,
+      "strikeRate": 131.8181818181818
     },
     "B Lee": {
       "runs": 5,
@@ -2918,18 +2918,18 @@
     },
     "DH Yagnik": {
       "runs": 16,
-      "balls": 23,
-      "strikeRate": 69.56521739130434
+      "balls": 21,
+      "strikeRate": 76.19047619047619
     },
     "R Sathish": {
       "runs": 25,
-      "balls": 35,
-      "strikeRate": 71.42857142857143
+      "balls": 34,
+      "strikeRate": 73.52941176470588
     },
     "KA Pollard": {
       "runs": 146,
-      "balls": 141,
-      "strikeRate": 103.54609929078013
+      "balls": 132,
+      "strikeRate": 110.6060606060606
     },
     "R Ashwin": {
       "runs": 2,
@@ -2958,43 +2958,43 @@
     },
     "CH Gayle": {
       "runs": 608,
-      "balls": 342,
-      "strikeRate": 177.77777777777777
+      "balls": 331,
+      "strikeRate": 183.6858006042296
     },
     "DJ Hussey": {
       "runs": 64,
-      "balls": 65,
-      "strikeRate": 98.46153846153847
+      "balls": 63,
+      "strikeRate": 101.58730158730158
     },
     "RJ Harris": {
       "runs": 31,
-      "balls": 39,
-      "strikeRate": 79.48717948717949
+      "balls": 38,
+      "strikeRate": 81.57894736842105
     },
     "NLTC Perera": {
       "runs": 23,
-      "balls": 29,
-      "strikeRate": 79.3103448275862
+      "balls": 27,
+      "strikeRate": 85.18518518518519
     },
     "M Muralitharan": {
       "runs": 5,
-      "balls": 8,
-      "strikeRate": 62.5
+      "balls": 7,
+      "strikeRate": 71.42857142857143
     },
     "MK Pandey": {
       "runs": 246,
-      "balls": 233,
-      "strikeRate": 105.5793991416309
+      "balls": 227,
+      "strikeRate": 108.37004405286343
     },
     "NL McCullum": {
       "runs": 26,
-      "balls": 23,
-      "strikeRate": 113.04347826086956
+      "balls": 22,
+      "strikeRate": 118.18181818181819
     },
     "JE Taylor": {
       "runs": 3,
-      "balls": 4,
-      "strikeRate": 75
+      "balls": 3,
+      "strikeRate": 100
     },
     "A Mithun": {
       "runs": 27,
@@ -3003,33 +3003,33 @@
     },
     "J Syed Mohammad": {
       "runs": 15,
-      "balls": 13,
-      "strikeRate": 115.38461538461537
+      "balls": 12,
+      "strikeRate": 125
     },
     "MR Marsh": {
       "runs": 50,
-      "balls": 50,
-      "strikeRate": 100
+      "balls": 49,
+      "strikeRate": 102.04081632653062
     },
     "SP Goswami": {
       "runs": 29,
-      "balls": 31,
-      "strikeRate": 93.54838709677419
+      "balls": 29,
+      "strikeRate": 100
     },
     "RN ten Doeschate": {
       "runs": 107,
-      "balls": 76,
-      "strikeRate": 140.78947368421052
+      "balls": 73,
+      "strikeRate": 146.57534246575344
     },
     "TR Birt": {
       "runs": 75,
-      "balls": 59,
-      "strikeRate": 127.11864406779661
+      "balls": 57,
+      "strikeRate": 131.57894736842107
     },
     "Harbhajan Singh": {
       "runs": 103,
-      "balls": 74,
-      "strikeRate": 139.1891891891892
+      "balls": 71,
+      "strikeRate": 145.07042253521126
     },
     "SL Malinga": {
       "runs": 8,
@@ -3043,8 +3043,8 @@
     },
     "M Kaif": {
       "runs": 41,
-      "balls": 35,
-      "strikeRate": 117.14285714285715
+      "balls": 33,
+      "strikeRate": 124.24242424242425
     },
     "Harpreet Singh": {
       "runs": 14,
@@ -3053,8 +3053,8 @@
     },
     "M Klinger": {
       "runs": 73,
-      "balls": 78,
-      "strikeRate": 93.58974358974359
+      "balls": 75,
+      "strikeRate": 97.33333333333334
     },
     "B Akhil": {
       "runs": 13,
@@ -3068,18 +3068,18 @@
     },
     "AC Blizzard": {
       "runs": 120,
-      "balls": 88,
-      "strikeRate": 136.36363636363635
+      "balls": 87,
+      "strikeRate": 137.93103448275863
     },
     "TL Suman": {
       "runs": 65,
-      "balls": 53,
-      "strikeRate": 122.64150943396226
+      "balls": 51,
+      "strikeRate": 127.45098039215685
     },
     "AA Jhunjhunwala": {
       "runs": 10,
-      "balls": 19,
-      "strikeRate": 52.63157894736842
+      "balls": 17,
+      "strikeRate": 58.82352941176471
     },
     "MV Boucher": {
       "runs": 6,
@@ -3098,13 +3098,13 @@
     },
     "CA Ingram": {
       "runs": 21,
-      "balls": 26,
-      "strikeRate": 80.76923076923077
+      "balls": 25,
+      "strikeRate": 84
     },
     "AB Agarkar": {
       "runs": 7,
-      "balls": 7,
-      "strikeRate": 100
+      "balls": 5,
+      "strikeRate": 140
     },
     "S Nadeem": {
       "runs": 0,
@@ -3118,8 +3118,8 @@
     },
     "Mandeep Singh": {
       "runs": 47,
-      "balls": 42,
-      "strikeRate": 111.90476190476191
+      "balls": 41,
+      "strikeRate": 114.6341463414634
     },
     "SD Chitnis": {
       "runs": 9,
@@ -3133,13 +3133,13 @@
     },
     "CJ Ferguson": {
       "runs": 48,
-      "balls": 56,
-      "strikeRate": 85.71428571428571
+      "balls": 54,
+      "strikeRate": 88.88888888888889
     },
     "SC Ganguly": {
       "runs": 50,
-      "balls": 61,
-      "strikeRate": 81.9672131147541
+      "balls": 58,
+      "strikeRate": 86.20689655172413
     },
     "DS Kulkarni": {
       "runs": 2,
@@ -3158,13 +3158,13 @@
     },
     "OA Shah": {
       "runs": 26,
-      "balls": 16,
-      "strikeRate": 162.5
+      "balls": 15,
+      "strikeRate": 173.33333333333334
     },
     "LA Pomersbach": {
       "runs": 51,
-      "balls": 41,
-      "strikeRate": 124.39024390243902
+      "balls": 39,
+      "strikeRate": 130.76923076923077
     },
     "KB Arun Karthik": {
       "runs": 7,
@@ -3218,18 +3218,18 @@
     },
     "WP Saha": {
       "runs": 68,
-      "balls": 67,
-      "strikeRate": 101.49253731343283
+      "balls": 63,
+      "strikeRate": 107.93650793650794
     },
     "Y Gnaneswara Rao": {
       "runs": 19,
-      "balls": 18,
-      "strikeRate": 105.55555555555556
+      "balls": 17,
+      "strikeRate": 111.76470588235294
     },
     "S Rana": {
       "runs": 18,
-      "balls": 16,
-      "strikeRate": 112.5
+      "balls": 15,
+      "strikeRate": 120
     },
     "BA Bhatt": {
       "runs": 0,
@@ -3250,43 +3250,43 @@
   "2012": {
     "F du Plessis": {
       "runs": 398,
-      "balls": 310,
-      "strikeRate": 128.38709677419357
+      "balls": 303,
+      "strikeRate": 131.35313531353134
     },
     "M Vijay": {
       "runs": 336,
-      "balls": 273,
-      "strikeRate": 123.07692307692308
+      "balls": 265,
+      "strikeRate": 126.79245283018868
     },
     "SK Raina": {
       "runs": 441,
-      "balls": 335,
-      "strikeRate": 131.6417910447761
+      "balls": 324,
+      "strikeRate": 136.11111111111111
     },
     "DJ Bravo": {
       "runs": 371,
-      "balls": 271,
-      "strikeRate": 136.90036900369006
+      "balls": 262,
+      "strikeRate": 141.6030534351145
     },
     "JA Morkel": {
       "runs": 107,
-      "balls": 71,
-      "strikeRate": 150.70422535211267
+      "balls": 68,
+      "strikeRate": 157.35294117647058
     },
     "S Badrinath": {
       "runs": 196,
-      "balls": 188,
-      "strikeRate": 104.25531914893618
+      "balls": 181,
+      "strikeRate": 108.28729281767954
     },
     "MS Dhoni": {
       "runs": 357,
-      "balls": 283,
-      "strikeRate": 126.14840989399295
+      "balls": 275,
+      "strikeRate": 129.8181818181818
     },
     "RA Jadeja": {
       "runs": 191,
-      "balls": 153,
-      "strikeRate": 124.83660130718954
+      "balls": 151,
+      "strikeRate": 126.49006622516556
     },
     "R Ashwin": {
       "runs": 18,
@@ -3305,58 +3305,58 @@
     },
     "RE Levi": {
       "runs": 83,
-      "balls": 74,
-      "strikeRate": 112.16216216216218
+      "balls": 73,
+      "strikeRate": 113.69863013698631
     },
     "SR Tendulkar": {
       "runs": 324,
-      "balls": 297,
-      "strikeRate": 109.09090909090908
+      "balls": 283,
+      "strikeRate": 114.48763250883391
     },
     "RG Sharma": {
       "runs": 433,
-      "balls": 350,
-      "strikeRate": 123.71428571428571
+      "balls": 341,
+      "strikeRate": 126.97947214076247
     },
     "AT Rayudu": {
       "runs": 333,
-      "balls": 261,
-      "strikeRate": 127.58620689655173
+      "balls": 252,
+      "strikeRate": 132.14285714285714
     },
     "JEC Franklin": {
       "runs": 220,
-      "balls": 229,
-      "strikeRate": 96.06986899563319
+      "balls": 222,
+      "strikeRate": 99.09909909909909
     },
     "BB McCullum": {
       "runs": 289,
-      "balls": 287,
-      "strikeRate": 100.69686411149826
+      "balls": 283,
+      "strikeRate": 102.12014134275617
     },
     "JH Kallis": {
       "runs": 409,
-      "balls": 393,
-      "strikeRate": 104.07124681933841
+      "balls": 382,
+      "strikeRate": 107.06806282722513
     },
     "G Gambhir": {
       "runs": 590,
-      "balls": 429,
-      "strikeRate": 137.52913752913753
+      "balls": 411,
+      "strikeRate": 143.5523114355231
     },
     "MK Tiwary": {
       "runs": 260,
-      "balls": 251,
-      "strikeRate": 103.58565737051792
+      "balls": 246,
+      "strikeRate": 105.6910569105691
     },
     "YK Pathan": {
       "runs": 194,
-      "balls": 179,
-      "strikeRate": 108.37988826815644
+      "balls": 166,
+      "strikeRate": 116.86746987951808
     },
     "DB Das": {
       "runs": 126,
-      "balls": 96,
-      "strikeRate": 131.25
+      "balls": 92,
+      "strikeRate": 136.95652173913044
     },
     "LR Shukla": {
       "runs": 75,
@@ -3365,13 +3365,13 @@
     },
     "R Bhatia": {
       "runs": 35,
-      "balls": 30,
-      "strikeRate": 116.66666666666667
+      "balls": 28,
+      "strikeRate": 125
     },
     "B Lee": {
       "runs": 42,
-      "balls": 21,
-      "strikeRate": 200
+      "balls": 20,
+      "strikeRate": 210
     },
     "Iqbal Abdulla": {
       "runs": 2,
@@ -3380,18 +3380,18 @@
     },
     "AJ Finch": {
       "runs": 55,
-      "balls": 52,
-      "strikeRate": 105.76923076923077
+      "balls": 51,
+      "strikeRate": 107.84313725490196
     },
     "V Sehwag": {
       "runs": 495,
-      "balls": 317,
-      "strikeRate": 156.15141955835963
+      "balls": 307,
+      "strikeRate": 161.23778501628664
     },
     "IK Pathan": {
       "runs": 176,
-      "balls": 133,
-      "strikeRate": 132.33082706766916
+      "balls": 126,
+      "strikeRate": 139.68253968253967
     },
     "GJ Maxwell": {
       "runs": 6,
@@ -3400,23 +3400,23 @@
     },
     "MK Pandey": {
       "runs": 143,
-      "balls": 115,
-      "strikeRate": 124.34782608695652
+      "balls": 110,
+      "strikeRate": 130
     },
     "WD Parnell": {
       "runs": 19,
-      "balls": 29,
-      "strikeRate": 65.51724137931035
+      "balls": 27,
+      "strikeRate": 70.37037037037037
     },
     "SC Ganguly": {
       "runs": 268,
-      "balls": 288,
-      "strikeRate": 93.05555555555556
+      "balls": 271,
+      "strikeRate": 98.8929889298893
     },
     "RV Uthappa": {
       "runs": 405,
-      "balls": 357,
-      "strikeRate": 113.4453781512605
+      "balls": 342,
+      "strikeRate": 118.42105263157893
     },
     "CJ Ferguson": {
       "runs": 50,
@@ -3425,18 +3425,18 @@
     },
     "SPD Smith": {
       "runs": 362,
-      "balls": 272,
-      "strikeRate": 133.08823529411765
+      "balls": 262,
+      "strikeRate": 138.1679389312977
     },
     "MN Samuels": {
       "runs": 124,
-      "balls": 124,
-      "strikeRate": 100
+      "balls": 123,
+      "strikeRate": 100.8130081300813
     },
     "B Kumar": {
       "runs": 40,
-      "balls": 41,
-      "strikeRate": 97.5609756097561
+      "balls": 40,
+      "strikeRate": 100
     },
     "M Kartik": {
       "runs": 26,
@@ -3445,8 +3445,8 @@
     },
     "KD Karthik": {
       "runs": 238,
-      "balls": 217,
-      "strikeRate": 109.6774193548387
+      "balls": 212,
+      "strikeRate": 112.26415094339623
     },
     "SA Yadav": {
       "runs": 0,
@@ -3455,23 +3455,23 @@
     },
     "KA Pollard": {
       "runs": 220,
-      "balls": 163,
-      "strikeRate": 134.96932515337423
+      "balls": 158,
+      "strikeRate": 139.24050632911394
     },
     "Harbhajan Singh": {
       "runs": 108,
-      "balls": 82,
-      "strikeRate": 131.70731707317074
+      "balls": 80,
+      "strikeRate": 135
     },
     "SL Malinga": {
       "runs": 55,
-      "balls": 55,
-      "strikeRate": 100
+      "balls": 53,
+      "strikeRate": 103.77358490566037
     },
     "PP Ojha": {
       "runs": 4,
-      "balls": 14,
-      "strikeRate": 28.57142857142857
+      "balls": 13,
+      "strikeRate": 30.76923076923077
     },
     "MM Patel": {
       "runs": 2,
@@ -3480,48 +3480,48 @@
     },
     "R Dravid": {
       "runs": 462,
-      "balls": 424,
-      "strikeRate": 108.96226415094338
+      "balls": 412,
+      "strikeRate": 112.13592233009709
     },
     "AM Rahane": {
       "runs": 560,
-      "balls": 448,
-      "strikeRate": 125
+      "balls": 433,
+      "strikeRate": 129.33025404157044
     },
     "AL Menaria": {
       "runs": 220,
-      "balls": 207,
-      "strikeRate": 106.28019323671498
+      "balls": 200,
+      "strikeRate": 110.00000000000001
     },
     "BJ Hodge": {
       "runs": 245,
-      "balls": 180,
-      "strikeRate": 136.11111111111111
+      "balls": 173,
+      "strikeRate": 141.6184971098266
     },
     "OA Shah": {
       "runs": 340,
-      "balls": 269,
-      "strikeRate": 126.39405204460968
+      "balls": 255,
+      "strikeRate": 133.33333333333331
     },
     "KK Cooper": {
       "runs": 38,
-      "balls": 20,
-      "strikeRate": 190
+      "balls": 19,
+      "strikeRate": 200
     },
     "AC Gilchrist": {
       "runs": 172,
-      "balls": 147,
-      "strikeRate": 117.00680272108843
+      "balls": 142,
+      "strikeRate": 121.12676056338027
     },
     "PC Valthaty": {
       "runs": 30,
-      "balls": 52,
-      "strikeRate": 57.692307692307686
+      "balls": 51,
+      "strikeRate": 58.82352941176471
     },
     "SE Marsh": {
       "runs": 336,
-      "balls": 288,
-      "strikeRate": 116.66666666666667
+      "balls": 280,
+      "strikeRate": 120
     },
     "AM Nayar": {
       "runs": 45,
@@ -3530,13 +3530,13 @@
     },
     "Mandeep Singh": {
       "runs": 432,
-      "balls": 349,
-      "strikeRate": 123.78223495702005
+      "balls": 341,
+      "strikeRate": 126.68621700879766
     },
     "DJ Hussey": {
       "runs": 396,
-      "balls": 313,
-      "strikeRate": 126.51757188498402
+      "balls": 305,
+      "strikeRate": 129.8360655737705
     },
     "Bipul Sharma": {
       "runs": 72,
@@ -3550,13 +3550,13 @@
     },
     "JP Faulkner": {
       "runs": 14,
-      "balls": 14,
-      "strikeRate": 100
+      "balls": 13,
+      "strikeRate": 107.6923076923077
     },
     "P Kumar": {
       "runs": 35,
-      "balls": 32,
-      "strikeRate": 109.375
+      "balls": 29,
+      "strikeRate": 120.6896551724138
     },
     "Harmeet Singh": {
       "runs": 15,
@@ -3565,63 +3565,63 @@
     },
     "AB McDonald": {
       "runs": 47,
-      "balls": 36,
-      "strikeRate": 130.55555555555557
+      "balls": 35,
+      "strikeRate": 134.28571428571428
     },
     "CA Pujara": {
       "runs": 17,
-      "balls": 23,
-      "strikeRate": 73.91304347826086
+      "balls": 22,
+      "strikeRate": 77.27272727272727
     },
     "V Kohli": {
       "runs": 364,
-      "balls": 333,
-      "strikeRate": 109.30930930930931
+      "balls": 325,
+      "strikeRate": 112.00000000000001
     },
     "AB de Villiers": {
       "runs": 319,
-      "balls": 203,
-      "strikeRate": 157.14285714285714
+      "balls": 197,
+      "strikeRate": 161.9289340101523
     },
     "SS Tiwary": {
       "runs": 191,
-      "balls": 173,
-      "strikeRate": 110.40462427745665
+      "balls": 167,
+      "strikeRate": 114.37125748502994
     },
     "MA Agarwal": {
       "runs": 225,
-      "balls": 164,
-      "strikeRate": 137.19512195121953
+      "balls": 157,
+      "strikeRate": 143.312101910828
     },
     "DL Vettori": {
       "runs": 31,
-      "balls": 28,
-      "strikeRate": 110.71428571428572
+      "balls": 26,
+      "strikeRate": 119.23076923076923
     },
     "R Vinay Kumar": {
       "runs": 68,
-      "balls": 65,
-      "strikeRate": 104.61538461538463
+      "balls": 62,
+      "strikeRate": 109.6774193548387
     },
     "HV Patel": {
       "runs": 15,
-      "balls": 17,
-      "strikeRate": 88.23529411764706
+      "balls": 15,
+      "strikeRate": 100
     },
     "NV Ojha": {
       "runs": 255,
-      "balls": 230,
-      "strikeRate": 110.86956521739131
+      "balls": 223,
+      "strikeRate": 114.34977578475336
     },
     "Y Venugopal Rao": {
       "runs": 132,
-      "balls": 129,
-      "strikeRate": 102.32558139534885
+      "balls": 126,
+      "strikeRate": 104.76190476190477
     },
     "Y Nagar": {
       "runs": 153,
-      "balls": 134,
-      "strikeRate": 114.17910447761194
+      "balls": 133,
+      "strikeRate": 115.0375939849624
     },
     "DAJ Bracewell": {
       "runs": 12,
@@ -3635,23 +3635,23 @@
     },
     "DJ Harris": {
       "runs": 111,
-      "balls": 103,
-      "strikeRate": 107.76699029126213
+      "balls": 101,
+      "strikeRate": 109.9009900990099
     },
     "S Dhawan": {
       "runs": 569,
-      "balls": 448,
-      "strikeRate": 127.00892857142858
+      "balls": 438,
+      "strikeRate": 129.90867579908675
     },
     "PA Patel": {
       "runs": 194,
-      "balls": 166,
-      "strikeRate": 116.86746987951808
+      "balls": 164,
+      "strikeRate": 118.29268292682926
     },
     "CL White": {
       "runs": 479,
-      "balls": 327,
-      "strikeRate": 146.48318042813455
+      "balls": 319,
+      "strikeRate": 150.15673981191222
     },
     "B Chipli": {
       "runs": 37,
@@ -3660,8 +3660,8 @@
     },
     "DT Christian": {
       "runs": 145,
-      "balls": 122,
-      "strikeRate": 118.85245901639345
+      "balls": 118,
+      "strikeRate": 122.88135593220339
     },
     "MS Gony": {
       "runs": 4,
@@ -3685,18 +3685,18 @@
     },
     "SP Goswami": {
       "runs": 69,
-      "balls": 69,
-      "strikeRate": 100
+      "balls": 67,
+      "strikeRate": 102.98507462686568
     },
     "SP Narine": {
       "runs": 9,
-      "balls": 8,
-      "strikeRate": 112.5
+      "balls": 7,
+      "strikeRate": 128.57142857142858
     },
     "JD Ryder": {
       "runs": 256,
-      "balls": 216,
-      "strikeRate": 118.5185185185185
+      "balls": 211,
+      "strikeRate": 121.32701421800948
     },
     "R Sharma": {
       "runs": 2,
@@ -3710,13 +3710,13 @@
     },
     "KC Sangakkara": {
       "runs": 200,
-      "balls": 190,
-      "strikeRate": 105.26315789473684
+      "balls": 183,
+      "strikeRate": 109.28961748633881
     },
     "A Mishra": {
       "runs": 16,
-      "balls": 21,
-      "strikeRate": 76.19047619047619
+      "balls": 20,
+      "strikeRate": 80
     },
     "TL Suman": {
       "runs": 15,
@@ -3725,8 +3725,8 @@
     },
     "MS Bisla": {
       "runs": 213,
-      "balls": 171,
-      "strikeRate": 124.56140350877195
+      "balls": 160,
+      "strikeRate": 133.125
     },
     "RN ten Doeschate": {
       "runs": 21,
@@ -3735,13 +3735,13 @@
     },
     "Shakib Al Hasan": {
       "runs": 91,
-      "balls": 77,
-      "strikeRate": 118.18181818181819
+      "balls": 73,
+      "strikeRate": 124.65753424657535
     },
     "CH Gayle": {
       "runs": 733,
-      "balls": 472,
-      "strikeRate": 155.29661016949152
+      "balls": 451,
+      "strikeRate": 162.52771618625277
     },
     "Z Khan": {
       "runs": 12,
@@ -3750,18 +3750,18 @@
     },
     "KP Pietersen": {
       "runs": 305,
-      "balls": 210,
-      "strikeRate": 145.23809523809524
+      "balls": 207,
+      "strikeRate": 147.34299516908214
     },
     "DPMD Jayawardene": {
       "runs": 335,
-      "balls": 306,
-      "strikeRate": 109.47712418300655
+      "balls": 298,
+      "strikeRate": 112.41610738255035
     },
     "J Botha": {
       "runs": 58,
-      "balls": 55,
-      "strikeRate": 105.45454545454544
+      "balls": 54,
+      "strikeRate": 107.40740740740742
     },
     "AA Chavan": {
       "runs": 11,
@@ -3770,7 +3770,7 @@
     },
     "A Singh": {
       "runs": 0,
-      "balls": 3,
+      "balls": 2,
       "strikeRate": 0
     },
     "SK Trivedi": {
@@ -3790,18 +3790,18 @@
     },
     "AD Mathews": {
       "runs": 127,
-      "balls": 110,
-      "strikeRate": 115.45454545454545
+      "balls": 108,
+      "strikeRate": 117.59259259259258
     },
     "M Manhas": {
       "runs": 120,
-      "balls": 99,
-      "strikeRate": 121.21212121212122
+      "balls": 96,
+      "strikeRate": 125
     },
     "A Nehra": {
       "runs": 11,
-      "balls": 13,
-      "strikeRate": 84.61538461538461
+      "balls": 12,
+      "strikeRate": 91.66666666666666
     },
     "AB Dinda": {
       "runs": 2,
@@ -3810,23 +3810,23 @@
     },
     "JP Duminy": {
       "runs": 244,
-      "balls": 195,
-      "strikeRate": 125.12820512820512
+      "balls": 190,
+      "strikeRate": 128.42105263157896
     },
     "AA Jhunjhunwala": {
       "runs": 24,
-      "balls": 27,
-      "strikeRate": 88.88888888888889
+      "balls": 26,
+      "strikeRate": 92.3076923076923
     },
     "LRPL Taylor": {
       "runs": 197,
-      "balls": 177,
-      "strikeRate": 111.2994350282486
+      "balls": 171,
+      "strikeRate": 115.2046783625731
     },
     "P Dogra": {
       "runs": 15,
-      "balls": 25,
-      "strikeRate": 60
+      "balls": 24,
+      "strikeRate": 62.5
     },
     "BA Bhatt": {
       "runs": 6,
@@ -3865,58 +3865,58 @@
     },
     "DH Yagnik": {
       "runs": 25,
-      "balls": 14,
-      "strikeRate": 178.57142857142858
+      "balls": 13,
+      "strikeRate": 192.30769230769232
     },
     "TM Dilshan": {
       "runs": 285,
-      "balls": 274,
-      "strikeRate": 104.01459854014598
+      "balls": 259,
+      "strikeRate": 110.03861003861005
     },
     "DA Warner": {
       "runs": 256,
-      "balls": 161,
-      "strikeRate": 159.0062111801242
+      "balls": 155,
+      "strikeRate": 165.16129032258064
     },
     "N Saini": {
       "runs": 140,
-      "balls": 143,
-      "strikeRate": 97.9020979020979
+      "balls": 140,
+      "strikeRate": 100
     },
     "DA Miller": {
       "runs": 98,
-      "balls": 76,
-      "strikeRate": 128.94736842105263
+      "balls": 75,
+      "strikeRate": 130.66666666666666
     },
     "Azhar Mahmood": {
       "runs": 186,
-      "balls": 145,
-      "strikeRate": 128.2758620689655
+      "balls": 142,
+      "strikeRate": 130.98591549295776
     },
     "P Negi": {
       "runs": 36,
-      "balls": 30,
-      "strikeRate": 120
+      "balls": 29,
+      "strikeRate": 124.13793103448276
     },
     "NLTC Perera": {
       "runs": 4,
-      "balls": 12,
-      "strikeRate": 33.33333333333333
+      "balls": 9,
+      "strikeRate": 44.44444444444444
     },
     "IR Jaggi": {
       "runs": 15,
-      "balls": 22,
-      "strikeRate": 68.18181818181817
+      "balls": 21,
+      "strikeRate": 71.42857142857143
     },
     "STR Binny": {
       "runs": 90,
-      "balls": 70,
-      "strikeRate": 128.57142857142858
+      "balls": 67,
+      "strikeRate": 134.32835820895522
     },
     "RJ Peterson": {
       "runs": 32,
-      "balls": 32,
-      "strikeRate": 100
+      "balls": 30,
+      "strikeRate": 106.66666666666667
     },
     "AC Thomas": {
       "runs": 19,
@@ -3940,8 +3940,8 @@
     },
     "A Ashish Reddy": {
       "runs": 35,
-      "balls": 30,
-      "strikeRate": 116.66666666666667
+      "balls": 29,
+      "strikeRate": 120.6896551724138
     },
     "V Pratap Singh": {
       "runs": 0,
@@ -3950,8 +3950,8 @@
     },
     "MEK Hussey": {
       "runs": 261,
-      "balls": 241,
-      "strikeRate": 108.29875518672199
+      "balls": 236,
+      "strikeRate": 110.59322033898304
     },
     "BB Samantray": {
       "runs": 2,
@@ -3960,23 +3960,23 @@
     },
     "MJ Clarke": {
       "runs": 98,
-      "balls": 96,
-      "strikeRate": 102.08333333333333
+      "balls": 94,
+      "strikeRate": 104.25531914893618
     },
     "SR Watson": {
       "runs": 255,
-      "balls": 171,
-      "strikeRate": 149.12280701754386
+      "balls": 168,
+      "strikeRate": 151.78571428571428
     },
     "AUK Pathan": {
       "runs": 6,
-      "balls": 8,
-      "strikeRate": 75
+      "balls": 7,
+      "strikeRate": 85.71428571428571
     },
     "Gurkeerat Singh": {
       "runs": 86,
-      "balls": 54,
-      "strikeRate": 159.25925925925927
+      "balls": 52,
+      "strikeRate": 165.3846153846154
     },
     "RJ Harris": {
       "runs": 18,
@@ -3985,8 +3985,8 @@
     },
     "DR Smith": {
       "runs": 157,
-      "balls": 102,
-      "strikeRate": 153.921568627451
+      "balls": 97,
+      "strikeRate": 161.8556701030928
     },
     "J Syed Mohammad": {
       "runs": 4,
@@ -4005,18 +4005,18 @@
     },
     "AP Majumdar": {
       "runs": 87,
-      "balls": 77,
-      "strikeRate": 112.98701298701299
+      "balls": 76,
+      "strikeRate": 114.4736842105263
     },
     "SD Chitnis": {
       "runs": 66,
-      "balls": 64,
-      "strikeRate": 103.125
+      "balls": 62,
+      "strikeRate": 106.4516129032258
     },
     "PA Reddy": {
       "runs": 73,
-      "balls": 63,
-      "strikeRate": 115.87301587301589
+      "balls": 59,
+      "strikeRate": 123.72881355932203
     },
     "J Theron": {
       "runs": 7,
@@ -4025,8 +4025,8 @@
     },
     "S Anirudha": {
       "runs": 19,
-      "balls": 9,
-      "strikeRate": 211.11111111111111
+      "balls": 6,
+      "strikeRate": 316.66666666666663
     },
     "MD Mishra": {
       "runs": 4,
@@ -4040,8 +4040,8 @@
     },
     "HH Gibbs": {
       "runs": 81,
-      "balls": 91,
-      "strikeRate": 89.01098901098901
+      "balls": 88,
+      "strikeRate": 92.04545454545455
     },
     "P Awana": {
       "runs": 4,
@@ -4050,13 +4050,13 @@
     },
     "UBT Chand": {
       "runs": 36,
-      "balls": 35,
-      "strikeRate": 102.85714285714285
+      "balls": 34,
+      "strikeRate": 105.88235294117648
     },
     "AD Russell": {
       "runs": 47,
-      "balls": 27,
-      "strikeRate": 174.07407407407408
+      "balls": 26,
+      "strikeRate": 180.76923076923077
     },
     "UT Yadav": {
       "runs": 2,
@@ -4070,8 +4070,8 @@
     },
     "CA Lynn": {
       "runs": 6,
-      "balls": 10,
-      "strikeRate": 60
+      "balls": 9,
+      "strikeRate": 66.66666666666666
     },
     "Harpreet Singh": {
       "runs": 6,
@@ -4085,7 +4085,7 @@
     },
     "P Parameswaran": {
       "runs": 0,
-      "balls": 2,
+      "balls": 1,
       "strikeRate": 0
     },
     "DS Kulkarni": {
@@ -4102,23 +4102,23 @@
   "2013": {
     "UBT Chand": {
       "runs": 158,
-      "balls": 163,
-      "strikeRate": 96.93251533742331
+      "balls": 157,
+      "strikeRate": 100.63694267515923
     },
     "DPMD Jayawardene": {
       "runs": 331,
-      "balls": 322,
-      "strikeRate": 102.79503105590062
+      "balls": 312,
+      "strikeRate": 106.08974358974359
     },
     "DA Warner": {
       "runs": 410,
-      "balls": 333,
-      "strikeRate": 123.12312312312312
+      "balls": 324,
+      "strikeRate": 126.54320987654322
     },
     "MC Juneja": {
       "runs": 125,
-      "balls": 134,
-      "strikeRate": 93.28358208955224
+      "balls": 128,
+      "strikeRate": 97.65625
     },
     "NV Ojha": {
       "runs": 9,
@@ -4132,13 +4132,13 @@
     },
     "IK Pathan": {
       "runs": 153,
-      "balls": 159,
-      "strikeRate": 96.22641509433963
+      "balls": 155,
+      "strikeRate": 98.70967741935483
     },
     "AD Russell": {
       "runs": 11,
-      "balls": 15,
-      "strikeRate": 73.33333333333333
+      "balls": 14,
+      "strikeRate": 78.57142857142857
     },
     "S Nadeem": {
       "runs": 14,
@@ -4152,58 +4152,58 @@
     },
     "MS Bisla": {
       "runs": 255,
-      "balls": 248,
-      "strikeRate": 102.8225806451613
+      "balls": 235,
+      "strikeRate": 108.51063829787233
     },
     "G Gambhir": {
       "runs": 406,
-      "balls": 354,
-      "strikeRate": 114.68926553672316
+      "balls": 342,
+      "strikeRate": 118.71345029239765
     },
     "JH Kallis": {
       "runs": 311,
-      "balls": 327,
-      "strikeRate": 95.10703363914374
+      "balls": 322,
+      "strikeRate": 96.58385093167702
     },
     "MK Tiwary": {
       "runs": 146,
-      "balls": 142,
-      "strikeRate": 102.8169014084507
+      "balls": 140,
+      "strikeRate": 104.28571428571429
     },
     "EJG Morgan": {
       "runs": 307,
-      "balls": 250,
-      "strikeRate": 122.8
+      "balls": 240,
+      "strikeRate": 127.91666666666666
     },
     "YK Pathan": {
       "runs": 332,
-      "balls": 247,
-      "strikeRate": 134.41295546558706
+      "balls": 239,
+      "strikeRate": 138.9121338912134
     },
     "CH Gayle": {
       "runs": 720,
-      "balls": 484,
-      "strikeRate": 148.7603305785124
+      "balls": 454,
+      "strikeRate": 158.59030837004406
     },
     "TM Dilshan": {
       "runs": 76,
-      "balls": 97,
-      "strikeRate": 78.35051546391753
+      "balls": 92,
+      "strikeRate": 82.6086956521739
     },
     "V Kohli": {
       "runs": 639,
-      "balls": 471,
-      "strikeRate": 135.66878980891718
+      "balls": 454,
+      "strikeRate": 140.7488986784141
     },
     "MA Agarwal": {
       "runs": 67,
-      "balls": 64,
-      "strikeRate": 104.6875
+      "balls": 62,
+      "strikeRate": 108.06451612903226
     },
     "DT Christian": {
       "runs": 6,
-      "balls": 16,
-      "strikeRate": 37.5
+      "balls": 15,
+      "strikeRate": 40
     },
     "KK Nair": {
       "runs": 9,
@@ -4212,93 +4212,93 @@
     },
     "KB Arun Karthik": {
       "runs": 41,
-      "balls": 40,
-      "strikeRate": 102.49999999999999
+      "balls": 38,
+      "strikeRate": 107.89473684210526
     },
     "RT Ponting": {
       "runs": 52,
-      "balls": 76,
-      "strikeRate": 68.42105263157895
+      "balls": 75,
+      "strikeRate": 69.33333333333334
     },
     "SR Tendulkar": {
       "runs": 287,
-      "balls": 243,
-      "strikeRate": 118.10699588477367
+      "balls": 231,
+      "strikeRate": 124.24242424242425
     },
     "KD Karthik": {
       "runs": 510,
-      "balls": 422,
-      "strikeRate": 120.85308056872037
+      "balls": 409,
+      "strikeRate": 124.69437652811737
     },
     "RG Sharma": {
       "runs": 538,
-      "balls": 415,
-      "strikeRate": 129.63855421686748
+      "balls": 408,
+      "strikeRate": 131.86274509803923
     },
     "AT Rayudu": {
       "runs": 265,
-      "balls": 235,
-      "strikeRate": 112.7659574468085
+      "balls": 229,
+      "strikeRate": 115.72052401746724
     },
     "Harbhajan Singh": {
       "runs": 116,
-      "balls": 82,
-      "strikeRate": 141.46341463414635
+      "balls": 79,
+      "strikeRate": 146.8354430379747
     },
     "KA Pollard": {
       "runs": 420,
-      "balls": 290,
-      "strikeRate": 144.82758620689654
+      "balls": 278,
+      "strikeRate": 151.0791366906475
     },
     "PA Reddy": {
       "runs": 91,
-      "balls": 104,
-      "strikeRate": 87.5
+      "balls": 101,
+      "strikeRate": 90.0990099009901
     },
     "PA Patel": {
       "runs": 294,
-      "balls": 261,
-      "strikeRate": 112.64367816091954
+      "balls": 255,
+      "strikeRate": 115.29411764705881
     },
     "KC Sangakkara": {
       "runs": 120,
-      "balls": 137,
-      "strikeRate": 87.59124087591242
+      "balls": 136,
+      "strikeRate": 88.23529411764706
     },
     "CL White": {
       "runs": 226,
-      "balls": 200,
-      "strikeRate": 112.99999999999999
+      "balls": 196,
+      "strikeRate": 115.3061224489796
     },
     "NLTC Perera": {
       "runs": 235,
-      "balls": 173,
-      "strikeRate": 135.83815028901734
+      "balls": 163,
+      "strikeRate": 144.17177914110428
     },
     "GH Vihari": {
       "runs": 241,
-      "balls": 287,
-      "strikeRate": 83.97212543554006
+      "balls": 277,
+      "strikeRate": 87.00361010830325
     },
     "A Ashish Reddy": {
       "runs": 125,
-      "balls": 90,
-      "strikeRate": 138.88888888888889
+      "balls": 89,
+      "strikeRate": 140.4494382022472
     },
     "DB Ravi Teja": {
       "runs": 14,
-      "balls": 18,
-      "strikeRate": 77.77777777777779
+      "balls": 17,
+      "strikeRate": 82.35294117647058
     },
     "RV Uthappa": {
       "runs": 434,
-      "balls": 385,
-      "strikeRate": 112.72727272727272
+      "balls": 368,
+      "strikeRate": 117.93478260869566
     },
     "MK Pandey": {
       "runs": 136,
-      "balls": 139,
-      "strikeRate": 97.84172661870504
+      "balls": 137,
+      "strikeRate": 99.27007299270073
     },
     "MN Samuels": {
       "runs": 8,
@@ -4307,33 +4307,33 @@
     },
     "Yuvraj Singh": {
       "runs": 238,
-      "balls": 193,
-      "strikeRate": 123.3160621761658
+      "balls": 190,
+      "strikeRate": 125.26315789473684
     },
     "LRPL Taylor": {
       "runs": 63,
-      "balls": 77,
-      "strikeRate": 81.81818181818183
+      "balls": 76,
+      "strikeRate": 82.89473684210526
     },
     "AM Nayar": {
       "runs": 66,
-      "balls": 74,
-      "strikeRate": 89.1891891891892
+      "balls": 73,
+      "strikeRate": 90.41095890410958
     },
     "MR Marsh": {
       "runs": 140,
-      "balls": 109,
-      "strikeRate": 128.44036697247708
+      "balls": 106,
+      "strikeRate": 132.0754716981132
     },
     "AD Mathews": {
       "runs": 172,
-      "balls": 141,
-      "strikeRate": 121.98581560283688
+      "balls": 139,
+      "strikeRate": 123.74100719424462
     },
     "B Kumar": {
       "runs": 52,
-      "balls": 72,
-      "strikeRate": 72.22222222222221
+      "balls": 71,
+      "strikeRate": 73.23943661971832
     },
     "R Sharma": {
       "runs": 11,
@@ -4352,23 +4352,23 @@
     },
     "AM Rahane": {
       "runs": 488,
-      "balls": 472,
-      "strikeRate": 103.38983050847457
+      "balls": 458,
+      "strikeRate": 106.55021834061135
     },
     "R Dravid": {
       "runs": 471,
-      "balls": 433,
-      "strikeRate": 108.77598152424943
+      "balls": 424,
+      "strikeRate": 111.08490566037736
     },
     "STR Binny": {
       "runs": 293,
-      "balls": 204,
-      "strikeRate": 143.62745098039215
+      "balls": 199,
+      "strikeRate": 147.23618090452263
     },
     "BJ Hodge": {
       "runs": 293,
-      "balls": 224,
-      "strikeRate": 130.80357142857142
+      "balls": 217,
+      "strikeRate": 135.02304147465438
     },
     "AL Menaria": {
       "runs": 1,
@@ -4387,48 +4387,48 @@
     },
     "DR Smith": {
       "runs": 418,
-      "balls": 351,
-      "strikeRate": 119.0883190883191
+      "balls": 340,
+      "strikeRate": 122.94117647058825
     },
     "MEK Hussey": {
       "runs": 733,
-      "balls": 580,
-      "strikeRate": 126.37931034482759
+      "balls": 565,
+      "strikeRate": 129.73451327433628
     },
     "M Vijay": {
       "runs": 312,
-      "balls": 293,
-      "strikeRate": 106.48464163822527
+      "balls": 286,
+      "strikeRate": 109.09090909090908
     },
     "SK Raina": {
       "runs": 548,
-      "balls": 370,
-      "strikeRate": 148.1081081081081
+      "balls": 364,
+      "strikeRate": 150.54945054945054
     },
     "DJ Bravo": {
       "runs": 121,
-      "balls": 112,
-      "strikeRate": 108.03571428571428
+      "balls": 106,
+      "strikeRate": 114.15094339622642
     },
     "S Badrinath": {
       "runs": 124,
-      "balls": 123,
-      "strikeRate": 100.8130081300813
+      "balls": 120,
+      "strikeRate": 103.33333333333334
     },
     "MS Dhoni": {
       "runs": 461,
-      "balls": 298,
-      "strikeRate": 154.6979865771812
+      "balls": 280,
+      "strikeRate": 164.64285714285714
     },
     "RA Jadeja": {
       "runs": 201,
-      "balls": 139,
-      "strikeRate": 144.6043165467626
+      "balls": 134,
+      "strikeRate": 150
     },
     "R Ashwin": {
       "runs": 35,
-      "balls": 50,
-      "strikeRate": 70
+      "balls": 49,
+      "strikeRate": 71.42857142857143
     },
     "B Laughlin": {
       "runs": 4,
@@ -4447,13 +4447,13 @@
     },
     "AC Gilchrist": {
       "runs": 294,
-      "balls": 234,
-      "strikeRate": 125.64102564102564
+      "balls": 229,
+      "strikeRate": 128.38427947598254
     },
     "Mandeep Singh": {
       "runs": 260,
-      "balls": 228,
-      "strikeRate": 114.03508771929825
+      "balls": 223,
+      "strikeRate": 116.59192825112108
     },
     "M Vohra": {
       "runs": 161,
@@ -4462,13 +4462,13 @@
     },
     "DJ Hussey": {
       "runs": 235,
-      "balls": 210,
-      "strikeRate": 111.90476190476191
+      "balls": 208,
+      "strikeRate": 112.98076923076923
     },
     "MC Henriques": {
       "runs": 165,
-      "balls": 127,
-      "strikeRate": 129.92125984251967
+      "balls": 124,
+      "strikeRate": 133.06451612903226
     },
     "R Vinay Kumar": {
       "runs": 70,
@@ -4487,18 +4487,18 @@
     },
     "DW Steyn": {
       "runs": 53,
-      "balls": 37,
-      "strikeRate": 143.24324324324326
+      "balls": 36,
+      "strikeRate": 147.22222222222223
     },
     "SR Watson": {
       "runs": 543,
-      "balls": 393,
-      "strikeRate": 138.1679389312977
+      "balls": 378,
+      "strikeRate": 143.65079365079364
     },
     "DH Yagnik": {
       "runs": 125,
-      "balls": 99,
-      "strikeRate": 126.26262626262626
+      "balls": 93,
+      "strikeRate": 134.40860215053763
     },
     "S Sreesanth": {
       "runs": 1,
@@ -4507,13 +4507,13 @@
     },
     "LR Shukla": {
       "runs": 3,
-      "balls": 13,
-      "strikeRate": 23.076923076923077
+      "balls": 12,
+      "strikeRate": 25
     },
     "R Bhatia": {
       "runs": 99,
-      "balls": 81,
-      "strikeRate": 122.22222222222223
+      "balls": 80,
+      "strikeRate": 123.75
     },
     "B Lee": {
       "runs": 21,
@@ -4527,8 +4527,8 @@
     },
     "SP Narine": {
       "runs": 21,
-      "balls": 20,
-      "strikeRate": 105
+      "balls": 19,
+      "strikeRate": 110.5263157894737
     },
     "BMAJ Mendis": {
       "runs": 23,
@@ -4537,38 +4537,38 @@
     },
     "KM Jadhav": {
       "runs": 152,
-      "balls": 127,
-      "strikeRate": 119.68503937007875
+      "balls": 123,
+      "strikeRate": 123.57723577235772
     },
     "M Morkel": {
       "runs": 57,
-      "balls": 30,
-      "strikeRate": 190
+      "balls": 29,
+      "strikeRate": 196.55172413793102
     },
     "UT Yadav": {
       "runs": 38,
-      "balls": 39,
-      "strikeRate": 97.43589743589743
+      "balls": 38,
+      "strikeRate": 100
     },
     "Gurkeerat Singh": {
       "runs": 108,
-      "balls": 98,
-      "strikeRate": 110.20408163265304
+      "balls": 95,
+      "strikeRate": 113.68421052631578
     },
     "Azhar Mahmood": {
       "runs": 196,
-      "balls": 158,
-      "strikeRate": 124.0506329113924
+      "balls": 154,
+      "strikeRate": 127.27272727272727
     },
     "R Sathish": {
       "runs": 109,
-      "balls": 79,
-      "strikeRate": 137.9746835443038
+      "balls": 76,
+      "strikeRate": 143.42105263157893
     },
     "PP Chawla": {
       "runs": 64,
-      "balls": 60,
-      "strikeRate": 106.66666666666667
+      "balls": 57,
+      "strikeRate": 112.28070175438596
     },
     "RJ Harris": {
       "runs": 2,
@@ -4577,8 +4577,8 @@
     },
     "P Kumar": {
       "runs": 47,
-      "balls": 41,
-      "strikeRate": 114.6341463414634
+      "balls": 38,
+      "strikeRate": 123.6842105263158
     },
     "P Awana": {
       "runs": 1,
@@ -4597,8 +4597,8 @@
     },
     "AB de Villiers": {
       "runs": 373,
-      "balls": 226,
-      "strikeRate": 165.04424778761063
+      "balls": 223,
+      "strikeRate": 167.2645739910314
     },
     "JP Faulkner": {
       "runs": 57,
@@ -4607,43 +4607,43 @@
     },
     "AJ Finch": {
       "runs": 456,
-      "balls": 344,
-      "strikeRate": 132.5581395348837
+      "balls": 335,
+      "strikeRate": 136.11940298507463
     },
     "V Sehwag": {
       "runs": 295,
-      "balls": 244,
-      "strikeRate": 120.9016393442623
+      "balls": 229,
+      "strikeRate": 128.82096069868996
     },
     "A Mishra": {
       "runs": 89,
-      "balls": 103,
-      "strikeRate": 86.40776699029125
+      "balls": 95,
+      "strikeRate": 93.6842105263158
     },
     "R Rampaul": {
       "runs": 38,
-      "balls": 39,
-      "strikeRate": 97.43589743589743
+      "balls": 36,
+      "strikeRate": 105.55555555555556
     },
     "CH Morris": {
       "runs": 14,
-      "balls": 17,
-      "strikeRate": 82.35294117647058
+      "balls": 16,
+      "strikeRate": 87.5
     },
     "KV Sharma": {
       "runs": 85,
-      "balls": 89,
-      "strikeRate": 95.50561797752809
+      "balls": 86,
+      "strikeRate": 98.83720930232558
     },
     "SV Samson": {
       "runs": 206,
-      "balls": 179,
-      "strikeRate": 115.08379888268156
+      "balls": 178,
+      "strikeRate": 115.73033707865167
     },
     "SPD Smith": {
       "runs": 159,
-      "balls": 134,
-      "strikeRate": 118.65671641791045
+      "balls": 132,
+      "strikeRate": 120.45454545454545
     },
     "S Anirudha": {
       "runs": 0,
@@ -4657,28 +4657,28 @@
     },
     "DA Miller": {
       "runs": 418,
-      "balls": 257,
-      "strikeRate": 162.64591439688715
+      "balls": 253,
+      "strikeRate": 165.2173913043478
     },
     "MS Gony": {
       "runs": 45,
-      "balls": 27,
-      "strikeRate": 166.66666666666669
+      "balls": 25,
+      "strikeRate": 180
     },
     "DB Das": {
       "runs": 75,
-      "balls": 76,
-      "strikeRate": 98.68421052631578
+      "balls": 74,
+      "strikeRate": 101.35135135135135
     },
     "SMSM Senanayake": {
       "runs": 10,
-      "balls": 17,
-      "strikeRate": 58.82352941176471
+      "balls": 16,
+      "strikeRate": 62.5
     },
     "BJ Rohrer": {
       "runs": 193,
-      "balls": 146,
-      "strikeRate": 132.1917808219178
+      "balls": 141,
+      "strikeRate": 136.8794326241135
     },
     "KL Rahul": {
       "runs": 20,
@@ -4697,13 +4697,13 @@
     },
     "Q de Kock": {
       "runs": 6,
-      "balls": 16,
-      "strikeRate": 37.5
+      "balls": 15,
+      "strikeRate": 40
     },
     "BB Samantray": {
       "runs": 123,
-      "balls": 114,
-      "strikeRate": 107.89473684210526
+      "balls": 111,
+      "strikeRate": 110.8108108108108
     },
     "R Dhawan": {
       "runs": 21,
@@ -4712,13 +4712,13 @@
     },
     "MG Johnson": {
       "runs": 39,
-      "balls": 37,
-      "strikeRate": 105.40540540540539
+      "balls": 36,
+      "strikeRate": 108.33333333333333
     },
     "SL Malinga": {
       "runs": 9,
-      "balls": 19,
-      "strikeRate": 47.368421052631575
+      "balls": 18,
+      "strikeRate": 50
     },
     "PP Ojha": {
       "runs": 2,
@@ -4762,13 +4762,13 @@
     },
     "SS Tiwary": {
       "runs": 109,
-      "balls": 113,
-      "strikeRate": 96.46017699115043
+      "balls": 106,
+      "strikeRate": 102.8301886792453
     },
     "LJ Wright": {
       "runs": 106,
-      "balls": 63,
-      "strikeRate": 168.25396825396825
+      "balls": 59,
+      "strikeRate": 179.66101694915255
     },
     "M Manhas": {
       "runs": 13,
@@ -4787,18 +4787,18 @@
     },
     "SE Marsh": {
       "runs": 300,
-      "balls": 256,
-      "strikeRate": 117.1875
+      "balls": 249,
+      "strikeRate": 120.48192771084338
     },
     "CM Gautam": {
       "runs": 44,
-      "balls": 37,
-      "strikeRate": 118.91891891891892
+      "balls": 34,
+      "strikeRate": 129.41176470588235
     },
     "S Dhawan": {
       "runs": 311,
-      "balls": 262,
-      "strikeRate": 118.70229007633588
+      "balls": 253,
+      "strikeRate": 122.92490118577075
     },
     "X Thalaivan Sargunam": {
       "runs": 10,
@@ -4807,13 +4807,13 @@
     },
     "DJG Sammy": {
       "runs": 174,
-      "balls": 136,
-      "strikeRate": 127.94117647058823
+      "balls": 132,
+      "strikeRate": 131.8181818181818
     },
     "WP Saha": {
       "runs": 70,
-      "balls": 57,
-      "strikeRate": 122.80701754385966
+      "balls": 56,
+      "strikeRate": 125
     },
     "BB McCullum": {
       "runs": 6,
@@ -4822,13 +4822,13 @@
     },
     "A Mukund": {
       "runs": 19,
-      "balls": 22,
-      "strikeRate": 86.36363636363636
+      "balls": 21,
+      "strikeRate": 90.47619047619048
     },
     "OA Shah": {
       "runs": 25,
-      "balls": 24,
-      "strikeRate": 104.16666666666667
+      "balls": 23,
+      "strikeRate": 108.69565217391303
     },
     "KW Richardson": {
       "runs": 34,
@@ -4837,13 +4837,13 @@
     },
     "S Narwal": {
       "runs": 23,
-      "balls": 16,
-      "strikeRate": 143.75
+      "balls": 15,
+      "strikeRate": 153.33333333333334
     },
     "LA Pomersbach": {
       "runs": 58,
-      "balls": 60,
-      "strikeRate": 96.66666666666667
+      "balls": 59,
+      "strikeRate": 98.30508474576271
     },
     "BAW Mendis": {
       "runs": 2,
@@ -4852,8 +4852,8 @@
     },
     "CA Pujara": {
       "runs": 92,
-      "balls": 100,
-      "strikeRate": 92
+      "balls": 99,
+      "strikeRate": 92.92929292929293
     },
     "MM Sharma": {
       "runs": 0,
@@ -4872,8 +4872,8 @@
     },
     "UA Birla": {
       "runs": 7,
-      "balls": 15,
-      "strikeRate": 46.666666666666664
+      "balls": 14,
+      "strikeRate": 50
     },
     "M Rawat": {
       "runs": 5,
@@ -4952,8 +4952,8 @@
     },
     "B Chipli": {
       "runs": 16,
-      "balls": 19,
-      "strikeRate": 84.21052631578947
+      "balls": 17,
+      "strikeRate": 94.11764705882352
     },
     "P Dogra": {
       "runs": 5,
@@ -4964,113 +4964,113 @@
   "2014": {
     "G Gambhir": {
       "runs": 335,
-      "balls": 301,
-      "strikeRate": 111.29568106312293
+      "balls": 290,
+      "strikeRate": 115.51724137931035
     },
     "JH Kallis": {
       "runs": 151,
-      "balls": 131,
-      "strikeRate": 115.2671755725191
+      "balls": 128,
+      "strikeRate": 117.96875
     },
     "MK Pandey": {
       "runs": 409,
-      "balls": 359,
-      "strikeRate": 113.9275766016713
+      "balls": 343,
+      "strikeRate": 119.24198250728864
     },
     "RV Uthappa": {
       "runs": 660,
-      "balls": 485,
-      "strikeRate": 136.08247422680412
+      "balls": 478,
+      "strikeRate": 138.0753138075314
     },
     "YK Pathan": {
       "runs": 268,
-      "balls": 168,
-      "strikeRate": 159.52380952380955
+      "balls": 165,
+      "strikeRate": 162.42424242424244
     },
     "Shakib Al Hasan": {
       "runs": 229,
-      "balls": 160,
-      "strikeRate": 143.125
+      "balls": 153,
+      "strikeRate": 149.67320261437908
     },
     "SA Yadav": {
       "runs": 164,
-      "balls": 123,
-      "strikeRate": 133.33333333333331
+      "balls": 115,
+      "strikeRate": 142.6086956521739
     },
     "MEK Hussey": {
       "runs": 209,
-      "balls": 187,
-      "strikeRate": 111.76470588235294
+      "balls": 182,
+      "strikeRate": 114.83516483516483
     },
     "AP Tare": {
       "runs": 126,
-      "balls": 102,
-      "strikeRate": 123.52941176470588
+      "balls": 97,
+      "strikeRate": 129.89690721649484
     },
     "AT Rayudu": {
       "runs": 361,
-      "balls": 296,
-      "strikeRate": 121.95945945945945
+      "balls": 286,
+      "strikeRate": 126.22377622377623
     },
     "RG Sharma": {
       "runs": 390,
-      "balls": 307,
-      "strikeRate": 127.0358306188925
+      "balls": 302,
+      "strikeRate": 129.13907284768212
     },
     "KA Pollard": {
       "runs": 273,
-      "balls": 208,
-      "strikeRate": 131.25
+      "balls": 202,
+      "strikeRate": 135.14851485148515
     },
     "CJ Anderson": {
       "runs": 265,
-      "balls": 186,
-      "strikeRate": 142.4731182795699
+      "balls": 181,
+      "strikeRate": 146.40883977900552
     },
     "Harbhajan Singh": {
       "runs": 28,
-      "balls": 26,
-      "strikeRate": 107.6923076923077
+      "balls": 25,
+      "strikeRate": 112.00000000000001
     },
     "CM Gautam": {
       "runs": 121,
-      "balls": 116,
-      "strikeRate": 104.3103448275862
+      "balls": 110,
+      "strikeRate": 110.00000000000001
     },
     "MA Agarwal": {
       "runs": 115,
-      "balls": 93,
-      "strikeRate": 123.65591397849462
+      "balls": 91,
+      "strikeRate": 126.37362637362637
     },
     "M Vijay": {
       "runs": 207,
-      "balls": 197,
-      "strikeRate": 105.0761421319797
+      "balls": 192,
+      "strikeRate": 107.8125
     },
     "KD Karthik": {
       "runs": 325,
-      "balls": 261,
-      "strikeRate": 124.52107279693487
+      "balls": 258,
+      "strikeRate": 125.96899224806202
     },
     "MK Tiwary": {
       "runs": 152,
-      "balls": 123,
-      "strikeRate": 123.57723577235772
+      "balls": 118,
+      "strikeRate": 128.81355932203388
     },
     "JP Duminy": {
       "runs": 410,
-      "balls": 311,
-      "strikeRate": 131.83279742765274
+      "balls": 302,
+      "strikeRate": 135.76158940397352
     },
     "LRPL Taylor": {
       "runs": 59,
-      "balls": 62,
-      "strikeRate": 95.16129032258065
+      "balls": 59,
+      "strikeRate": 100
     },
     "PA Patel": {
       "runs": 205,
-      "balls": 191,
-      "strikeRate": 107.32984293193716
+      "balls": 185,
+      "strikeRate": 110.8108108108108
     },
     "NJ Maddinson": {
       "runs": 16,
@@ -5079,33 +5079,33 @@
     },
     "V Kohli": {
       "runs": 359,
-      "balls": 301,
-      "strikeRate": 119.26910299003322
+      "balls": 294,
+      "strikeRate": 122.10884353741496
     },
     "Yuvraj Singh": {
       "runs": 376,
-      "balls": 288,
-      "strikeRate": 130.55555555555557
+      "balls": 274,
+      "strikeRate": 137.22627737226279
     },
     "DR Smith": {
       "runs": 566,
-      "balls": 425,
-      "strikeRate": 133.1764705882353
+      "balls": 415,
+      "strikeRate": 136.3855421686747
     },
     "BB McCullum": {
       "runs": 405,
-      "balls": 341,
-      "strikeRate": 118.76832844574781
+      "balls": 333,
+      "strikeRate": 121.62162162162163
     },
     "SK Raina": {
       "runs": 523,
-      "balls": 370,
-      "strikeRate": 141.35135135135135
+      "balls": 357,
+      "strikeRate": 146.4985994397759
     },
     "MS Dhoni": {
       "runs": 371,
-      "balls": 258,
-      "strikeRate": 143.7984496124031
+      "balls": 247,
+      "strikeRate": 150.20242914979758
     },
     "DJ Bravo": {
       "runs": 8,
@@ -5114,108 +5114,108 @@
     },
     "CA Pujara": {
       "runs": 125,
-      "balls": 129,
-      "strikeRate": 96.89922480620154
+      "balls": 123,
+      "strikeRate": 101.62601626016261
     },
     "V Sehwag": {
       "runs": 455,
-      "balls": 334,
-      "strikeRate": 136.22754491017963
+      "balls": 314,
+      "strikeRate": 144.9044585987261
     },
     "GJ Maxwell": {
       "runs": 552,
-      "balls": 312,
-      "strikeRate": 176.9230769230769
+      "balls": 291,
+      "strikeRate": 189.69072164948452
     },
     "AR Patel": {
       "runs": 62,
-      "balls": 61,
-      "strikeRate": 101.63934426229508
+      "balls": 60,
+      "strikeRate": 103.33333333333334
     },
     "DA Miller": {
       "runs": 446,
-      "balls": 307,
-      "strikeRate": 145.27687296416937
+      "balls": 299,
+      "strikeRate": 149.1638795986622
     },
     "GJ Bailey": {
       "runs": 257,
-      "balls": 190,
-      "strikeRate": 135.26315789473685
+      "balls": 188,
+      "strikeRate": 136.70212765957444
     },
     "AJ Finch": {
       "runs": 309,
-      "balls": 268,
-      "strikeRate": 115.29850746268657
+      "balls": 261,
+      "strikeRate": 118.39080459770115
     },
     "DA Warner": {
       "runs": 528,
-      "balls": 386,
-      "strikeRate": 136.78756476683938
+      "balls": 371,
+      "strikeRate": 142.31805929919136
     },
     "S Dhawan": {
       "runs": 377,
-      "balls": 332,
-      "strikeRate": 113.55421686746988
+      "balls": 317,
+      "strikeRate": 118.92744479495268
     },
     "KL Rahul": {
       "runs": 166,
-      "balls": 166,
-      "strikeRate": 100
+      "balls": 164,
+      "strikeRate": 101.21951219512195
     },
     "DJG Sammy": {
       "runs": 108,
-      "balls": 97,
-      "strikeRate": 111.34020618556701
+      "balls": 91,
+      "strikeRate": 118.68131868131869
     },
     "Y Venugopal Rao": {
       "runs": 71,
-      "balls": 65,
-      "strikeRate": 109.23076923076923
+      "balls": 63,
+      "strikeRate": 112.6984126984127
     },
     "KV Sharma": {
       "runs": 42,
-      "balls": 30,
-      "strikeRate": 140
+      "balls": 29,
+      "strikeRate": 144.82758620689654
     },
     "AM Nayar": {
       "runs": 43,
-      "balls": 50,
-      "strikeRate": 86
+      "balls": 46,
+      "strikeRate": 93.47826086956522
     },
     "SV Samson": {
       "runs": 339,
-      "balls": 280,
-      "strikeRate": 121.07142857142857
+      "balls": 273,
+      "strikeRate": 124.17582417582418
     },
     "AM Rahane": {
       "runs": 339,
-      "balls": 298,
-      "strikeRate": 113.75838926174498
+      "balls": 291,
+      "strikeRate": 116.49484536082475
     },
     "SR Watson": {
       "runs": 246,
-      "balls": 205,
-      "strikeRate": 120
+      "balls": 198,
+      "strikeRate": 124.24242424242425
     },
     "STR Binny": {
       "runs": 123,
-      "balls": 122,
-      "strikeRate": 100.81967213114753
+      "balls": 121,
+      "strikeRate": 101.65289256198346
     },
     "BJ Hodge": {
       "runs": 101,
-      "balls": 74,
-      "strikeRate": 136.48648648648648
+      "balls": 72,
+      "strikeRate": 140.27777777777777
     },
     "R Bhatia": {
       "runs": 67,
-      "balls": 55,
-      "strikeRate": 121.81818181818183
+      "balls": 53,
+      "strikeRate": 126.41509433962264
     },
     "JP Faulkner": {
       "runs": 181,
-      "balls": 99,
-      "strikeRate": 182.82828282828282
+      "balls": 93,
+      "strikeRate": 194.6236559139785
     },
     "Z Khan": {
       "runs": 8,
@@ -5234,13 +5234,13 @@
     },
     "JJ Bumrah": {
       "runs": 1,
-      "balls": 4,
-      "strikeRate": 25
+      "balls": 3,
+      "strikeRate": 33.33333333333333
     },
     "AB de Villiers": {
       "runs": 395,
-      "balls": 255,
-      "strikeRate": 154.90196078431373
+      "balls": 248,
+      "strikeRate": 159.2741935483871
     },
     "JDS Neesham": {
       "runs": 42,
@@ -5249,43 +5249,43 @@
     },
     "SPD Smith": {
       "runs": 152,
-      "balls": 115,
-      "strikeRate": 132.17391304347825
+      "balls": 112,
+      "strikeRate": 135.71428571428572
     },
     "WP Saha": {
       "runs": 362,
-      "balls": 255,
-      "strikeRate": 141.9607843137255
+      "balls": 249,
+      "strikeRate": 145.38152610441767
     },
     "F du Plessis": {
       "runs": 303,
-      "balls": 240,
-      "strikeRate": 126.25
+      "balls": 235,
+      "strikeRate": 128.93617021276594
     },
     "RA Jadeja": {
       "runs": 146,
-      "balls": 113,
-      "strikeRate": 129.20353982300884
+      "balls": 109,
+      "strikeRate": 133.94495412844037
     },
     "M Manhas": {
       "runs": 35,
-      "balls": 26,
-      "strikeRate": 134.6153846153846
+      "balls": 23,
+      "strikeRate": 152.17391304347828
     },
     "R Ashwin": {
       "runs": 45,
-      "balls": 48,
-      "strikeRate": 93.75
+      "balls": 45,
+      "strikeRate": 100
     },
     "S Nadeem": {
       "runs": 7,
-      "balls": 20,
-      "strikeRate": 35
+      "balls": 19,
+      "strikeRate": 36.84210526315789
     },
     "Mohammed Shami": {
       "runs": 3,
-      "balls": 8,
-      "strikeRate": 37.5
+      "balls": 7,
+      "strikeRate": 42.857142857142854
     },
     "JD Unadkat": {
       "runs": 1,
@@ -5294,13 +5294,13 @@
     },
     "MG Johnson": {
       "runs": 56,
-      "balls": 51,
-      "strikeRate": 109.80392156862746
+      "balls": 50,
+      "strikeRate": 112.00000000000001
     },
     "IK Pathan": {
       "runs": 55,
-      "balls": 58,
-      "strikeRate": 94.82758620689656
+      "balls": 54,
+      "strikeRate": 101.85185185185186
     },
     "DW Steyn": {
       "runs": 22,
@@ -5324,8 +5324,8 @@
     },
     "DS Kulkarni": {
       "runs": 35,
-      "balls": 27,
-      "strikeRate": 129.62962962962962
+      "balls": 25,
+      "strikeRate": 140
     },
     "PV Tambe": {
       "runs": 5,
@@ -5334,18 +5334,18 @@
     },
     "CA Lynn": {
       "runs": 58,
-      "balls": 52,
-      "strikeRate": 111.53846153846155
+      "balls": 49,
+      "strikeRate": 118.36734693877551
     },
     "R Vinay Kumar": {
       "runs": 4,
-      "balls": 7,
-      "strikeRate": 57.14285714285714
+      "balls": 6,
+      "strikeRate": 66.66666666666666
     },
     "YV Takawale": {
       "runs": 104,
-      "balls": 92,
-      "strikeRate": 113.04347826086956
+      "balls": 91,
+      "strikeRate": 114.28571428571428
     },
     "JA Morkel": {
       "runs": 45,
@@ -5354,18 +5354,18 @@
     },
     "Q de Kock": {
       "runs": 153,
-      "balls": 132,
-      "strikeRate": 115.90909090909092
+      "balls": 130,
+      "strikeRate": 117.6923076923077
     },
     "KP Pietersen": {
       "runs": 294,
-      "balls": 239,
-      "strikeRate": 123.01255230125523
+      "balls": 233,
+      "strikeRate": 126.1802575107296
     },
     "S Rana": {
       "runs": 73,
-      "balls": 66,
-      "strikeRate": 110.6060606060606
+      "balls": 64,
+      "strikeRate": 114.0625
     },
     "MA Starc": {
       "runs": 85,
@@ -5379,13 +5379,13 @@
     },
     "AB Dinda": {
       "runs": 4,
-      "balls": 13,
-      "strikeRate": 30.76923076923077
+      "balls": 12,
+      "strikeRate": 33.33333333333333
     },
     "KK Nair": {
       "runs": 330,
-      "balls": 237,
-      "strikeRate": 139.24050632911394
+      "balls": 232,
+      "strikeRate": 142.24137931034483
     },
     "R Dhawan": {
       "runs": 82,
@@ -5404,13 +5404,13 @@
     },
     "PP Chawla": {
       "runs": 31,
-      "balls": 20,
-      "strikeRate": 155
+      "balls": 19,
+      "strikeRate": 163.1578947368421
     },
     "SP Narine": {
       "runs": 10,
-      "balls": 15,
-      "strikeRate": 66.66666666666666
+      "balls": 14,
+      "strikeRate": 71.42857142857143
     },
     "UT Yadav": {
       "runs": 2,
@@ -5419,23 +5419,23 @@
     },
     "M Morkel": {
       "runs": 4,
-      "balls": 4,
-      "strikeRate": 100
+      "balls": 3,
+      "strikeRate": 133.33333333333331
     },
     "KM Jadhav": {
       "runs": 149,
-      "balls": 104,
-      "strikeRate": 143.26923076923077
+      "balls": 99,
+      "strikeRate": 150.5050505050505
     },
     "CH Gayle": {
       "runs": 196,
-      "balls": 188,
-      "strikeRate": 104.25531914893618
+      "balls": 184,
+      "strikeRate": 106.5217391304348
     },
     "VR Aaron": {
       "runs": 35,
-      "balls": 34,
-      "strikeRate": 102.94117647058823
+      "balls": 33,
+      "strikeRate": 106.06060606060606
     },
     "MS Bisla": {
       "runs": 3,
@@ -5444,13 +5444,13 @@
     },
     "NV Ojha": {
       "runs": 232,
-      "balls": 170,
-      "strikeRate": 136.47058823529412
+      "balls": 160,
+      "strikeRate": 145
     },
     "BR Dunk": {
       "runs": 40,
-      "balls": 36,
-      "strikeRate": 111.11111111111111
+      "balls": 35,
+      "strikeRate": 114.28571428571428
     },
     "AD Russell": {
       "runs": 2,
@@ -5479,8 +5479,8 @@
     },
     "Mandeep Singh": {
       "runs": 24,
-      "balls": 28,
-      "strikeRate": 85.71428571428571
+      "balls": 25,
+      "strikeRate": 96
     },
     "MC Henriques": {
       "runs": 9,
@@ -5499,8 +5499,8 @@
     },
     "YS Chahal": {
       "runs": 1,
-      "balls": 2,
-      "strikeRate": 50
+      "balls": 1,
+      "strikeRate": 100
     },
     "R Shukla": {
       "runs": 18,
@@ -5509,8 +5509,8 @@
     },
     "LMP Simmons": {
       "runs": 394,
-      "balls": 299,
-      "strikeRate": 131.77257525083613
+      "balls": 290,
+      "strikeRate": 135.86206896551724
     },
     "VH Zol": {
       "runs": 29,
@@ -5519,8 +5519,8 @@
     },
     "Ankit Sharma": {
       "runs": 34,
-      "balls": 31,
-      "strikeRate": 109.6774193548387
+      "balls": 30,
+      "strikeRate": 113.33333333333333
     },
     "DH Yagnik": {
       "runs": 4,
@@ -5529,13 +5529,13 @@
     },
     "M Vohra": {
       "runs": 324,
-      "balls": 244,
-      "strikeRate": 132.78688524590163
+      "balls": 232,
+      "strikeRate": 139.6551724137931
     },
     "KK Cooper": {
       "runs": 39,
-      "balls": 28,
-      "strikeRate": 139.28571428571428
+      "balls": 26,
+      "strikeRate": 150
     },
     "BCJ Cutting": {
       "runs": 8,
@@ -5554,8 +5554,8 @@
     },
     "DJ Hussey": {
       "runs": 116,
-      "balls": 96,
-      "strikeRate": 120.83333333333333
+      "balls": 94,
+      "strikeRate": 123.40425531914893
     },
     "AN Ahmed": {
       "runs": 4,
@@ -5564,8 +5564,8 @@
     },
     "UBT Chand": {
       "runs": 2,
-      "balls": 10,
-      "strikeRate": 20
+      "balls": 9,
+      "strikeRate": 22.22222222222222
     },
     "WD Parnell": {
       "runs": 2,
@@ -5574,8 +5574,8 @@
     },
     "SE Marsh": {
       "runs": 70,
-      "balls": 54,
-      "strikeRate": 129.62962962962962
+      "balls": 52,
+      "strikeRate": 134.6153846153846
     },
     "BE Hendricks": {
       "runs": 0,
@@ -5631,8 +5631,8 @@
   "2015": {
     "RG Sharma": {
       "runs": 482,
-      "balls": 339,
-      "strikeRate": 142.18289085545723
+      "balls": 333,
+      "strikeRate": 144.74474474474474
     },
     "AJ Finch": {
       "runs": 23,
@@ -5641,83 +5641,83 @@
     },
     "AP Tare": {
       "runs": 14,
-      "balls": 18,
-      "strikeRate": 77.77777777777779
+      "balls": 17,
+      "strikeRate": 82.35294117647058
     },
     "AT Rayudu": {
       "runs": 281,
-      "balls": 195,
-      "strikeRate": 144.1025641025641
+      "balls": 192,
+      "strikeRate": 146.35416666666669
     },
     "CJ Anderson": {
       "runs": 114,
-      "balls": 98,
-      "strikeRate": 116.3265306122449
+      "balls": 96,
+      "strikeRate": 118.75
     },
     "RV Uthappa": {
       "runs": 364,
-      "balls": 287,
-      "strikeRate": 126.82926829268293
+      "balls": 277,
+      "strikeRate": 131.40794223826714
     },
     "G Gambhir": {
       "runs": 327,
-      "balls": 288,
-      "strikeRate": 113.54166666666667
+      "balls": 278,
+      "strikeRate": 117.62589928057554
     },
     "MK Pandey": {
       "runs": 225,
-      "balls": 187,
-      "strikeRate": 120.32085561497325
+      "balls": 184,
+      "strikeRate": 122.28260869565217
     },
     "SA Yadav": {
       "runs": 157,
-      "balls": 115,
-      "strikeRate": 136.52173913043478
+      "balls": 113,
+      "strikeRate": 138.93805309734512
     },
     "YK Pathan": {
       "runs": 312,
-      "balls": 243,
-      "strikeRate": 128.39506172839506
+      "balls": 229,
+      "strikeRate": 136.24454148471617
     },
     "DR Smith": {
       "runs": 399,
-      "balls": 341,
-      "strikeRate": 117.00879765395895
+      "balls": 331,
+      "strikeRate": 120.54380664652568
     },
     "BB McCullum": {
       "runs": 436,
-      "balls": 293,
-      "strikeRate": 148.80546075085323
+      "balls": 276,
+      "strikeRate": 157.97101449275362
     },
     "SK Raina": {
       "runs": 374,
-      "balls": 319,
-      "strikeRate": 117.24137931034481
+      "balls": 303,
+      "strikeRate": 123.43234323432344
     },
     "F du Plessis": {
       "runs": 380,
-      "balls": 317,
-      "strikeRate": 119.87381703470032
+      "balls": 304,
+      "strikeRate": 125
     },
     "RA Jadeja": {
       "runs": 132,
-      "balls": 128,
-      "strikeRate": 103.125
+      "balls": 126,
+      "strikeRate": 104.76190476190477
     },
     "MS Dhoni": {
       "runs": 372,
-      "balls": 309,
-      "strikeRate": 120.3883495145631
+      "balls": 305,
+      "strikeRate": 121.96721311475409
     },
     "DJ Bravo": {
       "runs": 195,
-      "balls": 151,
-      "strikeRate": 129.13907284768212
+      "balls": 148,
+      "strikeRate": 131.75675675675674
     },
     "R Ashwin": {
       "runs": 52,
-      "balls": 34,
-      "strikeRate": 152.94117647058823
+      "balls": 32,
+      "strikeRate": 162.5
     },
     "MM Sharma": {
       "runs": 28,
@@ -5726,8 +5726,8 @@
     },
     "MA Agarwal": {
       "runs": 213,
-      "balls": 187,
-      "strikeRate": 113.90374331550801
+      "balls": 176,
+      "strikeRate": 121.02272727272727
     },
     "CM Gautam": {
       "runs": 4,
@@ -5736,38 +5736,38 @@
     },
     "JA Morkel": {
       "runs": 86,
-      "balls": 70,
-      "strikeRate": 122.85714285714286
+      "balls": 65,
+      "strikeRate": 132.3076923076923
     },
     "SS Iyer": {
       "runs": 439,
-      "balls": 360,
-      "strikeRate": 121.94444444444446
+      "balls": 342,
+      "strikeRate": 128.36257309941521
     },
     "KM Jadhav": {
       "runs": 189,
-      "balls": 143,
-      "strikeRate": 132.16783216783216
+      "balls": 140,
+      "strikeRate": 135
     },
     "Yuvraj Singh": {
       "runs": 248,
-      "balls": 215,
-      "strikeRate": 115.34883720930233
+      "balls": 209,
+      "strikeRate": 118.6602870813397
     },
     "JP Duminy": {
       "runs": 414,
-      "balls": 327,
-      "strikeRate": 126.60550458715596
+      "balls": 315,
+      "strikeRate": 131.42857142857142
     },
     "NM Coulter-Nile": {
       "runs": 20,
-      "balls": 20,
-      "strikeRate": 100
+      "balls": 18,
+      "strikeRate": 111.11111111111111
     },
     "A Mishra": {
       "runs": 8,
-      "balls": 13,
-      "strikeRate": 61.53846153846154
+      "balls": 12,
+      "strikeRate": 66.66666666666666
     },
     "Imran Tahir": {
       "runs": 5,
@@ -5776,83 +5776,83 @@
     },
     "AM Rahane": {
       "runs": 540,
-      "balls": 423,
-      "strikeRate": 127.65957446808511
+      "balls": 412,
+      "strikeRate": 131.06796116504856
     },
     "SV Samson": {
       "runs": 204,
-      "balls": 166,
-      "strikeRate": 122.89156626506023
+      "balls": 162,
+      "strikeRate": 125.92592592592592
     },
     "SPD Smith": {
       "runs": 298,
-      "balls": 228,
-      "strikeRate": 130.70175438596493
+      "balls": 220,
+      "strikeRate": 135.45454545454544
     },
     "KK Nair": {
       "runs": 181,
-      "balls": 147,
-      "strikeRate": 123.12925170068027
+      "balls": 145,
+      "strikeRate": 124.82758620689656
     },
     "STR Binny": {
       "runs": 74,
-      "balls": 69,
-      "strikeRate": 107.24637681159422
+      "balls": 65,
+      "strikeRate": 113.84615384615384
     },
     "JP Faulkner": {
       "runs": 144,
-      "balls": 116,
-      "strikeRate": 124.13793103448276
+      "balls": 108,
+      "strikeRate": 133.33333333333331
     },
     "DJ Hooda": {
       "runs": 151,
-      "balls": 99,
-      "strikeRate": 152.52525252525254
+      "balls": 95,
+      "strikeRate": 158.94736842105263
     },
     "CH Morris": {
       "runs": 76,
-      "balls": 47,
-      "strikeRate": 161.70212765957444
+      "balls": 45,
+      "strikeRate": 168.88888888888889
     },
     "V Sehwag": {
       "runs": 99,
-      "balls": 89,
-      "strikeRate": 111.23595505617978
+      "balls": 84,
+      "strikeRate": 117.85714285714286
     },
     "WP Saha": {
       "runs": 249,
-      "balls": 205,
-      "strikeRate": 121.46341463414633
+      "balls": 197,
+      "strikeRate": 126.3959390862944
     },
     "M Vijay": {
       "runs": 251,
-      "balls": 233,
-      "strikeRate": 107.72532188841201
+      "balls": 228,
+      "strikeRate": 110.08771929824562
     },
     "GJ Maxwell": {
       "runs": 146,
-      "balls": 115,
-      "strikeRate": 126.95652173913044
+      "balls": 113,
+      "strikeRate": 129.20353982300884
     },
     "AR Patel": {
       "runs": 206,
-      "balls": 181,
-      "strikeRate": 113.8121546961326
+      "balls": 174,
+      "strikeRate": 118.39080459770115
     },
     "DA Miller": {
       "runs": 357,
-      "balls": 274,
-      "strikeRate": 130.2919708029197
+      "balls": 267,
+      "strikeRate": 133.7078651685393
     },
     "GJ Bailey": {
       "runs": 259,
-      "balls": 196,
-      "strikeRate": 132.14285714285714
+      "balls": 190,
+      "strikeRate": 136.31578947368422
     },
     "MG Johnson": {
       "runs": 31,
-      "balls": 38,
-      "strikeRate": 81.57894736842105
+      "balls": 36,
+      "strikeRate": 86.11111111111111
     },
     "Anureet Singh": {
       "runs": 18,
@@ -5866,38 +5866,38 @@
     },
     "DA Warner": {
       "runs": 562,
-      "balls": 368,
-      "strikeRate": 152.7173913043478
+      "balls": 356,
+      "strikeRate": 157.86516853932585
     },
     "S Dhawan": {
       "runs": 353,
-      "balls": 293,
-      "strikeRate": 120.47781569965869
+      "balls": 285,
+      "strikeRate": 123.85964912280703
     },
     "KL Rahul": {
       "runs": 142,
-      "balls": 133,
-      "strikeRate": 106.76691729323309
+      "balls": 124,
+      "strikeRate": 114.51612903225808
     },
     "NV Ojha": {
       "runs": 137,
-      "balls": 126,
-      "strikeRate": 108.73015873015872
+      "balls": 120,
+      "strikeRate": 114.16666666666666
     },
     "RS Bopara": {
       "runs": 145,
-      "balls": 121,
-      "strikeRate": 119.83471074380165
+      "balls": 120,
+      "strikeRate": 120.83333333333333
     },
     "KS Williamson": {
       "runs": 31,
-      "balls": 29,
-      "strikeRate": 106.89655172413792
+      "balls": 27,
+      "strikeRate": 114.81481481481481
     },
     "KV Sharma": {
       "runs": 104,
-      "balls": 87,
-      "strikeRate": 119.54022988505749
+      "balls": 85,
+      "strikeRate": 122.3529411764706
     },
     "Parvez Rasool": {
       "runs": 2,
@@ -5906,38 +5906,38 @@
     },
     "AD Russell": {
       "runs": 326,
-      "balls": 175,
-      "strikeRate": 186.28571428571428
+      "balls": 169,
+      "strikeRate": 192.89940828402368
     },
     "Shakib Al Hasan": {
       "runs": 36,
-      "balls": 32,
-      "strikeRate": 112.5
+      "balls": 27,
+      "strikeRate": 133.33333333333331
     },
     "CH Gayle": {
       "runs": 491,
-      "balls": 359,
-      "strikeRate": 136.76880222841226
+      "balls": 331,
+      "strikeRate": 148.33836858006043
     },
     "V Kohli": {
       "runs": 505,
-      "balls": 395,
-      "strikeRate": 127.84810126582278
+      "balls": 386,
+      "strikeRate": 130.82901554404145
     },
     "KD Karthik": {
       "runs": 141,
-      "balls": 120,
-      "strikeRate": 117.5
+      "balls": 117,
+      "strikeRate": 120.51282051282051
     },
     "Mandeep Singh": {
       "runs": 157,
-      "balls": 102,
-      "strikeRate": 153.921568627451
+      "balls": 100,
+      "strikeRate": 157
     },
     "AB de Villiers": {
       "runs": 513,
-      "balls": 302,
-      "strikeRate": 169.86754966887418
+      "balls": 291,
+      "strikeRate": 176.28865979381442
     },
     "DJG Sammy": {
       "runs": 13,
@@ -5951,8 +5951,8 @@
     },
     "HV Patel": {
       "runs": 19,
-      "balls": 14,
-      "strikeRate": 135.71428571428572
+      "balls": 12,
+      "strikeRate": 158.33333333333331
     },
     "AN Ahmed": {
       "runs": 10,
@@ -5961,8 +5961,8 @@
     },
     "AD Mathews": {
       "runs": 144,
-      "balls": 109,
-      "strikeRate": 132.11009174311928
+      "balls": 103,
+      "strikeRate": 139.80582524271844
     },
     "TG Southee": {
       "runs": 13,
@@ -5976,18 +5976,18 @@
     },
     "KA Pollard": {
       "runs": 419,
-      "balls": 270,
-      "strikeRate": 155.1851851851852
+      "balls": 255,
+      "strikeRate": 164.31372549019608
     },
     "J Suchith": {
       "runs": 48,
-      "balls": 33,
-      "strikeRate": 145.45454545454547
+      "balls": 32,
+      "strikeRate": 150
     },
     "Harbhajan Singh": {
       "runs": 117,
-      "balls": 81,
-      "strikeRate": 144.44444444444443
+      "balls": 72,
+      "strikeRate": 162.5
     },
     "VR Aaron": {
       "runs": 6,
@@ -6001,13 +6001,13 @@
     },
     "PA Patel": {
       "runs": 339,
-      "balls": 255,
-      "strikeRate": 132.94117647058823
+      "balls": 246,
+      "strikeRate": 137.80487804878047
     },
     "UBT Chand": {
       "runs": 102,
-      "balls": 89,
-      "strikeRate": 114.6067415730337
+      "balls": 83,
+      "strikeRate": 122.89156626506023
     },
     "S Gopal": {
       "runs": 1,
@@ -6016,8 +6016,8 @@
     },
     "P Negi": {
       "runs": 116,
-      "balls": 77,
-      "strikeRate": 150.64935064935065
+      "balls": 72,
+      "strikeRate": 161.11111111111111
     },
     "A Nehra": {
       "runs": 1,
@@ -6031,8 +6031,8 @@
     },
     "EJG Morgan": {
       "runs": 187,
-      "balls": 154,
-      "strikeRate": 121.42857142857142
+      "balls": 151,
+      "strikeRate": 123.84105960264901
     },
     "A Ashish Reddy": {
       "runs": 73,
@@ -6041,8 +6041,8 @@
     },
     "LMP Simmons": {
       "runs": 540,
-      "balls": 455,
-      "strikeRate": 118.68131868131869
+      "balls": 438,
+      "strikeRate": 123.28767123287672
     },
     "R Vinay Kumar": {
       "runs": 0,
@@ -6061,8 +6061,8 @@
     },
     "Gurkeerat Singh": {
       "runs": 35,
-      "balls": 41,
-      "strikeRate": 85.36585365853658
+      "balls": 39,
+      "strikeRate": 89.74358974358975
     },
     "RN ten Doeschate": {
       "runs": 61,
@@ -6071,18 +6071,18 @@
     },
     "PP Chawla": {
       "runs": 54,
-      "balls": 49,
-      "strikeRate": 110.20408163265304
+      "balls": 47,
+      "strikeRate": 114.89361702127661
     },
     "SR Watson": {
       "runs": 347,
-      "balls": 270,
-      "strikeRate": 128.51851851851853
+      "balls": 257,
+      "strikeRate": 135.0194552529183
     },
     "HH Pandya": {
       "runs": 112,
-      "balls": 68,
-      "strikeRate": 164.70588235294116
+      "balls": 60,
+      "strikeRate": 186.66666666666666
     },
     "MS Bisla": {
       "runs": 37,
@@ -6096,33 +6096,33 @@
     },
     "D Wiese": {
       "runs": 122,
-      "balls": 90,
-      "strikeRate": 135.55555555555557
+      "balls": 85,
+      "strikeRate": 143.52941176470588
     },
     "Iqbal Abdulla": {
       "runs": 20,
-      "balls": 20,
-      "strikeRate": 100
+      "balls": 17,
+      "strikeRate": 117.64705882352942
     },
     "MK Tiwary": {
       "runs": 57,
-      "balls": 58,
-      "strikeRate": 98.27586206896551
+      "balls": 56,
+      "strikeRate": 101.78571428571428
     },
     "SE Marsh": {
       "runs": 93,
-      "balls": 65,
-      "strikeRate": 143.07692307692307
+      "balls": 62,
+      "strikeRate": 150
     },
     "MC Henriques": {
       "runs": 287,
-      "balls": 216,
-      "strikeRate": 132.87037037037038
+      "balls": 210,
+      "strikeRate": 136.66666666666666
     },
     "SN Khan": {
       "runs": 111,
-      "balls": 72,
-      "strikeRate": 154.16666666666669
+      "balls": 70,
+      "strikeRate": 158.57142857142856
     },
     "MA Starc": {
       "runs": 11,
@@ -6136,13 +6136,13 @@
     },
     "SL Malinga": {
       "runs": 6,
-      "balls": 11,
-      "strikeRate": 54.54545454545454
+      "balls": 10,
+      "strikeRate": 60
     },
     "DS Kulkarni": {
       "runs": 4,
-      "balls": 12,
-      "strikeRate": 33.33333333333333
+      "balls": 11,
+      "strikeRate": 36.36363636363637
     },
     "PV Tambe": {
       "runs": 3,
@@ -6151,8 +6151,8 @@
     },
     "GH Vihari": {
       "runs": 39,
-      "balls": 36,
-      "strikeRate": 108.33333333333333
+      "balls": 34,
+      "strikeRate": 114.70588235294117
     },
     "DW Steyn": {
       "runs": 20,
@@ -6181,8 +6181,8 @@
     },
     "M Vohra": {
       "runs": 82,
-      "balls": 83,
-      "strikeRate": 98.79518072289156
+      "balls": 81,
+      "strikeRate": 101.23456790123457
     },
     "J Botha": {
       "runs": 31,
@@ -6191,8 +6191,8 @@
     },
     "SS Tiwary": {
       "runs": 109,
-      "balls": 83,
-      "strikeRate": 131.32530120481925
+      "balls": 78,
+      "strikeRate": 139.74358974358972
     },
     "PJ Cummins": {
       "runs": 0,
@@ -6201,8 +6201,8 @@
     },
     "UT Yadav": {
       "runs": 29,
-      "balls": 16,
-      "strikeRate": 181.25
+      "balls": 14,
+      "strikeRate": 207.14285714285717
     },
     "GB Hogg": {
       "runs": 7,
@@ -6236,8 +6236,8 @@
     },
     "Q de Kock": {
       "runs": 122,
-      "balls": 78,
-      "strikeRate": 156.4102564102564
+      "balls": 77,
+      "strikeRate": 158.44155844155844
     },
     "R Bhatia": {
       "runs": 0,
@@ -6256,13 +6256,13 @@
     },
     "MEK Hussey": {
       "runs": 77,
-      "balls": 73,
-      "strikeRate": 105.47945205479452
+      "balls": 70,
+      "strikeRate": 110.00000000000001
     },
     "Azhar Mahmood": {
       "runs": 6,
-      "balls": 8,
-      "strikeRate": 75
+      "balls": 7,
+      "strikeRate": 85.71428571428571
     },
     "M Morkel": {
       "runs": 4,
@@ -6283,28 +6283,28 @@
     },
     "RG Sharma": {
       "runs": 489,
-      "balls": 372,
-      "strikeRate": 131.4516129032258
+      "balls": 366,
+      "strikeRate": 133.60655737704917
     },
     "HH Pandya": {
       "runs": 44,
-      "balls": 66,
-      "strikeRate": 66.66666666666666
+      "balls": 63,
+      "strikeRate": 69.84126984126983
     },
     "JC Buttler": {
       "runs": 255,
-      "balls": 189,
-      "strikeRate": 134.92063492063494
+      "balls": 183,
+      "strikeRate": 139.34426229508196
     },
     "AT Rayudu": {
       "runs": 334,
-      "balls": 284,
-      "strikeRate": 117.6056338028169
+      "balls": 277,
+      "strikeRate": 120.57761732851986
     },
     "KA Pollard": {
       "runs": 208,
-      "balls": 156,
-      "strikeRate": 133.33333333333331
+      "balls": 144,
+      "strikeRate": 144.44444444444443
     },
     "S Gopal": {
       "runs": 2,
@@ -6313,8 +6313,8 @@
     },
     "Harbhajan Singh": {
       "runs": 92,
-      "balls": 91,
-      "strikeRate": 101.0989010989011
+      "balls": 84,
+      "strikeRate": 109.52380952380953
     },
     "R Vinay Kumar": {
       "runs": 13,
@@ -6328,13 +6328,13 @@
     },
     "AM Rahane": {
       "runs": 480,
-      "balls": 387,
-      "strikeRate": 124.03100775193798
+      "balls": 378,
+      "strikeRate": 126.98412698412697
     },
     "F du Plessis": {
       "runs": 206,
-      "balls": 169,
-      "strikeRate": 121.89349112426035
+      "balls": 162,
+      "strikeRate": 127.16049382716051
     },
     "KP Pietersen": {
       "runs": 73,
@@ -6343,43 +6343,43 @@
     },
     "MA Agarwal": {
       "runs": 27,
-      "balls": 26,
-      "strikeRate": 103.84615384615385
+      "balls": 25,
+      "strikeRate": 108
     },
     "Q de Kock": {
       "runs": 445,
-      "balls": 340,
-      "strikeRate": 130.88235294117646
+      "balls": 326,
+      "strikeRate": 136.50306748466255
     },
     "SS Iyer": {
       "runs": 30,
-      "balls": 46,
-      "strikeRate": 65.21739130434783
+      "balls": 43,
+      "strikeRate": 69.76744186046511
     },
     "KK Nair": {
       "runs": 357,
-      "balls": 304,
-      "strikeRate": 117.4342105263158
+      "balls": 295,
+      "strikeRate": 121.01694915254238
     },
     "SV Samson": {
       "runs": 291,
-      "balls": 265,
-      "strikeRate": 109.81132075471697
+      "balls": 258,
+      "strikeRate": 112.79069767441861
     },
     "P Negi": {
       "runs": 57,
-      "balls": 63,
-      "strikeRate": 90.47619047619048
+      "balls": 59,
+      "strikeRate": 96.61016949152543
     },
     "CR Brathwaite": {
       "runs": 83,
-      "balls": 40,
-      "strikeRate": 207.50000000000003
+      "balls": 38,
+      "strikeRate": 218.42105263157893
     },
     "CH Morris": {
       "runs": 195,
-      "balls": 114,
-      "strikeRate": 171.05263157894737
+      "balls": 109,
+      "strikeRate": 178.89908256880733
     },
     "NM Coulter-Nile": {
       "runs": 9,
@@ -6398,78 +6398,78 @@
     },
     "RV Uthappa": {
       "runs": 394,
-      "balls": 300,
-      "strikeRate": 131.33333333333331
+      "balls": 288,
+      "strikeRate": 136.80555555555557
     },
     "G Gambhir": {
       "runs": 501,
-      "balls": 424,
-      "strikeRate": 118.16037735849056
+      "balls": 411,
+      "strikeRate": 121.8978102189781
     },
     "MK Pandey": {
       "runs": 248,
-      "balls": 190,
-      "strikeRate": 130.5263157894737
+      "balls": 183,
+      "strikeRate": 135.5191256830601
     },
     "M Vijay": {
       "runs": 453,
-      "balls": 373,
-      "strikeRate": 121.44772117962465
+      "balls": 364,
+      "strikeRate": 124.45054945054946
     },
     "M Vohra": {
       "runs": 161,
-      "balls": 136,
-      "strikeRate": 118.38235294117648
+      "balls": 131,
+      "strikeRate": 122.90076335877862
     },
     "DA Miller": {
       "runs": 161,
-      "balls": 139,
-      "strikeRate": 115.8273381294964
+      "balls": 130,
+      "strikeRate": 123.84615384615385
     },
     "GJ Maxwell": {
       "runs": 179,
-      "balls": 129,
-      "strikeRate": 138.75968992248062
+      "balls": 124,
+      "strikeRate": 144.35483870967744
     },
     "WP Saha": {
       "runs": 270,
-      "balls": 214,
-      "strikeRate": 126.16822429906543
+      "balls": 212,
+      "strikeRate": 127.35849056603774
     },
     "MP Stoinis": {
       "runs": 146,
-      "balls": 111,
-      "strikeRate": 131.53153153153156
+      "balls": 108,
+      "strikeRate": 135.1851851851852
     },
     "AR Patel": {
       "runs": 111,
-      "balls": 81,
-      "strikeRate": 137.03703703703704
+      "balls": 77,
+      "strikeRate": 144.15584415584414
     },
     "AJ Finch": {
       "runs": 393,
-      "balls": 311,
-      "strikeRate": 126.36655948553054
+      "balls": 297,
+      "strikeRate": 132.32323232323233
     },
     "BB McCullum": {
       "runs": 354,
-      "balls": 273,
-      "strikeRate": 129.67032967032966
+      "balls": 262,
+      "strikeRate": 135.1145038167939
     },
     "SK Raina": {
       "runs": 399,
-      "balls": 321,
-      "strikeRate": 124.29906542056075
+      "balls": 312,
+      "strikeRate": 127.88461538461537
     },
     "KD Karthik": {
       "runs": 335,
-      "balls": 273,
-      "strikeRate": 122.71062271062272
+      "balls": 266,
+      "strikeRate": 125.93984962406014
     },
     "RA Jadeja": {
       "runs": 191,
-      "balls": 189,
-      "strikeRate": 101.05820105820106
+      "balls": 175,
+      "strikeRate": 109.14285714285714
     },
     "Ishan Kishan": {
       "runs": 42,
@@ -6478,33 +6478,33 @@
     },
     "DJ Bravo": {
       "runs": 99,
-      "balls": 88,
-      "strikeRate": 112.5
+      "balls": 82,
+      "strikeRate": 120.73170731707317
     },
     "CH Gayle": {
       "runs": 227,
-      "balls": 159,
-      "strikeRate": 142.76729559748426
+      "balls": 150,
+      "strikeRate": 151.33333333333334
     },
     "V Kohli": {
       "runs": 973,
-      "balls": 655,
-      "strikeRate": 148.54961832061068
+      "balls": 637,
+      "strikeRate": 152.74725274725273
     },
     "AB de Villiers": {
       "runs": 687,
-      "balls": 415,
-      "strikeRate": 165.5421686746988
+      "balls": 405,
+      "strikeRate": 169.62962962962962
     },
     "SR Watson": {
       "runs": 179,
-      "balls": 135,
-      "strikeRate": 132.5925925925926
+      "balls": 134,
+      "strikeRate": 133.5820895522388
     },
     "KM Jadhav": {
       "runs": 42,
-      "balls": 33,
-      "strikeRate": 127.27272727272727
+      "balls": 31,
+      "strikeRate": 135.48387096774192
     },
     "SN Khan": {
       "runs": 66,
@@ -6513,28 +6513,28 @@
     },
     "DA Warner": {
       "runs": 848,
-      "balls": 579,
-      "strikeRate": 146.4594127806563
+      "balls": 558,
+      "strikeRate": 151.97132616487454
     },
     "S Dhawan": {
       "runs": 501,
-      "balls": 438,
-      "strikeRate": 114.3835616438356
+      "balls": 427,
+      "strikeRate": 117.33021077283372
     },
     "MC Henriques": {
       "runs": 182,
-      "balls": 162,
-      "strikeRate": 112.34567901234568
+      "balls": 157,
+      "strikeRate": 115.92356687898089
     },
     "NV Ojha": {
       "runs": 136,
-      "balls": 142,
-      "strikeRate": 95.77464788732394
+      "balls": 138,
+      "strikeRate": 98.55072463768117
     },
     "DJ Hooda": {
       "runs": 144,
-      "balls": 125,
-      "strikeRate": 115.19999999999999
+      "balls": 119,
+      "strikeRate": 121.00840336134453
     },
     "EJG Morgan": {
       "runs": 123,
@@ -6543,48 +6543,48 @@
     },
     "A Ashish Reddy": {
       "runs": 47,
-      "balls": 30,
-      "strikeRate": 156.66666666666666
+      "balls": 29,
+      "strikeRate": 162.06896551724137
     },
     "KV Sharma": {
       "runs": 36,
-      "balls": 34,
-      "strikeRate": 105.88235294117648
+      "balls": 30,
+      "strikeRate": 120
     },
     "AD Russell": {
       "runs": 188,
-      "balls": 125,
-      "strikeRate": 150.4
+      "balls": 114,
+      "strikeRate": 164.91228070175438
     },
     "YK Pathan": {
       "runs": 361,
-      "balls": 256,
-      "strikeRate": 141.015625
+      "balls": 248,
+      "strikeRate": 145.56451612903226
     },
     "C Munro": {
       "runs": 30,
-      "balls": 31,
-      "strikeRate": 96.7741935483871
+      "balls": 30,
+      "strikeRate": 100
     },
     "SA Yadav": {
       "runs": 182,
-      "balls": 148,
-      "strikeRate": 122.97297297297298
+      "balls": 141,
+      "strikeRate": 129.07801418439718
     },
     "PA Patel": {
       "runs": 177,
-      "balls": 161,
-      "strikeRate": 109.93788819875776
+      "balls": 151,
+      "strikeRate": 117.21854304635761
     },
     "SPD Smith": {
       "runs": 270,
-      "balls": 184,
-      "strikeRate": 146.73913043478262
+      "balls": 175,
+      "strikeRate": 154.2857142857143
     },
     "MS Dhoni": {
       "runs": 284,
-      "balls": 220,
-      "strikeRate": 129.0909090909091
+      "balls": 210,
+      "strikeRate": 135.23809523809524
     },
     "MR Marsh": {
       "runs": 7,
@@ -6608,8 +6608,8 @@
     },
     "MM Sharma": {
       "runs": 32,
-      "balls": 27,
-      "strikeRate": 118.5185185185185
+      "balls": 26,
+      "strikeRate": 123.07692307692308
     },
     "P Sahu": {
       "runs": 19,
@@ -6623,18 +6623,18 @@
     },
     "B Kumar": {
       "runs": 43,
-      "balls": 28,
-      "strikeRate": 153.57142857142858
+      "balls": 27,
+      "strikeRate": 159.25925925925927
     },
     "KH Pandya": {
       "runs": 237,
-      "balls": 127,
-      "strikeRate": 186.61417322834646
+      "balls": 124,
+      "strikeRate": 191.1290322580645
     },
     "TG Southee": {
       "runs": 30,
-      "balls": 20,
-      "strikeRate": 150
+      "balls": 18,
+      "strikeRate": 166.66666666666669
     },
     "AD Nath": {
       "runs": 20,
@@ -6643,13 +6643,13 @@
     },
     "JP Faulkner": {
       "runs": 77,
-      "balls": 60,
-      "strikeRate": 128.33333333333334
+      "balls": 58,
+      "strikeRate": 132.75862068965517
     },
     "P Kumar": {
       "runs": 24,
-      "balls": 27,
-      "strikeRate": 88.88888888888889
+      "balls": 26,
+      "strikeRate": 92.3076923076923
     },
     "DS Kulkarni": {
       "runs": 27,
@@ -6658,13 +6658,13 @@
     },
     "NLTC Perera": {
       "runs": 150,
-      "balls": 97,
-      "strikeRate": 154.63917525773198
+      "balls": 92,
+      "strikeRate": 163.04347826086956
     },
     "IK Pathan": {
       "runs": 11,
-      "balls": 14,
-      "strikeRate": 78.57142857142857
+      "balls": 13,
+      "strikeRate": 84.61538461538461
     },
     "R Ashwin": {
       "runs": 41,
@@ -6678,8 +6678,8 @@
     },
     "JP Duminy": {
       "runs": 191,
-      "balls": 157,
-      "strikeRate": 121.656050955414
+      "balls": 155,
+      "strikeRate": 123.2258064516129
     },
     "MJ Guptill": {
       "runs": 57,
@@ -6693,23 +6693,23 @@
     },
     "Shakib Al Hasan": {
       "runs": 114,
-      "balls": 108,
-      "strikeRate": 105.55555555555556
+      "balls": 106,
+      "strikeRate": 107.54716981132076
     },
     "KL Rahul": {
       "runs": 397,
-      "balls": 277,
-      "strikeRate": 143.32129963898916
+      "balls": 271,
+      "strikeRate": 146.49446494464945
     },
     "TM Head": {
       "runs": 54,
-      "balls": 42,
-      "strikeRate": 128.57142857142858
+      "balls": 39,
+      "strikeRate": 138.46153846153845
     },
     "STR Binny": {
       "runs": 63,
-      "balls": 41,
-      "strikeRate": 153.65853658536585
+      "balls": 39,
+      "strikeRate": 161.53846153846155
     },
     "KW Richardson": {
       "runs": 1,
@@ -6733,8 +6733,8 @@
     },
     "NS Naik": {
       "runs": 23,
-      "balls": 33,
-      "strikeRate": 69.6969696969697
+      "balls": 31,
+      "strikeRate": 74.19354838709677
     },
     "R Dhawan": {
       "runs": 14,
@@ -6748,8 +6748,8 @@
     },
     "DR Smith": {
       "runs": 324,
-      "balls": 226,
-      "strikeRate": 143.36283185840708
+      "balls": 220,
+      "strikeRate": 147.27272727272725
     },
     "JA Morkel": {
       "runs": 16,
@@ -6768,8 +6768,8 @@
     },
     "UT Yadav": {
       "runs": 9,
-      "balls": 6,
-      "strikeRate": 150
+      "balls": 5,
+      "strikeRate": 180
     },
     "Bipul Sharma": {
       "runs": 51,
@@ -6778,23 +6778,23 @@
     },
     "RR Pant": {
       "runs": 198,
-      "balls": 155,
-      "strikeRate": 127.74193548387096
+      "balls": 152,
+      "strikeRate": 130.26315789473685
     },
     "CA Lynn": {
       "runs": 25,
-      "balls": 23,
-      "strikeRate": 108.69565217391303
+      "balls": 22,
+      "strikeRate": 113.63636363636364
     },
     "SS Tiwary": {
       "runs": 170,
-      "balls": 149,
-      "strikeRate": 114.09395973154362
+      "balls": 139,
+      "strikeRate": 122.3021582733813
     },
     "SW Billings": {
       "runs": 88,
-      "balls": 66,
-      "strikeRate": 133.33333333333331
+      "balls": 63,
+      "strikeRate": 139.68253968253967
     },
     "Mohammed Shami": {
       "runs": 2,
@@ -6803,23 +6803,23 @@
     },
     "JO Holder": {
       "runs": 22,
-      "balls": 20,
-      "strikeRate": 110.00000000000001
+      "balls": 19,
+      "strikeRate": 115.78947368421053
     },
     "SP Narine": {
       "runs": 7,
-      "balls": 14,
-      "strikeRate": 50
+      "balls": 13,
+      "strikeRate": 53.84615384615385
     },
     "KS Williamson": {
       "runs": 124,
-      "balls": 126,
-      "strikeRate": 98.4126984126984
+      "balls": 122,
+      "strikeRate": 101.63934426229508
     },
     "Sachin Baby": {
       "runs": 119,
-      "balls": 82,
-      "strikeRate": 145.1219512195122
+      "balls": 77,
+      "strikeRate": 154.54545454545453
     },
     "Parvez Rasool": {
       "runs": 10,
@@ -6828,8 +6828,8 @@
     },
     "Gurkeerat Singh": {
       "runs": 113,
-      "balls": 87,
-      "strikeRate": 129.8850574712644
+      "balls": 86,
+      "strikeRate": 131.3953488372093
     },
     "KC Cariappa": {
       "runs": 13,
@@ -6848,28 +6848,28 @@
     },
     "J Yadav": {
       "runs": 6,
-      "balls": 12,
-      "strikeRate": 50
+      "balls": 10,
+      "strikeRate": 60
     },
     "UT Khawaja": {
       "runs": 127,
-      "balls": 105,
-      "strikeRate": 120.95238095238095
+      "balls": 99,
+      "strikeRate": 128.2828282828283
     },
     "Yuvraj Singh": {
       "runs": 236,
-      "balls": 183,
-      "strikeRate": 128.96174863387978
+      "balls": 179,
+      "strikeRate": 131.84357541899442
     },
     "GJ Bailey": {
       "runs": 84,
-      "balls": 99,
-      "strikeRate": 84.84848484848484
+      "balls": 97,
+      "strikeRate": 86.5979381443299
     },
     "HM Amla": {
       "runs": 157,
-      "balls": 122,
-      "strikeRate": 128.68852459016392
+      "balls": 119,
+      "strikeRate": 131.9327731092437
     },
     "JJ Bumrah": {
       "runs": 8,
@@ -6883,8 +6883,8 @@
     },
     "BB Sran": {
       "runs": 4,
-      "balls": 4,
-      "strikeRate": 100
+      "balls": 3,
+      "strikeRate": 133.33333333333331
     },
     "A Zampa": {
       "runs": 0,
@@ -6893,8 +6893,8 @@
     },
     "N Rana": {
       "runs": 104,
-      "balls": 78,
-      "strikeRate": 133.33333333333331
+      "balls": 74,
+      "strikeRate": 140.54054054054055
     },
     "A Nehra": {
       "runs": 1,
@@ -6903,13 +6903,13 @@
     },
     "UBT Chand": {
       "runs": 0,
-      "balls": 5,
+      "balls": 4,
       "strikeRate": 0
     },
     "PV Tambe": {
       "runs": 7,
-      "balls": 19,
-      "strikeRate": 36.84210526315789
+      "balls": 18,
+      "strikeRate": 38.88888888888889
     },
     "S Kaushik": {
       "runs": 0,
@@ -6918,8 +6918,8 @@
     },
     "BCJ Cutting": {
       "runs": 65,
-      "balls": 37,
-      "strikeRate": 175.67567567567568
+      "balls": 34,
+      "strikeRate": 191.1764705882353
     },
     "S Nadeem": {
       "runs": 1,
@@ -6938,8 +6938,8 @@
     },
     "ER Dwivedi": {
       "runs": 24,
-      "balls": 15,
-      "strikeRate": 160
+      "balls": 14,
+      "strikeRate": 171.42857142857142
     },
     "SB Jakati": {
       "runs": 1,
@@ -6948,8 +6948,8 @@
     },
     "Iqbal Abdulla": {
       "runs": 37,
-      "balls": 27,
-      "strikeRate": 137.03703703703704
+      "balls": 26,
+      "strikeRate": 142.30769230769232
     },
     "CJ Jordan": {
       "runs": 3,
@@ -6960,68 +6960,68 @@
   "2017": {
     "DA Warner": {
       "runs": 641,
-      "balls": 462,
-      "strikeRate": 138.74458874458875
+      "balls": 449,
+      "strikeRate": 142.76169265033408
     },
     "S Dhawan": {
       "runs": 479,
-      "balls": 383,
-      "strikeRate": 125.06527415143603
+      "balls": 375,
+      "strikeRate": 127.73333333333335
     },
     "MC Henriques": {
       "runs": 277,
-      "balls": 205,
-      "strikeRate": 135.1219512195122
+      "balls": 203,
+      "strikeRate": 136.45320197044336
     },
     "Yuvraj Singh": {
       "runs": 252,
-      "balls": 188,
-      "strikeRate": 134.04255319148936
+      "balls": 176,
+      "strikeRate": 143.1818181818182
     },
     "DJ Hooda": {
       "runs": 78,
-      "balls": 53,
-      "strikeRate": 147.16981132075472
+      "balls": 52,
+      "strikeRate": 150
     },
     "BCJ Cutting": {
       "runs": 51,
-      "balls": 27,
-      "strikeRate": 188.88888888888889
+      "balls": 26,
+      "strikeRate": 196.15384615384613
     },
     "CH Gayle": {
       "runs": 200,
-      "balls": 172,
-      "strikeRate": 116.27906976744187
+      "balls": 162,
+      "strikeRate": 123.45679012345678
     },
     "Mandeep Singh": {
       "runs": 188,
-      "balls": 178,
-      "strikeRate": 105.61797752808988
+      "balls": 177,
+      "strikeRate": 106.21468926553672
     },
     "TM Head": {
       "runs": 151,
-      "balls": 109,
-      "strikeRate": 138.5321100917431
+      "balls": 108,
+      "strikeRate": 139.8148148148148
     },
     "KM Jadhav": {
       "runs": 267,
-      "balls": 194,
-      "strikeRate": 137.62886597938143
+      "balls": 183,
+      "strikeRate": 145.9016393442623
     },
     "SR Watson": {
       "runs": 71,
-      "balls": 80,
-      "strikeRate": 88.75
+      "balls": 78,
+      "strikeRate": 91.02564102564102
     },
     "Sachin Baby": {
       "runs": 15,
-      "balls": 17,
-      "strikeRate": 88.23529411764706
+      "balls": 15,
+      "strikeRate": 100
     },
     "STR Binny": {
       "runs": 78,
-      "balls": 77,
-      "strikeRate": 101.29870129870129
+      "balls": 76,
+      "strikeRate": 102.63157894736842
     },
     "S Aravind": {
       "runs": 32,
@@ -7045,43 +7045,43 @@
     },
     "PA Patel": {
       "runs": 395,
-      "balls": 308,
-      "strikeRate": 128.24675324675326
+      "balls": 293,
+      "strikeRate": 134.8122866894198
     },
     "JC Buttler": {
       "runs": 273,
-      "balls": 186,
-      "strikeRate": 146.7741935483871
+      "balls": 179,
+      "strikeRate": 152.51396648044692
     },
     "RG Sharma": {
       "runs": 333,
-      "balls": 278,
-      "strikeRate": 119.78417266187051
+      "balls": 273,
+      "strikeRate": 121.97802197802199
     },
     "N Rana": {
       "runs": 333,
-      "balls": 277,
-      "strikeRate": 120.21660649819495
+      "balls": 263,
+      "strikeRate": 126.61596958174906
     },
     "AT Rayudu": {
       "runs": 91,
-      "balls": 80,
-      "strikeRate": 113.75
+      "balls": 78,
+      "strikeRate": 116.66666666666667
     },
     "KH Pandya": {
       "runs": 243,
-      "balls": 186,
-      "strikeRate": 130.64516129032256
+      "balls": 179,
+      "strikeRate": 135.75418994413408
     },
     "KA Pollard": {
       "runs": 395,
-      "balls": 294,
-      "strikeRate": 134.35374149659864
+      "balls": 279,
+      "strikeRate": 141.57706093189964
     },
     "HH Pandya": {
       "runs": 250,
-      "balls": 172,
-      "strikeRate": 145.3488372093023
+      "balls": 159,
+      "strikeRate": 157.23270440251574
     },
     "TG Southee": {
       "runs": 7,
@@ -7090,103 +7090,103 @@
     },
     "AM Rahane": {
       "runs": 382,
-      "balls": 328,
-      "strikeRate": 116.46341463414633
+      "balls": 323,
+      "strikeRate": 118.26625386996905
     },
     "MA Agarwal": {
       "runs": 26,
-      "balls": 29,
-      "strikeRate": 89.65517241379311
+      "balls": 27,
+      "strikeRate": 96.29629629629629
     },
     "SPD Smith": {
       "runs": 472,
-      "balls": 400,
-      "strikeRate": 118
+      "balls": 387,
+      "strikeRate": 121.9638242894057
     },
     "BA Stokes": {
       "runs": 316,
-      "balls": 227,
-      "strikeRate": 139.20704845814979
+      "balls": 221,
+      "strikeRate": 142.98642533936652
     },
     "MS Dhoni": {
       "runs": 290,
-      "balls": 261,
-      "strikeRate": 111.11111111111111
+      "balls": 250,
+      "strikeRate": 115.99999999999999
     },
     "JJ Roy": {
       "runs": 59,
-      "balls": 41,
-      "strikeRate": 143.90243902439025
+      "balls": 40,
+      "strikeRate": 147.5
     },
     "BB McCullum": {
       "runs": 320,
-      "balls": 227,
-      "strikeRate": 140.96916299559473
+      "balls": 220,
+      "strikeRate": 145.45454545454547
     },
     "SK Raina": {
       "runs": 442,
-      "balls": 310,
-      "strikeRate": 142.5806451612903
+      "balls": 304,
+      "strikeRate": 145.39473684210526
     },
     "AJ Finch": {
       "runs": 300,
-      "balls": 190,
-      "strikeRate": 157.89473684210526
+      "balls": 182,
+      "strikeRate": 164.83516483516482
     },
     "KD Karthik": {
       "runs": 361,
-      "balls": 268,
-      "strikeRate": 134.7014925373134
+      "balls": 258,
+      "strikeRate": 139.92248062015506
     },
     "G Gambhir": {
       "runs": 498,
-      "balls": 405,
-      "strikeRate": 122.96296296296296
+      "balls": 389,
+      "strikeRate": 128.02056555269922
     },
     "CA Lynn": {
       "runs": 295,
-      "balls": 175,
-      "strikeRate": 168.57142857142858
+      "balls": 161,
+      "strikeRate": 183.22981366459626
     },
     "MK Tiwary": {
       "runs": 324,
-      "balls": 242,
-      "strikeRate": 133.88429752066116
+      "balls": 235,
+      "strikeRate": 137.87234042553192
     },
     "DT Christian": {
       "runs": 79,
-      "balls": 52,
-      "strikeRate": 151.9230769230769
+      "balls": 49,
+      "strikeRate": 161.22448979591837
     },
     "HM Amla": {
       "runs": 420,
-      "balls": 296,
-      "strikeRate": 141.89189189189187
+      "balls": 287,
+      "strikeRate": 146.34146341463415
     },
     "M Vohra": {
       "runs": 229,
-      "balls": 170,
-      "strikeRate": 134.7058823529412
+      "balls": 159,
+      "strikeRate": 144.0251572327044
     },
     "WP Saha": {
       "runs": 234,
-      "balls": 194,
-      "strikeRate": 120.61855670103093
+      "balls": 186,
+      "strikeRate": 125.80645161290323
     },
     "AR Patel": {
       "runs": 227,
-      "balls": 171,
-      "strikeRate": 132.7485380116959
+      "balls": 162,
+      "strikeRate": 140.12345679012347
     },
     "GJ Maxwell": {
       "runs": 310,
-      "balls": 186,
-      "strikeRate": 166.66666666666669
+      "balls": 178,
+      "strikeRate": 174.1573033707865
     },
     "DA Miller": {
       "runs": 83,
-      "balls": 82,
-      "strikeRate": 101.21951219512195
+      "balls": 78,
+      "strikeRate": 106.41025641025641
     },
     "Vishnu Vinod": {
       "runs": 19,
@@ -7200,53 +7200,53 @@
     },
     "P Negi": {
       "runs": 144,
-      "balls": 114,
-      "strikeRate": 126.3157894736842
+      "balls": 111,
+      "strikeRate": 129.72972972972974
     },
     "AP Tare": {
       "runs": 18,
-      "balls": 25,
-      "strikeRate": 72
+      "balls": 23,
+      "strikeRate": 78.26086956521739
     },
     "SW Billings": {
       "runs": 138,
-      "balls": 107,
-      "strikeRate": 128.97196261682242
+      "balls": 103,
+      "strikeRate": 133.98058252427185
     },
     "KK Nair": {
       "runs": 281,
-      "balls": 229,
-      "strikeRate": 122.70742358078604
+      "balls": 226,
+      "strikeRate": 124.33628318584071
     },
     "SV Samson": {
       "runs": 386,
-      "balls": 275,
-      "strikeRate": 140.36363636363635
+      "balls": 273,
+      "strikeRate": 141.3919413919414
     },
     "RR Pant": {
       "runs": 366,
-      "balls": 226,
-      "strikeRate": 161.94690265486727
+      "balls": 220,
+      "strikeRate": 166.36363636363635
     },
     "CH Morris": {
       "runs": 154,
-      "balls": 97,
-      "strikeRate": 158.76288659793815
+      "balls": 94,
+      "strikeRate": 163.82978723404256
     },
     "CR Brathwaite": {
       "runs": 12,
-      "balls": 16,
-      "strikeRate": 75
+      "balls": 15,
+      "strikeRate": 80
     },
     "PJ Cummins": {
       "runs": 77,
-      "balls": 54,
-      "strikeRate": 142.59259259259258
+      "balls": 53,
+      "strikeRate": 145.2830188679245
     },
     "A Mishra": {
       "runs": 49,
-      "balls": 56,
-      "strikeRate": 87.5
+      "balls": 52,
+      "strikeRate": 94.23076923076923
     },
     "S Nadeem": {
       "runs": 2,
@@ -7260,8 +7260,8 @@
     },
     "DR Smith": {
       "runs": 239,
-      "balls": 158,
-      "strikeRate": 151.26582278481013
+      "balls": 156,
+      "strikeRate": 153.2051282051282
     },
     "DS Kulkarni": {
       "runs": 1,
@@ -7275,28 +7275,28 @@
     },
     "Basil Thampi": {
       "runs": 28,
-      "balls": 30,
-      "strikeRate": 93.33333333333333
+      "balls": 28,
+      "strikeRate": 100
     },
     "RV Uthappa": {
       "runs": 388,
-      "balls": 239,
-      "strikeRate": 162.34309623430963
+      "balls": 235,
+      "strikeRate": 165.1063829787234
     },
     "MK Pandey": {
       "runs": 396,
-      "balls": 315,
-      "strikeRate": 125.71428571428571
+      "balls": 306,
+      "strikeRate": 129.41176470588235
     },
     "YK Pathan": {
       "runs": 143,
-      "balls": 123,
-      "strikeRate": 116.26016260162602
+      "balls": 115,
+      "strikeRate": 124.34782608695652
     },
     "SA Yadav": {
       "runs": 105,
-      "balls": 89,
-      "strikeRate": 117.97752808988764
+      "balls": 88,
+      "strikeRate": 119.31818181818181
     },
     "CR Woakes": {
       "runs": 46,
@@ -7305,23 +7305,23 @@
     },
     "SP Narine": {
       "runs": 224,
-      "balls": 135,
-      "strikeRate": 165.92592592592592
+      "balls": 130,
+      "strikeRate": 172.30769230769232
     },
     "Harbhajan Singh": {
       "runs": 16,
-      "balls": 17,
-      "strikeRate": 94.11764705882352
+      "balls": 16,
+      "strikeRate": 100
     },
     "AB de Villiers": {
       "runs": 216,
-      "balls": 171,
-      "strikeRate": 126.3157894736842
+      "balls": 163,
+      "strikeRate": 132.51533742331287
     },
     "CJ Anderson": {
       "runs": 142,
-      "balls": 130,
-      "strikeRate": 109.23076923076923
+      "balls": 122,
+      "strikeRate": 116.39344262295081
     },
     "F du Plessis": {
       "runs": 8,
@@ -7330,8 +7330,8 @@
     },
     "RA Tripathi": {
       "runs": 391,
-      "balls": 275,
-      "strikeRate": 142.1818181818182
+      "balls": 267,
+      "strikeRate": 146.44194756554307
     },
     "R Bhatia": {
       "runs": 16,
@@ -7350,8 +7350,8 @@
     },
     "AB Dinda": {
       "runs": 7,
-      "balls": 8,
-      "strikeRate": 87.5
+      "balls": 7,
+      "strikeRate": 100
     },
     "Imran Tahir": {
       "runs": 0,
@@ -7360,13 +7360,13 @@
     },
     "NV Ojha": {
       "runs": 79,
-      "balls": 70,
-      "strikeRate": 112.85714285714286
+      "balls": 65,
+      "strikeRate": 121.53846153846153
     },
     "V Shankar": {
       "runs": 101,
-      "balls": 77,
-      "strikeRate": 131.1688311688312
+      "balls": 75,
+      "strikeRate": 134.66666666666666
     },
     "Rashid Khan": {
       "runs": 11,
@@ -7380,33 +7380,33 @@
     },
     "MP Stoinis": {
       "runs": 17,
-      "balls": 25,
-      "strikeRate": 68
+      "balls": 24,
+      "strikeRate": 70.83333333333334
     },
     "MM Sharma": {
       "runs": 51,
-      "balls": 51,
-      "strikeRate": 100
+      "balls": 50,
+      "strikeRate": 102
     },
     "VR Aaron": {
       "runs": 4,
-      "balls": 11,
-      "strikeRate": 36.36363636363637
+      "balls": 10,
+      "strikeRate": 40
     },
     "V Kohli": {
       "runs": 308,
-      "balls": 257,
-      "strikeRate": 119.8443579766537
+      "balls": 252,
+      "strikeRate": 122.22222222222223
     },
     "MJ McClenaghan": {
       "runs": 16,
-      "balls": 16,
-      "strikeRate": 100
+      "balls": 15,
+      "strikeRate": 106.66666666666667
     },
     "Ankit Sharma": {
       "runs": 25,
-      "balls": 16,
-      "strikeRate": 156.25
+      "balls": 15,
+      "strikeRate": 166.66666666666669
     },
     "SN Thakur": {
       "runs": 0,
@@ -7430,13 +7430,13 @@
     },
     "Bipul Sharma": {
       "runs": 31,
-      "balls": 25,
-      "strikeRate": 124
+      "balls": 24,
+      "strikeRate": 129.16666666666669
     },
     "SS Iyer": {
       "runs": 338,
-      "balls": 249,
-      "strikeRate": 135.7429718875502
+      "balls": 242,
+      "strikeRate": 139.6694214876033
     },
     "EJG Morgan": {
       "runs": 65,
@@ -7450,13 +7450,13 @@
     },
     "Sandeep Sharma": {
       "runs": 7,
-      "balls": 7,
-      "strikeRate": 100
+      "balls": 5,
+      "strikeRate": 140
     },
     "Ishan Kishan": {
       "runs": 277,
-      "balls": 214,
-      "strikeRate": 129.4392523364486
+      "balls": 205,
+      "strikeRate": 135.1219512195122
     },
     "JD Unadkat": {
       "runs": 2,
@@ -7470,13 +7470,13 @@
     },
     "S Badree": {
       "runs": 13,
-      "balls": 25,
-      "strikeRate": 52
+      "balls": 23,
+      "strikeRate": 56.52173913043478
     },
     "AD Mathews": {
       "runs": 32,
-      "balls": 28,
-      "strikeRate": 114.28571428571428
+      "balls": 27,
+      "strikeRate": 118.5185185185185
     },
     "Mohammed Shami": {
       "runs": 36,
@@ -7490,28 +7490,28 @@
     },
     "I Sharma": {
       "runs": 8,
-      "balls": 13,
-      "strikeRate": 61.53846153846154
+      "balls": 12,
+      "strikeRate": 66.66666666666666
     },
     "RA Jadeja": {
       "runs": 158,
-      "balls": 118,
-      "strikeRate": 133.89830508474577
+      "balls": 113,
+      "strikeRate": 139.8230088495575
     },
     "AJ Tye": {
       "runs": 53,
-      "balls": 30,
-      "strikeRate": 176.66666666666666
+      "balls": 29,
+      "strikeRate": 182.75862068965517
     },
     "KS Williamson": {
       "runs": 256,
-      "balls": 170,
-      "strikeRate": 150.58823529411765
+      "balls": 168,
+      "strikeRate": 152.38095238095238
     },
     "SE Marsh": {
       "runs": 264,
-      "balls": 198,
-      "strikeRate": 133.33333333333331
+      "balls": 192,
+      "strikeRate": 137.5
     },
     "Shakib Al Hasan": {
       "runs": 1,
@@ -7520,8 +7520,8 @@
     },
     "JP Faulkner": {
       "runs": 54,
-      "balls": 60,
-      "strikeRate": 90
+      "balls": 56,
+      "strikeRate": 96.42857142857143
     },
     "MG Johnson": {
       "runs": 20,
@@ -7530,8 +7530,8 @@
     },
     "K Rabada": {
       "runs": 55,
-      "balls": 68,
-      "strikeRate": 80.88235294117648
+      "balls": 64,
+      "strikeRate": 85.9375
     },
     "AD Nath": {
       "runs": 0,
@@ -7540,8 +7540,8 @@
     },
     "NM Coulter-Nile": {
       "runs": 14,
-      "balls": 13,
-      "strikeRate": 107.6923076923077
+      "balls": 12,
+      "strikeRate": 116.66666666666667
     },
     "Kuldeep Yadav": {
       "runs": 20,
@@ -7560,8 +7560,8 @@
     },
     "KV Sharma": {
       "runs": 49,
-      "balls": 42,
-      "strikeRate": 116.66666666666667
+      "balls": 41,
+      "strikeRate": 119.51219512195121
     },
     "DM Bravo": {
       "runs": 6,
@@ -7580,8 +7580,8 @@
     },
     "MJ Guptill": {
       "runs": 132,
-      "balls": 88,
-      "strikeRate": 150
+      "balls": 87,
+      "strikeRate": 151.72413793103448
     },
     "Anureet Singh": {
       "runs": 15,
@@ -7620,13 +7620,13 @@
     },
     "LMP Simmons": {
       "runs": 137,
-      "balls": 116,
-      "strikeRate": 118.10344827586208
+      "balls": 112,
+      "strikeRate": 122.32142857142858
     },
     "MN Samuels": {
       "runs": 29,
-      "balls": 32,
-      "strikeRate": 90.625
+      "balls": 31,
+      "strikeRate": 93.54838709677419
     },
     "Swapnil Singh": {
       "runs": 12,
@@ -7645,8 +7645,8 @@
     },
     "SS Tiwary": {
       "runs": 52,
-      "balls": 46,
-      "strikeRate": 113.04347826086956
+      "balls": 43,
+      "strikeRate": 120.93023255813952
     },
     "TA Boult": {
       "runs": 5,
@@ -7660,8 +7660,8 @@
     },
     "IR Jaggi": {
       "runs": 33,
-      "balls": 40,
-      "strikeRate": 82.5
+      "balls": 39,
+      "strikeRate": 84.61538461538461
     },
     "PP Chawla": {
       "runs": 2,
